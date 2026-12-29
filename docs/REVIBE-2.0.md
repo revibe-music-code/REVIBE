@@ -16,7 +16,7 @@ a 2.0 evolui a árvore existente na branch `revibe/2.0`.
 |---|---|
 | Versão | `2.0.0` / versionCode `200` (supera os 0.12.x, mesma chave de assinatura → atualiza por cima) |
 | Identidade | HYO creditada no About e nos textos legais; vermelho (`#FF2E2E`) como acento padrão (`RevibeAccent.RED.ramp()`, `DefaultThemeColor`), temas escuro/claro do design system existente |
-| Primeira abertura | Gate legal → vídeo oficial de introdução (`assets/intro/revibe_intro.mp4`, HEVC 720×1280, 7 s, pulável, só na 1ª vez; repetição em Sobre) → welcome → setup com página nova **Idioma e tema** → login (opcional) → perguntas → tour |
+| Primeira abertura | Gate legal → vídeo oficial de introdução (`assets/intro/revibe_intro.mp4`, H.264 720×1280, 7 s, pulável, só na 1ª vez; repetição em Sobre) → welcome → setup com página nova **Idioma e tema** → login (opcional) → perguntas → tour. O arquivo enviado era HEVC laranja; a 2.0 roda a versão **recolorida para vermelho** (hue −28°, H.264) e o original fica preservado em `assets/intro-original/` |
 | Termos/Privacidade | `LEGAL_VERSION = 2`; aceite grava **versão + epoch-ms** (`LegalAcceptedVersionKey`, `LegalAcceptedAtKey`) e reaparece quando a versão sobe; textos em `res/raw/` e exibidos no gate antes de qualquer recurso |
 | Idioma | `RevibeLocale` (pt-BR/en/es): espelho síncrono para `attachBaseContext` + preferência DataStore (`AppLocaleKey`); aplicado no setup e nas aberturas seguintes |
 | Navegação | Barra padrão **Início · Pesquisar · Biblioteca** (`DEFAULT_ENABLED_TABS = "HEM"`, nova aba `Screens.Search` rota `search`). O player continua overlay (`BottomSheetPlayer`) acionado pela mini-barra persistente — não é uma rota |
@@ -67,6 +67,27 @@ a 2.0 evolui a árvore existente na branch `revibe/2.0`.
 - **Domínio upstream:** share/wiki/report ainda apontam para `intertune.app`
   (ver `NOTICE.md`/auditoria). Antes de um lançamento público amplo, migrar para
   domínio próprio ou desligar essas superfícies, conforme `FORKS.md`.
+
+## Evidência de testes (29/12/2026, máquina Windows)
+
+- Baseline pré-2.0 (commit `fb4f729`, worktree separada):
+  `:app:testCoreReleaseUnitTest` → **5.677 testes, 195 falhas, 39 ignorados**.
+- 2.0 final: **5.684 testes** (+7 do `Revibe20Test`), suíte completa →
+  **134 falhas**; dessas, 1 (`ScreenBackHandlerTest`, o `BackHandler` da intro)
+  era desta entrega, foi removida e o teste passou isolado em seguida
+  (esperado pós-correção: 133). As demais são pré-existentes, majoritariamente
+  testes de varredura de fonte que comparam caminhos com `/` enquanto o Windows
+  devolve `\` — a mesma classe de falha domina a baseline.
+- Comparação por classe (atributos oficiais das suítes): apenas
+  `ScreenBackHandlerTest` piorou da baseline para a 2.0 (0→1, já corrigido);
+  48 classes melhoraram ou zeraram em relação à baseline neste ambiente.
+- Testes focados da entrega (`Revibe20Test`, `LibraryShortcutTest`,
+  `LocalMediaFoldersTest`, `RevibeBrandTest`, `SettingsIndexTest`,
+  `ShortSetupNavTest`, `WhatsNewForThisVersionTest`, `ScreenBackHandlerTest`):
+  **todos verdes**.
+- `:app:assembleCoreRelease` (R8 + shrink + lintVital): **BUILD SUCCESSFUL**;
+  APK verificado com `apksigner` (v2, chave oficial) e `aapt` (2.0.0/200).
+- Logs locais (não versionados): `ReVibe-Release/Documentacao/build-*.log`.
 
 ## Publicação (processo da 2.0)
 

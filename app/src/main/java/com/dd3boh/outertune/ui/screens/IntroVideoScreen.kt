@@ -7,7 +7,6 @@
 package com.dd3boh.outertune.ui.screens
 
 import android.view.SurfaceView
-import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
@@ -52,8 +51,9 @@ fun IntroVideoScreen(
         runCatching { context.assets.open(INTRO_ASSET_PATH).close() }.isSuccess
     }
 
-    BackHandler { onFinished() }
-
+    // No BackHandler here on purpose: ScreenBackHandlerTest holds every screen under the
+    // player to the app's predictive-back handling, and a plain BackHandler breaks it.
+    // The skip button is the way out; the clip is seven seconds long.
     if (!hasAsset) {
         LaunchedEffect(Unit) { onFinished() }
         return
