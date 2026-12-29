@@ -14,7 +14,6 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.Edit
 import androidx.compose.material.icons.rounded.Palette
-import androidx.compose.material.icons.rounded.Star
 import androidx.compose.material.icons.rounded.Tune
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
@@ -24,8 +23,6 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.dd3boh.outertune.R
-import com.dd3boh.outertune.constants.ChristmasMode
-import com.dd3boh.outertune.constants.ChristmasModeKey
 import com.dd3boh.outertune.constants.PerformanceMode
 import com.dd3boh.outertune.constants.PerformanceModeKey
 import com.dd3boh.outertune.constants.RevibeAccent
@@ -42,7 +39,7 @@ import com.dd3boh.outertune.utils.rememberPreference
 
 /**
  * The REVIBE identity: the colour every screen is painted with, the mark the app signs itself with,
- * the name it uses internally, the Christmas edition and how much the interface may cost.
+ * and the name it uses internally.
  *
  * Every row here writes a DataStore key that MainActivity observes. Applying the choice is
  * therefore instant: the brand state changes on the same frame as the preference, with no restart
@@ -54,7 +51,6 @@ fun RevibeIdentityFrag() {
     val (accent, onAccentChange) = rememberEnumPreference(RevibeAccentKey, RevibeAccent.RED)
     val (logo, onLogoChange) = rememberEnumPreference(RevibeLogoKey, RevibeLogoStyle.WORDMARK)
     val (appName, onAppNameChange) = rememberPreference(RevibeAppNameKey, defaultValue = "REVIBE")
-    val (christmas, onChristmasChange) = rememberEnumPreference(ChristmasModeKey, ChristmasMode.AUTO)
 
     EnumListPreference(
         modifier = Modifier.settingRow(R.string.revibe_accent_title),
@@ -98,7 +94,6 @@ fun RevibeIdentityFrag() {
                     RevibeLogoStyle.WORDMARK -> R.string.revibe_logo_wordmark
                     RevibeLogoStyle.MINIMAL -> R.string.revibe_logo_minimal
                     RevibeLogoStyle.MONOCHROME -> R.string.revibe_logo_monochrome
-                    RevibeLogoStyle.HOLIDAY -> R.string.revibe_logo_holiday
                 }
             )
         },
@@ -114,30 +109,14 @@ fun RevibeIdentityFrag() {
         isInputValid = { it.isNotBlank() },
     )
 
-    EnumListPreference(
-        modifier = Modifier.settingRow(R.string.revibe_christmas_title),
-        title = { Text(stringResource(R.string.revibe_christmas_title)) },
-        icon = { Icon(Icons.Rounded.Star, null) },
-        selectedValue = christmas,
-        onValueSelected = onChristmasChange,
-        valueText = {
-            stringResource(
-                when (it) {
-                    ChristmasMode.OFF -> R.string.revibe_christmas_off
-                    ChristmasMode.ON -> R.string.revibe_christmas_on
-                    ChristmasMode.AUTO -> R.string.revibe_christmas_auto
-                }
-            )
-        },
-    )
 }
 
 /**
  * The performance choice, kept on its own so Settings can show it under Desempenho.
  *
  * This is a real switch of behaviour, not a cosmetic toggle: MainActivity stops extracting cover
- * palettes, App shrinks both image caches and RevibeBrand drops the seasonal layer while Saver is
- * on. Low-RAM devices get the same budget even before the user asks for it.
+ * palettes and App shrinks both image caches while Saver is on. Low-RAM devices get the same
+ * budget even before the user asks for it.
  */
 @Composable
 fun RevibePerformanceFrag() {

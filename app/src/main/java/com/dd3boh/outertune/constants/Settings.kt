@@ -540,16 +540,7 @@ enum class RevibeAccent {
 
 /** Which official mark the app shows where it signs itself (Home, About, player). */
 enum class RevibeLogoStyle {
-    WORDMARK, MINIMAL, MONOCHROME, HOLIDAY
-}
-
-/**
- * The Christmas edition. AUTO follows the season (1 December to 6 January) and needs no timer to
- * end: [com.dd3boh.outertune.ui.theme.RevibeBrand.seasonActive] reads the date every time it is
- * asked, so the app returns to its normal identity by itself the day the window closes.
- */
-enum class ChristmasMode {
-    OFF, ON, AUTO
+    WORDMARK, MINIMAL, MONOCHROME
 }
 
 /** How much the interface is allowed to cost. BALANCED is the normal app. */

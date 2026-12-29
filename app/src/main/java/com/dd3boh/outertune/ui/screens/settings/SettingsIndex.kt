@@ -124,9 +124,8 @@ val SETTINGS_INDEX: List<SettingEntry> = listOf(
 
     // REVIBE's own identity and performance, on the same Look and feel screen.
     SettingEntry(Tour.ROUTE_LOOK_AND_FEEL, R.string.revibe_accent_title, words = listOf(R.string.revibe_accent_orange, R.string.revibe_accent_blue, R.string.revibe_accent_green, R.string.revibe_accent_red, R.string.revibe_accent_pink, R.string.revibe_accent_cyan, R.string.revibe_accent_yellow, R.string.revibe_accent_mono)),
-    SettingEntry(Tour.ROUTE_LOOK_AND_FEEL, R.string.revibe_logo_title, words = listOf(R.string.revibe_logo_wordmark, R.string.revibe_logo_minimal, R.string.revibe_logo_monochrome, R.string.revibe_logo_holiday)),
+    SettingEntry(Tour.ROUTE_LOOK_AND_FEEL, R.string.revibe_logo_title, words = listOf(R.string.revibe_logo_wordmark, R.string.revibe_logo_minimal, R.string.revibe_logo_monochrome)),
     SettingEntry(Tour.ROUTE_LOOK_AND_FEEL, R.string.revibe_app_name_title),
-    SettingEntry(Tour.ROUTE_LOOK_AND_FEEL, R.string.revibe_christmas_title, words = listOf(R.string.revibe_christmas_off, R.string.revibe_christmas_on, R.string.revibe_christmas_auto)),
     SettingEntry(Tour.ROUTE_LOOK_AND_FEEL, R.string.revibe_performance_title, words = listOf(R.string.revibe_performance_balanced, R.string.revibe_performance_saver)),
     SettingEntry(Tour.ROUTE_LOOK_AND_FEEL, R.string.enable_dynamic_theme, R.string.enable_dynamic_theme_description, words = listOf(R.string.search_words_dynamic_theme)),
     SettingEntry(Tour.ROUTE_LOOK_AND_FEEL, R.string.high_contrast, R.string.high_contrast_description, under = R.string.enable_dynamic_theme),

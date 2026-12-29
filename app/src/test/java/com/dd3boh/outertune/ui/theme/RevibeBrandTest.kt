@@ -6,74 +6,44 @@
 
 package com.dd3boh.outertune.ui.theme
 
-import com.dd3boh.outertune.constants.ChristmasMode
 import com.dd3boh.outertune.constants.RevibeLogoStyle
 import org.junit.Assert.assertEquals
-import org.junit.Assert.assertFalse
-import org.junit.Assert.assertTrue
 import org.junit.Test
-import java.time.LocalDate
 
-/** The seasonal identity must be predictable, testable and subordinate to the performance setting. */
+/**
+ * The brand mark is the permanent identity: the effective logo is always the chosen one,
+ * with no override of any other kind.
+ */
 class RevibeBrandTest {
-    private fun withState(
-        christmas: ChristmasMode = ChristmasMode.AUTO,
-        logo: RevibeLogoStyle = RevibeLogoStyle.WORDMARK,
-        saver: Boolean = false,
-        block: () -> Unit,
-    ) {
-        val oldChristmas = RevibeBrand.christmasMode
+    private fun withLogo(logo: RevibeLogoStyle, block: () -> Unit) {
         val oldLogo = RevibeBrand.logo
-        val oldSaver = RevibeBrand.performanceMode
         try {
-            RevibeBrand.applyChristmasMode(christmas)
             RevibeBrand.applyLogo(logo)
-            RevibeBrand.applyPerformanceMode(saver)
             block()
         } finally {
-            RevibeBrand.applyChristmasMode(oldChristmas)
             RevibeBrand.applyLogo(oldLogo)
-            RevibeBrand.applyPerformanceMode(oldSaver)
         }
     }
 
     @Test
-    fun `automatic season covers december and the first six days of january`() = withState {
-        assertTrue(RevibeBrand.seasonActive(LocalDate.of(2026, 12, 1)))
-        assertTrue(RevibeBrand.seasonActive(LocalDate.of(2026, 12, 25)))
-        assertTrue(RevibeBrand.seasonActive(LocalDate.of(2027, 1, 6)))
-        assertFalse(RevibeBrand.seasonActive(LocalDate.of(2027, 1, 7)))
-        assertFalse(RevibeBrand.seasonActive(LocalDate.of(2026, 11, 30)))
+    fun `the chosen logo is the effective logo`() = withLogo(RevibeLogoStyle.WORDMARK) {
+        assertEquals(RevibeLogoStyle.WORDMARK, RevibeBrand.effectiveLogo())
     }
 
     @Test
-    fun `explicit on and off override the date`() = withState(christmas = ChristmasMode.ON) {
-        assertTrue(RevibeBrand.seasonActive(LocalDate.of(2026, 11, 19)))
-    }.let {
-        withState(christmas = ChristmasMode.OFF) {
-            assertFalse(RevibeBrand.seasonActive(LocalDate.of(2026, 12, 25)))
+    fun `every permanent logo style survives unchanged`() {
+        RevibeLogoStyle.entries.forEach { style ->
+            withLogo(style) {
+                assertEquals(style, RevibeBrand.effectiveLogo())
+            }
         }
     }
 
     @Test
-    fun `battery saver wins over an explicit christmas on`() =
-        withState(christmas = ChristmasMode.ON, saver = true) {
-            assertFalse(RevibeBrand.seasonActive(LocalDate.of(2026, 12, 25)))
-        }
-
-    @Test
-    fun `holiday logo is chosen only when the season is active`() {
-        withState(christmas = ChristmasMode.OFF) {
-            assertEquals(RevibeLogoStyle.WORDMARK, RevibeBrand.effectiveLogo())
-        }
-        withState(christmas = ChristmasMode.ON) {
-            assertEquals(RevibeLogoStyle.HOLIDAY, RevibeBrand.effectiveLogo())
-        }
+    fun `the only logo styles are the permanent ones`() {
+        assertEquals(
+            listOf(RevibeLogoStyle.WORDMARK, RevibeLogoStyle.MINIMAL, RevibeLogoStyle.MONOCHROME),
+            RevibeLogoStyle.entries,
+        )
     }
-
-    @Test
-    fun `an explicitly chosen holiday logo survives the season being off`() =
-        withState(christmas = ChristmasMode.OFF, logo = RevibeLogoStyle.HOLIDAY) {
-            assertEquals(RevibeLogoStyle.HOLIDAY, RevibeBrand.effectiveLogo())
-        }
 }

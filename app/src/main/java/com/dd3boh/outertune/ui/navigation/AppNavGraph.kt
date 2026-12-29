@@ -48,6 +48,7 @@ import com.dd3boh.outertune.ui.screens.HomeScreen
 import com.dd3boh.outertune.ui.screens.LastFmLoginScreen
 import com.dd3boh.outertune.ui.screens.LoginScreen
 import com.dd3boh.outertune.ui.screens.MoodAndGenresScreen
+import com.dd3boh.outertune.ui.screens.MusicVideoScreen
 import com.dd3boh.outertune.ui.screens.RecognitionHistoryScreen
 import com.dd3boh.outertune.ui.screens.RecognitionScreen
 import com.dd3boh.outertune.ui.screens.Screens
@@ -182,6 +183,16 @@ fun NavGraphBuilder.appDestinations(
         }
         screen("stats") {
             StatsScreen(navController)
+        }
+        screen(
+            route = "music_video/{videoId}",
+            arguments = listOf(
+                navArgument("videoId") {
+                    type = NavType.StringType
+                }
+            )
+        ) {
+            MusicVideoScreen(navController, it.arguments?.getString("videoId"))
         }
         screen("charts") {
             ChartsScreen(navController)

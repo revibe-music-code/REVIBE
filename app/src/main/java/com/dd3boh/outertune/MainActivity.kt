@@ -185,8 +185,6 @@ import com.dd3boh.outertune.constants.DEFAULT_ENABLED_TABS
 import com.dd3boh.outertune.constants.DarkMode
 import com.dd3boh.outertune.constants.DarkModeKey
 import com.dd3boh.outertune.constants.DefaultOpenTabKey
-import com.dd3boh.outertune.constants.ChristmasMode
-import com.dd3boh.outertune.constants.ChristmasModeKey
 import com.dd3boh.outertune.constants.PerformanceMode
 import com.dd3boh.outertune.constants.PerformanceModeKey
 import com.dd3boh.outertune.constants.RevibeAccent
@@ -932,17 +930,13 @@ class MainActivity : ComponentActivity() {
             val revibeAccent by rememberEnumPreference(RevibeAccentKey, defaultValue = RevibeAccent.RED)
             val revibeLogo by rememberEnumPreference(RevibeLogoKey, defaultValue = RevibeLogoStyle.WORDMARK)
             val revibeAppName by rememberPreference(RevibeAppNameKey, defaultValue = "REVIBE")
-            val christmasMode by rememberEnumPreference(ChristmasModeKey, defaultValue = ChristmasMode.AUTO)
             val performanceMode by rememberEnumPreference(
                 PerformanceModeKey, defaultValue = PerformanceMode.BALANCED
             )
-            // The performance mode also holds the Christmas layer back: no snow, no tree, no extra
-            // recompositions on a device that asked for the lightest possible interface.
             SideEffect {
                 RevibeBrand.applyAccent(revibeAccent)
                 RevibeBrand.applyLogo(revibeLogo)
                 RevibeBrand.applyAppName(revibeAppName)
-                RevibeBrand.applyChristmasMode(christmasMode)
                 RevibeBrand.applyPerformanceMode(performanceMode == PerformanceMode.SAVER)
             }
 
@@ -986,13 +980,17 @@ class MainActivity : ComponentActivity() {
                 if (!revibeWelcomeSeen) revibeWelcome.show()
             }
 
-            // 2.0 official intro video: first run only, before the welcome presentation,
-            // and again whenever About asks for a replay (IntroReplayRequestKey timestamp).
+            // 2.0 official intro video: the presentation of the app itself. It plays on
+            // every cold start until it has been seen (RevibeIntroSeenKey), before the
+            // legal gate and the welcome, and again whenever About asks for a replay
+            // (IntroReplayRequestKey timestamp).
+            // RevibeIntroSeenKey is still written when it finishes, as the record that the
+            // presentation was seen at least once.
             val (revibeIntroSeen, setRevibeIntroSeen) = rememberPreference(RevibeIntroSeenKey, defaultValue = false)
             val (introReplayRequest, setIntroReplayRequest) = rememberPreference(IntroReplayRequestKey, defaultValue = 0L)
             var showIntroVideo by remember { mutableStateOf(false) }
             LaunchedEffect(Unit) {
-                if (!revibeIntroSeen && !revibeWelcomeSeen) showIntroVideo = true
+                if (!revibeIntroSeen) showIntroVideo = true
             }
             LaunchedEffect(introReplayRequest) {
                 if (introReplayRequest > 0L) showIntroVideo = true
@@ -1124,7 +1122,21 @@ class MainActivity : ComponentActivity() {
                 pureBlack = pureBlack,
                 highContrastCompat = highContrastCompat,
             ) {
-                if (legalVersion < LEGAL_VERSION) {
+                // 2.0 stage 2: the official intro video is the very first thing on a cold
+                // start — before the legal gate, the welcome presentation and Home. It is
+                // skippable, finishes by itself, and never blocks if the asset is missing
+                // or fails (IntroVideoScreen handles both). The rest of the app is not
+                // composed behind the legal gate until the intro has been dismissed.
+                if (showIntroVideo) {
+                    IntroVideoScreen(
+                        onFinished = {
+                            setRevibeIntroSeen(true)
+                            if (introReplayRequest > 0L) setIntroReplayRequest(0L)
+                            showIntroVideo = false
+                        },
+                    )
+                }
+                if (!showIntroVideo && legalVersion < LEGAL_VERSION) {
                     LegalGateScreen(onAccept = {
                         setLegalVersion(LEGAL_VERSION)
                         setLegalAcceptedAt(System.currentTimeMillis())
@@ -2667,8 +2679,9 @@ class MainActivity : ComponentActivity() {
                             // recreates the activity with the stack restored, wizard included, and
                             // this ran again on top of it, so there were two, and Done on the top
                             // one left the other showing with no way forward.
-                            // The REVIBE presentation comes first: while it is up the wizard waits,
-                            // so the first thing a new listener sees is the welcome, not a form.
+                            // The welcome comes after the intro, which the theme composes
+                            // above this one: so the first thing a new listener sees
+                            // is the intro, not a form.
                             LaunchedEffect(showRevibeWelcome, oobeStatus) {
                                 if (showRevibeWelcome) return@LaunchedEffect
                                 val alreadyOpen = runCatching { navController.getBackStackEntry("setup_wizard") }.isSuccess
@@ -2689,21 +2702,6 @@ class MainActivity : ComponentActivity() {
                                     modifier = Modifier
                                         .fillMaxSize()
                                         .zIndex(10f),
-                                )
-                            }
-
-                            // Above the welcome presentation: the first thing a new install sees
-                            // is the official intro video, once. Replay from About lands here too.
-                            if (showIntroVideo) {
-                                IntroVideoScreen(
-                                    onFinished = {
-                                        setRevibeIntroSeen(true)
-                                        if (introReplayRequest > 0L) setIntroReplayRequest(0L)
-                                        showIntroVideo = false
-                                    },
-                                    modifier = Modifier
-                                        .fillMaxSize()
-                                        .zIndex(20f),
                                 )
                             }
 

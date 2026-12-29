@@ -40,15 +40,12 @@ import java.time.LocalTime
  * REVIBE's home hero. The Home rows and their playback callbacks are untouched; this is only the
  * first card in the list.
  *
- * It signs the app with the name and mark chosen in Aparência, greets the listener by the hour, and
- * carries the Christmas layer when the season is on: snow inside the card's own bounds, a seasonal
- * badge, and the holiday mark. All of it is optional and disappears the moment the season is off or
- * the device is in Performance mode.
+ * It signs the app with the name and mark chosen in Aparência and greets the listener by the hour.
+ * Permanent identity only: no seasonal layers, banners or decorations.
  */
 @Composable
 fun RevibeHomeHeader(modifier: Modifier = Modifier) {
     val shape = RevibeTokens.Shapes.Panel
-    val seasonal = RevibeBrand.seasonActive()
     val brandName = RevibeBrand.appName
     val hour = LocalTime.now().hour
     val greeting = when {
@@ -66,7 +63,7 @@ fun RevibeHomeHeader(modifier: Modifier = Modifier) {
             .background(
                 Brush.linearGradient(
                     listOf(
-                        RevibeTokens.AccentDeep.copy(alpha = if (seasonal) 0.34f else 0.42f),
+                        RevibeTokens.AccentDeep.copy(alpha = 0.42f),
                         RevibeTokens.SurfaceRaised,
                         RevibeTokens.Surface,
                     )
@@ -74,15 +71,10 @@ fun RevibeHomeHeader(modifier: Modifier = Modifier) {
             )
             .border(
                 width = 1.dp,
-                color = if (seasonal) RevibeTokens.AccentBright.copy(alpha = 0.22f)
-                else Color.White.copy(alpha = 0.09f),
+                color = Color.White.copy(alpha = 0.09f),
                 shape = shape,
             )
     ) {
-        if (seasonal) {
-            RevibeSnowfall(Modifier.fillMaxSize())
-        }
-
         Column(
             modifier = Modifier.padding(horizontal = 20.dp, vertical = 18.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp),
@@ -126,23 +118,12 @@ fun RevibeHomeHeader(modifier: Modifier = Modifier) {
 
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 HeaderBadge(
-                    text = if (seasonal) {
-                        stringResource(R.string.revibe_season_badge)
-                    } else {
-                        stringResource(R.string.revibe_edition_badge)
-                    },
-                    highlighted = seasonal,
+                    text = stringResource(R.string.revibe_edition_badge),
+                    highlighted = false,
                 )
                 HeaderBadge(
                     text = stringResource(R.string.revibe_catalog_original),
                     highlighted = false,
-                )
-            }
-            if (seasonal) {
-                Text(
-                    text = stringResource(R.string.revibe_christmas_summary),
-                    style = RevibeTypography.labelSmall,
-                    color = RevibeTokens.AccentBright,
                 )
             }
         }

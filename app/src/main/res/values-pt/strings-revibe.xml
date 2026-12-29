@@ -13,7 +13,6 @@
     <string name="revibe_greeting_evening">Boa noite.</string>
     <string name="revibe_greeting_night">Ainda acordado?</string>
     <string name="revibe_edition_badge">EDIÇÃO REVIBE</string>
-    <string name="revibe_season_badge">EDIÇÃO DE NATAL</string>
 
     <!-- ReVibe Charts -->
     <string name="revibe_charts">ReVibe Charts</string>
@@ -50,17 +49,11 @@
     <string name="revibe_logo_wordmark">Original</string>
     <string name="revibe_logo_minimal">Minimalista</string>
     <string name="revibe_logo_monochrome">Monocromática</string>
-    <string name="revibe_logo_holiday">Natal</string>
     <string name="revibe_app_name_title">Nome do aplicativo</string>
     <string name="revibe_app_name_summary">Nome usado dentro do ReVibe. O nome do ícone na tela inicial é definido pelo sistema e não pode mudar em tempo de execução; pacote, identificador e assinatura não são alterados.</string>
-    <string name="revibe_christmas_title">Edição de Natal</string>
-    <string name="revibe_christmas_summary">Detalhes sazonais discretos na identidade e na tela inicial.</string>
-    <string name="revibe_christmas_off">Desativada</string>
-    <string name="revibe_christmas_on">Ativada</string>
-    <string name="revibe_christmas_auto">Automática (de 1º/12 a 6/1)</string>
     <string name="revibe_performance_group">Desempenho</string>
     <string name="revibe_performance_title">Modo de desempenho</string>
-    <string name="revibe_performance_summary">Reduz cache de imagens, neve, animações decorativas e extração de cores em aparelhos limitados.</string>
+    <string name="revibe_performance_summary">Reduz cache de imagens, animações decorativas e extração de cores em aparelhos limitados.</string>
     <string name="revibe_performance_balanced">Equilibrado</string>
     <string name="revibe_performance_saver">Economia</string>
 </resources>

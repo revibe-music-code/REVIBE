@@ -31,12 +31,14 @@ val AppBarHeight = 64.dp
 val ListItemHeight = 64.dp
 val SuggestionItemHeight = 56.dp
 val SearchFilterHeight = 48.dp
-val ListThumbnailSize = 48.dp
-val GridThumbnailHeight = 96.dp
+// 2.0: covers carry the screens. Bigger grid artwork and rounder corners everywhere the
+// shared constants reach (Home shelves, library grids, lists) instead of per-screen sizes.
+val ListThumbnailSize = 52.dp
+val GridThumbnailHeight = 118.dp
 val AlbumThumbnailSize = 144.dp
 
-val ThumbnailCornerRadius = 6.dp
-val AlbumCornerRadius = 16.dp
+val ThumbnailCornerRadius = 10.dp
+val AlbumCornerRadius = 20.dp
 val MenuCornerRadius = 16.dp
 val DialogCornerRadius = 32.dp
 

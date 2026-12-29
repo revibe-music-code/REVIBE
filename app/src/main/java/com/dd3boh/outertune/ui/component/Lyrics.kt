@@ -43,6 +43,7 @@ import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.MoreHoriz
+import androidx.compose.material.icons.rounded.Translate
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LocalTextStyle
 import androidx.compose.material3.MaterialTheme
@@ -125,6 +126,8 @@ import com.dd3boh.outertune.extensions.isPowerSaver
 import com.dd3boh.outertune.lyrics.LyricsShare
 import com.dd3boh.outertune.lyrics.LyricsTiming
 import com.dd3boh.outertune.lyrics.LyricsLatin
+import com.dd3boh.outertune.lyrics.LyricsTranslation
+import com.dd3boh.outertune.utils.RevibeLocale
 import com.dd3boh.outertune.lyrics.latinTools
 import com.dd3boh.outertune.lyrics.LyricsVideoPlan
 import com.dd3boh.outertune.models.MediaMetadata
@@ -219,6 +222,14 @@ fun Lyrics(
 
     val lines: SnapshotStateList<LyricLine> = remember { mutableStateListOf<LyricLine>() }
 
+    // Translated view (2.0 stage 2): the translation of the sung lines only, kept with the
+    // lyrics it was made from (like the Latin one below), plus the untouched lines to go
+    // back to. Reset whenever the lyrics change, in the effect below.
+    var showTranslated by remember { mutableStateOf(false) }
+    var translated by remember { mutableStateOf<Pair<SemanticLyrics, List<String>>?>(null) }
+    var translationFailed by remember { mutableStateOf(false) }
+    var originalBackup by remember { mutableStateOf<List<LyricLine>?>(null) }
+
     val isSynced = remember(lyricsModel) {
         lyricsModel is SemanticLyrics.SyncedLyrics
     }
@@ -287,6 +298,10 @@ fun Lyrics(
 
     LaunchedEffect(lyricsModel) {
         lines.clear()
+        showTranslated = false
+        translated = null
+        translationFailed = false
+        originalBackup = null
         // Picks belong to the lyrics they were made in, and other lyrics end the picking. The same
         // ones coming back, as they do when the view is made anew, keep it; none yet is no change.
         if (lyricsModel != null && keep.pickedIn != lyricsModel) {
@@ -329,6 +344,61 @@ fun Lyrics(
         latin = model to withContext(Dispatchers.Default) { LyricsLatin.of(sung, tools) }
     }
     val latinLines = latin?.takeIf { it.first === lyricsModel }?.second
+
+    // Translation (2.0 stage 2): on-device (LyricsTranslation), off the main thread, and
+    // only ever a view over [lines] — playback is never involved, so a slow model download
+    // cannot stall the music. Failures land in [translationFailed] and leave the original
+    // lyrics on screen.
+    LaunchedEffect(lyricsModel, showTranslated) {
+        val model = lyricsModel
+        if (!showTranslated || model == null || model == uninitializedLyric) return@LaunchedEffect
+        if (translated?.first === model) return@LaunchedEffect
+        translationFailed = false
+        val sung = if (model is SemanticLyrics.SyncedLyrics) {
+            model.text.filterNot { it.isTranslated }.map { it.text }
+        } else {
+            model.unsyncedText.map { it.first }
+        }
+        if (sung.isEmpty()) {
+            translationFailed = true
+            return@LaunchedEffect
+        }
+        val targetTag = RevibeLocale.storedTag(context) ?: RevibeLocale.defaultTagFor()
+        val result = withContext(Dispatchers.Default) {
+            LyricsTranslation.translate(context, songId ?: model.hashCode().toString(), sung, targetTag)
+        }
+        result.fold(
+            onSuccess = { translated = model to it },
+            onFailure = { translationFailed = true },
+        )
+    }
+    val translatedLines = translated?.takeIf { it.first === lyricsModel }?.second
+
+    // Swaps the sung lines' texts in place, 1:1 and keeping every original timestamp:
+    // words are dropped because their character ranges belong to the original text (the
+    // karaoke falls back to per-line progress), and provider translations already in the
+    // file stay untouched. Toggling off restores the exact original lines from the backup.
+    LaunchedEffect(showTranslated, translatedLines, lyricsModel) {
+        val sungTranslated = translatedLines
+        val backup = originalBackup
+        if (showTranslated && sungTranslated != null && backup == null && lines.isNotEmpty()) {
+            val original = lines.toList()
+            var next = 0
+            val swapped = original.map { line ->
+                if (line.isTranslated || next >= sungTranslated.size) line
+                else line.copy(text = sungTranslated[next++], words = null, isTranslated = false)
+            }
+            if (next == sungTranslated.size) {
+                originalBackup = original
+                lines.clear()
+                lines.addAll(swapped)
+            }
+        } else if (!showTranslated && backup != null) {
+            originalBackup = null
+            lines.clear()
+            lines.addAll(backup)
+        }
+    }
 
     val textColor = MaterialTheme.colorScheme.secondary
     val prevTextColor = MaterialTheme.colorScheme.primary
@@ -923,6 +993,19 @@ fun Lyrics(
         }
 
         mediaMetadata?.let { mediaMetadata ->
+            if (showTranslated && translatedLines == null) {
+                Text(
+                    text = stringResource(
+                        if (translationFailed) R.string.revibe_lyrics_translation_failed
+                        else R.string.revibe_lyrics_translating
+                    ),
+                    style = MaterialTheme.typography.labelMedium,
+                    color = if (translationFailed) MaterialTheme.colorScheme.error else textColor,
+                    modifier = Modifier
+                        .align(Alignment.BottomCenter)
+                        .padding(start = 16.dp, end = 16.dp, bottom = bottomPadding + 58.dp),
+                )
+            }
             // While lines are picked the view's own two buttons give way to the bar that shares
             // them: neither closing the lyrics nor their menu is what anybody picking lines is after.
             // The timing bar takes their place the same way while the lyrics are being moved.
@@ -950,6 +1033,18 @@ fun Lyrics(
                     .align(Alignment.BottomEnd)
                     .padding(end = 12.dp, bottom = bottomPadding)
             ) {
+                IconButton(
+                    onClick = { showTranslated = !showTranslated }
+                ) {
+                    Icon(
+                        imageVector = Icons.Rounded.Translate,
+                        contentDescription = stringResource(
+                            if (showTranslated) R.string.revibe_lyrics_show_original
+                            else R.string.revibe_lyrics_show_translated
+                        ),
+                        tint = if (showTranslated) MaterialTheme.colorScheme.primary else textColor,
+                    )
+                }
                 IconButton(
                     onClick = { onShowLyricsChange(false) }
                 ) {

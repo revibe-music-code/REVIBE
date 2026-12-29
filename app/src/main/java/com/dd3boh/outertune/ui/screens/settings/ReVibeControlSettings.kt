@@ -117,13 +117,6 @@ fun ReVibeControlSettings(
         columnModifier = Modifier.padding(horizontal = 16.dp),
     ) {
         PreferenceGroupTitle(title = stringResource(R.string.revibe_control_title))
-        if (RevibeBrand.seasonActive()) {
-            Text(
-                text = stringResource(R.string.revibe_season_badge),
-                style = MaterialTheme.typography.labelSmall,
-                color = MaterialTheme.colorScheme.primary,
-            )
-        }
         ElevatedCard(modifier = Modifier.fillMaxWidth()) {
             SwitchPreference(
                 title = { Text(stringResource(R.string.revibe_control_enable)) },

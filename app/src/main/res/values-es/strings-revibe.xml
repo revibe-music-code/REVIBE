@@ -13,6 +13,15 @@
     <string name="revibe_theme_system">Sistema</string>
     <string name="revibe_home_podcasts">Podcasts para ti</string>
     <string name="revibe_volume">Volumen</string>
+    <string name="revibe_lyrics_show_translated">Traducir la letra</string>
+    <string name="revibe_lyrics_show_original">Ver la letra original</string>
+    <string name="revibe_lyrics_translating">Traduciendo la letra…</string>
+    <string name="revibe_lyrics_translation_failed">No se pudo traducir ahora. Revisa tu conexión para descargar el modelo del idioma.</string>
+    <string name="revibe_video_music">Video musical</string>
+    <string name="revibe_video_unavailable">Ningún formato de video disponible para esta pista en la fuente.</string>
+    <string name="revibe_video_loading">Cargando video…</string>
+    <string name="revibe_video_back_to_audio">Volver al audio</string>
+    <string name="revibe_video_fullscreen">Pantalla completa</string>
     <string name="new_revibe20_intro_title">Video de introducción oficial</string>
     <string name="new_revibe20_intro_body">En la primera apertura, ReVibe aparece en video por unos segundos. Puedes verlo de nuevo en Acerca de → Ver el video de introducción.</string>
     <string name="new_revibe20_bar_title">Inicio, Buscar y Biblioteca</string>

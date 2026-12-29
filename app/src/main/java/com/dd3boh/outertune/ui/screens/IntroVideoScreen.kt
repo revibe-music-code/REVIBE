@@ -27,17 +27,18 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.media3.common.MediaItem
+import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
 import androidx.media3.exoplayer.ExoPlayer
 import com.dd3boh.outertune.R
 
 /**
- * The official 2.0 introduction video (`assets/intro/revibe_intro.mp4`), shown only on the
- * first run and on demand from About. It plays in place of a splash: a vertical clip filling
- * the screen, skippable at any moment, and worthless to block on.
+ * The official 2.0 introduction video (`assets/intro/revibe_intro.mp4`): the presentation of
+ * the app itself, played on every cold start before the legal gate, the welcome and Home,
+ * and on demand from About. A vertical clip filling the screen, skippable at any moment.
  *
- * If the asset is missing (a source build without it, a fresh clone before the file is
- * dropped in) this finishes immediately instead of holding the welcome hostage.
+ * If the asset is missing or fails to play (a source build without it, a fresh clone before
+ * the file is dropped in) this finishes immediately instead of holding the start hostage.
  */
 const val INTRO_ASSET_PATH = "intro/revibe_intro.mp4"
 
@@ -70,6 +71,11 @@ fun IntroVideoScreen(
         val listener = object : Player.Listener {
             override fun onPlaybackStateChanged(playbackState: Int) {
                 if (playbackState == Player.STATE_ENDED) onFinished()
+            }
+
+            // A broken or undecodable asset must never hold the app hostage.
+            override fun onPlayerError(error: PlaybackException) {
+                onFinished()
             }
         }
         player.addListener(listener)

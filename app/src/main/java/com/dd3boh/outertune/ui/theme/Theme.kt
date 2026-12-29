@@ -32,7 +32,7 @@ import com.google.material.color.hct.Hct
 import com.google.material.color.scheme.SchemeTonalSpot
 import com.google.material.color.score.Score
 
-// REVIBE's signature accent: the orange the brand is recognised by.
+// REVIBE's signature accent: the red the 2.0 brand is recognised by.
 val DefaultThemeColor = Color(0xFFFF2E2E)
 
 @Composable
@@ -89,11 +89,11 @@ fun OuterTuneTheme(
                 primary = RevibeTokens.AccentDeep,
                 onPrimary = Color.White,
                 primaryContainer = RevibeTokens.Accent.copy(alpha = 0.32f),
-                onPrimaryContainer = Color(0xFF241540),
+                onPrimaryContainer = Color(0xFF2B0A0A),
                 secondary = RevibeTokens.AccentDeep,
                 onSecondary = Color.White,
                 secondaryContainer = RevibeTokens.Accent.copy(alpha = 0.22f),
-                onSecondaryContainer = Color(0xFF241540),
+                onSecondaryContainer = Color(0xFF2B0A0A),
                 outline = RevibeTokens.TextMuted,
                 error = Color(0xFFB3263C),
             )

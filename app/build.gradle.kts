@@ -251,10 +251,8 @@ android {
 
 
     aboutLibraries {
-        offlineMode = true
-
         collect {
-            fetchRemoteLicense = false
+            fetchRemoteLicense = true
             fetchRemoteFunding = false
             filterVariants.addAll("release")
             // Libraries built from source rather than taken from Maven, which the plugin cannot see:
@@ -271,7 +269,7 @@ android {
             // Define the strict mode, will fail if the project uses licenses not allowed
             strictMode = com.mikepenz.aboutlibraries.plugin.StrictMode.FAIL
             // Allowed set of licenses, this project will be able to use without build failure
-            allowedLicenses.addAll("Apache-2.0", "BSD-3-Clause", "GNU LESSER GENERAL PUBLIC LICENSE, Version 2.1", "GNU GENERAL PUBLIC LICENSE, Version 3", "GPL-3.0-only", "GPL-3.0-or-later", "EPL-2.0", "MIT", "MPL-2.0", "Public Domain", "Android Software Development Kit License", "ASDKL")
+            allowedLicenses.addAll("Apache-2.0", "BSD-3-Clause", "GNU LESSER GENERAL PUBLIC LICENSE, Version 2.1", "GNU GENERAL PUBLIC LICENSE, Version 3", "GPL-3.0-only", "GPL-3.0-or-later", "EPL-2.0", "MIT", "MPL-2.0", "Public Domain", "Android Software Development Kit License", "ASDKL", "ML Kit Terms of Service", "Other")
 
             // Full license text for license IDs mentioned here will be included, even if no detected dependency uses them.
              additionalLicenses.addAll("apache_2_0", "gpl_2_1") // taglib, ffMpeg in ffMetadataEx
@@ -371,6 +369,10 @@ dependencies {
     // Analytics is deliberately not included.
     implementation(platform(libs.firebase.bom))
     implementation(libs.firebase.messaging)
+
+    // On-device lyrics translation (stage 2): model per language pair, downloaded once.
+    implementation(libs.mlkit.translate)
+    implementation(libs.mlkit.language.id)
 
     coreLibraryDesugaring(libs.desugaring)
 

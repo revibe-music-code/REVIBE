@@ -35,7 +35,7 @@ val BackAnimationsKey = booleanPreferencesKey("backAnimations")
 
 /**
  * REVIBE's own identity: the accent colour, the mark, the name the interface signs itself with,
- * the Christmas edition, and how much the interface may cost.
+ * and how much the interface may cost.
  *
  * The launcher label cannot be changed at runtime on Android; [RevibeAppNameKey] therefore renames
  * the app inside REVIBE (Home, About, player) and never touches the package, the signature or the
@@ -44,7 +44,6 @@ val BackAnimationsKey = booleanPreferencesKey("backAnimations")
 val RevibeAccentKey = stringPreferencesKey("revibeAccent")
 val RevibeLogoKey = stringPreferencesKey("revibeLogo")
 val RevibeAppNameKey = stringPreferencesKey("revibeAppName")
-val ChristmasModeKey = stringPreferencesKey("revibeChristmasMode")
 val PerformanceModeKey = stringPreferencesKey("revibePerformanceMode")
 
 /**

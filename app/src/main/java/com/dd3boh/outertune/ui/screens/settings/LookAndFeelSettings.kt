@@ -73,8 +73,8 @@ fun LookAndFeelSettings(
         }
         Spacer(modifier = Modifier.height(16.dp))
 
-        // REVIBE's own identity: colour, mark, internal name and the Christmas edition. Kept apart
-        // from the inherited appearance rows so a user looking for "make it mine" finds it at once.
+        // REVIBE's own identity: colour, mark and internal name. Kept apart from the inherited
+        // appearance rows so a user looking for "make it mine" finds it at once.
         PreferenceGroupTitle(
             title = stringResource(R.string.revibe_appearance_personalization)
         )

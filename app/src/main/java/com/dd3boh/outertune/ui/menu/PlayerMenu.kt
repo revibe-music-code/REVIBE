@@ -34,6 +34,7 @@ import androidx.compose.material.icons.rounded.Route
 import androidx.compose.material.icons.rounded.LibraryAdd
 import androidx.compose.material.icons.rounded.LibraryAddCheck
 import androidx.compose.material.icons.rounded.Lyrics
+import androidx.compose.material.icons.rounded.PlayCircle
 import androidx.compose.material.icons.rounded.FilterCenterFocus
 import androidx.compose.material.icons.rounded.Radio
 import androidx.compose.material.icons.rounded.RemoveCircleOutline
@@ -354,6 +355,19 @@ fun PlayerMenu(
             onDismiss()
             if (!showLyrics) ActivityLog.note(context, database, mediaMetadata.id, SignalKind.LYRICS)
             showLyrics = !showLyrics
+        }
+        if (!mediaMetadata.isLocal) {
+            // 2.0 stage 2: music video from the same source. The screen resolves a real
+            // video format for this id and says so plainly when the source offers none;
+            // nothing here pretends a video exists for every track.
+            GridMenuItem(
+                icon = Icons.Rounded.PlayCircle,
+                title = R.string.revibe_video_music
+            ) {
+                navController.navigate("music_video/${mediaMetadata.id}")
+                playerBottomSheetState.collapseSoft()
+                onDismiss()
+            }
         }
         GridMenuItem(
             icon = Icons.Rounded.Info,

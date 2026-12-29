@@ -2287,6 +2287,40 @@ object YTPlayerUtils {
      * because an address from this request names nobody. This one is still what a play reports
      * to when that gives no address or is not made, and what a song's length is asked of.
      */
+    /**
+     * The best playable video stream url for [videoId] (2.0 stage 2, music videos), or null
+     * when the source offers no video format for it that passes a HEAD check.
+     *
+     * Preference: a muxed format (audio+video in one file, from `streamingData.formats`)
+     * when the answer carries one, otherwise the tallest adaptive video format at or under
+     * 1080p. The url goes through the same deciphering as audio ([findUrlOrNull]) and the
+     * same HEAD validation ([streamStatus]); candidates are tried best-first and a format
+     * whose url is refused is skipped, never presented as working.
+     */
+    suspend fun findVideoStreamUrl(videoId: String): String? {
+        val response = playerResponseForMetadata(videoId).getOrNull() ?: return null
+        val streaming = response.streamingData ?: return null
+        val muxed = streaming.formats.orEmpty().filter {
+            !it.isAudio && it.audioQuality != null && it.mimeType.startsWith("video/")
+        }
+        val adaptive = streaming.adaptiveFormats.filter {
+            !it.isAudio && it.mimeType.startsWith("video/")
+        }
+        val pool = muxed.ifEmpty { adaptive }
+        if (pool.isEmpty()) return null
+        val byQuality = compareByDescending<PlayerResponse.StreamingData.Format> { it.height ?: 0 }
+            .thenByDescending { it.bitrate }
+        val atMost1080 = pool.filter { (it.height ?: 0) in 1..1080 }
+        val candidates = (atMost1080.ifEmpty { pool }).sortedWith(byQuality).take(4)
+        for (format in candidates) {
+            val url = findUrlOrNull(format, videoId) ?: format.url?.takeIf { it.isNotBlank() }
+            if (url == null) continue
+            val status = streamStatus(url)
+            if (status == null || status in 200..399) return url
+        }
+        return null
+    }
+
     suspend fun playerResponseForMetadata(
         videoId: String,
         playlistId: String? = null,
