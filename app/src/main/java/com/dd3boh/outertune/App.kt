@@ -17,6 +17,7 @@ import com.dd3boh.outertune.utils.BuiltInKeys
 import android.webkit.CookieManager
 import android.os.Looper
 import android.os.Handler
+import android.app.ActivityManager
 import android.app.Application
 import android.content.Context
 import android.util.Log
@@ -50,6 +51,8 @@ import com.dd3boh.outertune.constants.LastLikeSongSyncKey
 import com.dd3boh.outertune.constants.LastPlaylistSyncKey
 import com.dd3boh.outertune.constants.LastRecentActivitySyncKey
 import com.dd3boh.outertune.constants.MaxImageCacheSizeKey
+import com.dd3boh.outertune.constants.PerformanceModeKey
+import com.dd3boh.outertune.constants.PerformanceMode
 import com.dd3boh.outertune.constants.ProxyEnabledKey
 import com.dd3boh.outertune.constants.ProxyTypeKey
 import com.dd3boh.outertune.constants.ProxyUrlKey
@@ -265,8 +268,24 @@ class App : Application(), SingletonImageLoader.Factory {
         }
     }
 
+    /**
+     * Devices Android itself calls low-RAM, or that give the app a small heap, get the lighter
+     * image budget even before the user opens Performance settings. The explicit setting can still
+     * ask for it on a powerful phone.
+     */
+    private fun limitedDevice(): Boolean {
+        val manager = getSystemService(Context.ACTIVITY_SERVICE) as? ActivityManager ?: return false
+        return manager.isLowRamDevice || Runtime.getRuntime().maxMemory() <= 256L * 1024 * 1024
+    }
+
     override fun newImageLoader(context: PlatformContext): ImageLoader {
-        val cacheSize = dataStore[MaxImageCacheSizeKey]
+        val limited = dataStore[PerformanceModeKey].toEnum(defaultValue = PerformanceMode.BALANCED) ==
+            PerformanceMode.SAVER || limitedDevice()
+        val configured = dataStore[MaxImageCacheSizeKey]
+        // A third of the heap on a normal phone, an eighth on a limited one: covers stay cached,
+        // but lists stop fighting the player for memory. Never raise the user's own ceiling.
+        val memoryFraction = if (limited) 0.12 else 0.3
+        val cacheSize = if (limited && configured != null) minOf(configured, 96) else configured
 
         // will crash app if you set to 0 after cache starts being used
         if (cacheSize == 0) {
@@ -282,7 +301,7 @@ class App : Application(), SingletonImageLoader.Factory {
                 .allowHardware(false)
                 .memoryCache {
                     MemoryCache.Builder()
-                        .maxSizePercent(context, 0.3)
+                        .maxSizePercent(context, memoryFraction)
                         .build()
                 }
                 .diskCachePolicy(CachePolicy.DISABLED)
@@ -313,7 +332,7 @@ class App : Application(), SingletonImageLoader.Factory {
             //   SessionBitmapLoader, whose output is parcelled to the media session
             .memoryCache {
                 MemoryCache.Builder()
-                    .maxSizePercent(context, 0.3)
+                    .maxSizePercent(context, memoryFraction)
                     .build()
             }
             .diskCache(

@@ -8,7 +8,7 @@ import com.zionhuang.innertube.YouTube
 import com.zionhuang.innertube.models.WatchEndpoint
 
 object YouTubeLyricsProvider : LyricsProvider {
-    override val name = "YouTube Music"
+    override val name = "ReVibe Music"
 
     // The lyrics tab is plain words.
     override val offersSynced = false

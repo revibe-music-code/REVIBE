@@ -1,0 +1,181 @@
+# TERMOS DE USO
+## ReVibe Music
+
+**Última atualização: 19 de novembro de 2026**
+
+Bem-vindo ao ReVibe Music.
+
+Estes Termos de Uso estabelecem as condições gerais de acesso e utilização do aplicativo ReVibe Music, de suas funcionalidades e de suas integrações com serviços externos.
+
+Ao utilizar o aplicativo, o usuário declara que teve acesso a estes termos e que compreende as condições aplicáveis à utilização do serviço.
+
+Caso não concorde com alguma disposição, deverá deixar de utilizar as funcionalidades correspondentes.
+
+## 1. Sobre o ReVibe Music
+
+O ReVibe Music é um aplicativo Android desenvolvido para oferecer funcionalidades relacionadas à experiência musical e integrações com serviços externos, com catálogo original do ReVibe.
+
+O aplicativo também utiliza o ReVibe Control, uma plataforma administrativa destinada ao gerenciamento de versões, notificações e integrações técnicas.
+
+O ReVibe poderá disponibilizar funcionalidades gratuitas e modificar sua experiência conforme a evolução do projeto.
+
+## 2. Cadastro e acesso
+
+O cadastro de uma conta própria no ReVibe não é obrigatório para a utilização básica do aplicativo.
+
+Algumas funcionalidades podem depender de autenticação em serviços externos.
+
+Quando o usuário utilizar mecanismos de autenticação do Google ou de outros fornecedores, deverá observar também as condições e políticas desses serviços.
+
+O ReVibe não solicita a senha da conta Google do usuário.
+
+O usuário é responsável por manter a segurança de suas contas externas e por utilizar os mecanismos oficiais de autenticação.
+
+## 3. Público e idade
+
+O ReVibe Music é destinado a usuários de todas as idades.
+
+A utilização por crianças e adolescentes deverá respeitar a legislação aplicável, inclusive as disposições relativas à proteção de menores e ao tratamento de seus dados pessoais.
+
+Quando necessário, a participação dos responsáveis legais deverá ser observada.
+
+## 4. Utilização do aplicativo
+
+O usuário compromete-se a utilizar o ReVibe Music de maneira lícita, responsável e compatível com sua finalidade.
+
+Não é permitido:
+
+- Utilizar o aplicativo para atividades ilegais.
+- Tentar comprometer a segurança ou a estabilidade do aplicativo.
+- Explorar vulnerabilidades de maneira não autorizada.
+- Realizar engenharia reversa ou modificar componentes protegidos, salvo quando permitido pela legislação aplicável.
+- Distribuir versões modificadas de maneira que viole direitos de terceiros.
+- Utilizar o ReVibe Control sem autorização administrativa.
+- Tentar acessar informações ou recursos restritos a administradores.
+- Utilizar o serviço de forma que prejudique outros usuários ou fornecedores.
+
+## 5. Serviços de terceiros
+
+O ReVibe Music pode integrar serviços externos, incluindo Google e outros fornecedores necessários ao funcionamento de determinadas funcionalidades.
+
+O catálogo musical disponibilizado é original do ReVibe.
+
+Esses serviços possuem seus próprios termos, políticas de privacidade, requisitos técnicos e condições de disponibilidade.
+
+O usuário deverá respeitar as regras aplicáveis a cada serviço externo utilizado.
+
+O ReVibe não é responsável por decisões independentes de fornecedores externos, como alterações de funcionalidades, indisponibilidade, restrições de acesso ou mudanças em suas políticas.
+
+A integração com serviços externos não significa que o ReVibe seja proprietário ou controlador de todos os conteúdos disponibilizados por esses serviços.
+
+## 6. Direitos autorais e propriedade intelectual
+
+A marca ReVibe Music, sua identidade visual, seus elementos gráficos, seus componentes de software, seu catálogo original e demais materiais próprios são protegidos pela legislação aplicável.
+
+A utilização do aplicativo não concede ao usuário propriedade sobre esses elementos.
+
+Os conteúdos disponibilizados por serviços externos permanecem sujeitos aos direitos de seus respectivos titulares.
+
+O usuário deverá respeitar direitos autorais, licenças, condições de utilização e demais direitos de propriedade intelectual.
+
+Nada nestes termos concede ao ReVibe direitos sobre obras de terceiros que não tenham sido expressamente licenciados ou autorizados.
+
+## 7. Notificações
+
+O ReVibe pode enviar notificações relacionadas ao funcionamento do aplicativo, avisos, atualizações e outras comunicações compatíveis com suas funcionalidades.
+
+O usuário poderá desativar os alertas pelas configurações disponíveis no aplicativo ou no Android.
+
+A desativação dos alertas não implica necessariamente a remoção do registro técnico do dispositivo no sistema de notificações.
+
+O registro técnico pode ser removido pela opção **Apagar conta**, nas configurações do aplicativo.
+
+O funcionamento das notificações também depende dos serviços externos e das permissões concedidas pelo sistema operacional.
+
+## 8. Atualizações
+
+O ReVibe poderá disponibilizar novas versões por meio do ReVibe Control e de plataformas externas de distribuição.
+
+As atualizações podem incluir correções, melhorias, alterações visuais, modificações de compatibilidade e novos recursos.
+
+A instalação de atualizações distribuídas por APK poderá exigir confirmação e autorização do usuário pelo Android.
+
+O usuário deve verificar a origem dos arquivos antes de instalar versões do aplicativo.
+
+O ReVibe poderá retirar versões antigas de circulação quando necessário por motivos técnicos, de segurança ou compatibilidade.
+
+## 9. Disponibilidade do serviço
+
+O ReVibe busca manter suas funcionalidades disponíveis, mas não garante funcionamento ininterrupto.
+
+O serviço poderá sofrer interrupções decorrentes de:
+
+- Manutenções técnicas.
+- Atualizações.
+- Problemas de conectividade.
+- Falhas em fornecedores externos.
+- Incompatibilidade com determinados dispositivos.
+- Mudanças em serviços integrados.
+- Situações técnicas ou operacionais fora do controle do ReVibe.
+
+Sempre que possível, alterações relevantes poderão ser comunicadas pelos canais oficiais.
+
+## 10. Limitações e responsabilidades
+
+O usuário é responsável por utilizar o aplicativo de acordo com estes termos e com a legislação aplicável.
+
+O ReVibe não garante disponibilidade permanente de serviços externos, conteúdos de terceiros ou funcionalidades que dependam de fornecedores independentes.
+
+O aplicativo poderá apresentar erros, incompatibilidades ou limitações técnicas, especialmente durante atualizações e períodos de manutenção.
+
+Nenhuma disposição destes termos elimina direitos que sejam garantidos obrigatoriamente ao consumidor pela legislação brasileira.
+
+## 11. Segurança
+
+O usuário não deverá tentar acessar áreas administrativas, alterar releases, manipular sistemas de distribuição ou utilizar credenciais de terceiros sem autorização.
+
+O acesso ao ReVibe Control é restrito a pessoas autorizadas.
+
+Tentativas de acesso não autorizado poderão resultar em restrições de acesso e outras medidas cabíveis, respeitada a legislação aplicável.
+
+## 12. Privacidade e proteção de dados
+
+O tratamento de informações pessoais relacionadas ao ReVibe Music é explicado na Política de Privacidade.
+
+Ao utilizar o aplicativo, o usuário deverá ter acesso a essa política e às informações sobre os dados técnicos tratados, as integrações externas e os direitos previstos na LGPD.
+
+A Política de Privacidade complementa estes Termos de Uso.
+
+**Contato para assuntos de privacidade:** suporte.revibe@gmail.com.
+
+## 13. Suspensão ou encerramento de funcionalidades
+
+O ReVibe poderá modificar, suspender ou encerrar funcionalidades quando necessário por razões técnicas, operacionais, legais ou de segurança.
+
+Sempre que possível, mudanças relevantes serão comunicadas previamente.
+
+A suspensão de uma funcionalidade não deverá ser utilizada para afastar direitos obrigatórios do usuário previstos na legislação.
+
+## 14. Alterações dos Termos de Uso
+
+Estes termos poderão ser atualizados para refletir mudanças no aplicativo, nas integrações, nos serviços ou na legislação.
+
+A versão atualizada será disponibilizada pelos canais oficiais do ReVibe.
+
+A data de atualização será indicada no início do documento.
+
+## 15. Legislação e resolução de conflitos
+
+Estes termos são regidos pelas leis da República Federativa do Brasil.
+
+Eventuais controvérsias deverão ser resolvidas conforme a legislação brasileira, respeitadas as regras de competência e os direitos do consumidor.
+
+## 16. Contato oficial
+
+Para dúvidas, suporte ou comunicações relacionadas aos Termos de Uso:
+
+**E-mail: suporte.revibe@gmail.com**
+
+---
+
+**ReVibe Music — Termos de Uso.**

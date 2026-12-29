@@ -18,12 +18,12 @@
     <string name="wait_to_reconnect">Təkrar qoşulmağı gözləyin</string>
     <string name="grp_extra_scanner_settings">Əlavə yoxlayıcı tənzimləmələri</string>
     <string name="sort_by_like_date">Bəyənilmə tarixi</string>
-    <string name="create_sync_playlist_description">Qeyd: Bu, YouTube Music ilə sinxronizasiya etməyə imkan verir. Bu sonra dəyişdirilə bilməz. Sinxronlaşdırılan səslənmə siyahılarına yerli mahnılar əlavə edə bilməzsiniz.</string>
+    <string name="create_sync_playlist_description">Qeyd: Bu, ReVibe ilə sinxronizasiya etməyə imkan verir. Bu sonra dəyişdirilə bilməz. Sinxronlaşdırılan səslənmə siyahılarına yerli mahnılar əlavə edə bilməzsiniz.</string>
     <string name="sort_by_date_modified">Dəyişdirilmə tarixi</string>
     <string name="sort_by_play_count">Səslənmə sayı</string>
     <string name="create_sync_playlist">Pleylisti Sinxronlaşdır</string>
     <string name="play_count">Səslənmə sayı</string>
-    <string name="sync_progress_active">YouTube hesabı ilə sinxronizasiya edilir…</string>
+    <string name="sync_progress_active">ReVibe hesabı ilə sinxronizasiya edilir…</string>
     <string name="sync_progress_success">Sinxronizasiya tamamlandı</string>
     <string name="grp_layout">Tərtibat</string>
     <string name="grp_localization">Yerləşmə</string>
@@ -46,7 +46,7 @@
     <string name="android_auto">Android Auto</string>
     <string name="more_settings">Daha çox ayarlar</string>
     <string name="tap_show_more">Daha çox məlumat üçün klikləyin</string>
-    <string name="err_invalid_ytm_song">Musiqini oxutmaq mümkün olmadı. Yalnız YouTube Music-də əlçatan olan məzmun oxuna bilər</string>
+    <string name="err_invalid_ytm_song">Musiqini oxutmaq mümkün olmadı. Yalnız ReVibe-də əlçatan olan məzmun oxuna bilər</string>
     <string name="grp_account_sync">Hesab və sinxronizasiya</string>
     <string name="grp_behavior">Davranış</string>
     <string name="grp_library_and_content">Kitabxana və kontentlər</string>
@@ -62,13 +62,13 @@
     <string name="download_on_wifi_only_title">Yalnız Wi-Fi ilə yüklə</string>
     <string name="download_waiting_for_wifi">Növbəyə alındı. Wi-Fi əlçatan olanda yüklənəcək</string>
     <string name="err_copy_details">Xəta təfərrüatlarını kopyala</string>
-    <string name="err_youtube_busy">YouTube bu internet bağlantısına müvəqqəti olaraq musiqi verməyi dayandırıb. Səbəb nə telefonunuz, nə hesabınız, nə də bu mahnıdır — bu, öz-özünə keçib gedir. Başqa bir şəbəkə, məsələn, mobil internet, çox vaxt işləyir. Yoxsa bir az gözləyib yenidən cəhd edin.</string>
+    <string name="err_youtube_busy">ReVibe bu internet bağlantısına müvəqqəti olaraq musiqi verməyi dayandırıb. Səbəb nə telefonunuz, nə hesabınız, nə də bu mahnıdır — bu, öz-özünə keçib gedir. Başqa bir şəbəkə, məsələn, mobil internet, çox vaxt işləyir. Yoxsa bir az gözləyib yenidən cəhd edin.</string>
     <string name="grouped_player_controls">Səsləndirici düymələrini qruplaşdır</string>
     <string name="grouped_player_controls_description">Qarışdırma, keçid, oxutma və təkrar düymələrini bir şüşə zolaqda birləşdirir. Söndürsəniz, düymələr albom şəklinin üzərində ayrıca dayanır. Maye şüşə aktiv olmalıdır.</string>
     <string name="grp_updates">Yeniləmələr</string>
     <string name="liked_autodownload_backfill_description">Hələ yüklənməmiş bütün bəyənilən mahnıları yükləyir. \"Yalnız Wi-Fi\" aktivdirsə, mobil internetdə bəyəndiyiniz mahnılar növbəyə alınmır, ötürülür — buna görə Wi-Fi-a qayıdanda bundan istifadə edin. Əl ilə sildiyiniz mahnılar geri qayıdacaq.</string>
     <string name="liked_autodownload_backfill_title">Bütün bəyənilən mahnıları indi yüklə</string>
-    <string name="liked_autodownload_blocked">Fasilə verildi. YouTube bu bağlantıya müvəqqəti olaraq musiqi verməyi dayandırıb, ona görə yükləmələr xəta vermir, gözləyir. Özləri davam edəcək.</string>
+    <string name="liked_autodownload_blocked">Fasilə verildi. ReVibe bu bağlantıya müvəqqəti olaraq musiqi verməyi dayandırıb, ona görə yükləmələr xəta vermir, gözləyir. Özləri davam edəcək.</string>
     <string name="liked_autodownload_finished">%1$d bəyənilən mahnı yükləndi.</string>
     <string name="liked_autodownload_needs_wifi">Wi-Fi-a qoşulu deyilsiniz. Wi-Fi-a qoşulub yenidən cəhd edin.</string>
     <string name="liked_autodownload_nothing_to_do">Bəyənilən mahnılarınız artıq yüklənib.</string>
@@ -76,9 +76,9 @@
     <string name="liked_autodownload_stopped">Dayandırıldı. %1$d yükləndi, qalanları ləğv edildi.</string>
     <string name="loudness_repair">Mahnı səs səviyyələrini düzəlt</string>
     <string name="loudness_repair_available">Səs səviyyəsi məlumatı olmayan mahnılar üçün düzgün səviyyəni tapır ki, heç bir mahnı birdən digərlərindən uca səslənməsin. %1$d mahnıda hələ bu məlumat yoxdur. Başlamaq üçün klikləyin.</string>
-    <string name="loudness_repair_blocked">Ardıcıl bir neçə uğursuzluqdan sonra dayandırıldı, bu adətən YouTube-un fasilə istədiyini bildirir. %1$d düzəldildi. Bir az sonra yenidən cəhd edin.</string>
+    <string name="loudness_repair_blocked">Ardıcıl bir neçə uğursuzluqdan sonra dayandırıldı, bu adətən ReVibe-un fasilə istədiyini bildirir. %1$d düzəldildi. Bir az sonra yenidən cəhd edin.</string>
     <string name="loudness_repair_done">Hazırdır. %1$d mahnı düzəldildi, indi qalanları ilə eyni səs səviyyəsində səslənir.</string>
-    <string name="loudness_repair_done_partial">%1$d mahnı düzəldildi. %2$d mahnının YouTube-da səs səviyyəsi məlumatı yoxdur, onlara toxunulmadı.</string>
+    <string name="loudness_repair_done_partial">%1$d mahnı düzəldildi. %2$d mahnının ReVibe-da səs səviyyəsi məlumatı yoxdur, onlara toxunulmadı.</string>
     <string name="loudness_repair_none">Səs səviyyəsi məlumatı olmayan mahnılar üçün düzgün səviyyəni tapır ki, heç bir mahnı birdən digərlərindən uca səslənməsin. Bütün mahnılarınızda bu məlumat artıq var.</string>
     <string name="loudness_repair_offline">Mahnıların səs səviyyəsini tapmaq üçün internet bağlantısı lazımdır.</string>
     <string name="loudness_repair_running">%2$d mahnıdan %1$d-i yoxlanılır, indiyədək %3$d düzəldilib. Dayandırmaq üçün klikləyin.</string>
@@ -106,9 +106,9 @@
     <string name="update_installed_version">Quraşdırılmış versiya</string>
     <string name="update_skip">Bu versiyanı ötür</string>
     <string name="quick_picks_source">Sürətli seçimlərin mənbəyi</string>
-    <string name="quick_picks_source_youtube">YouTube Music</string>
+    <string name="quick_picks_source_youtube">ReVibe</string>
     <string name="quick_picks_source_library">Kitabxananız</string>
-    <string name="quick_picks_source_description">Sürətli seçimlər sırasındakı mahnılar haradan gəlir. YouTube Music onları hesabınız üçün seçir. Kitabxananız isə bu sıranı artıq dinlədiklərinizlə əlaqəli mahnılardan qurur. Bu, yalnız həmin sıranı dəyişir; ana ekranın qalan hissəsi hər iki halda eynidir.</string>
+    <string name="quick_picks_source_description">Sürətli seçimlər sırasındakı mahnılar haradan gəlir. ReVibe onları hesabınız üçün seçir. Kitabxananız isə bu sıranı artıq dinlədiklərinizlə əlaqəli mahnılardan qurur. Bu, yalnız həmin sıranı dəyişir; ana ekranın qalan hissəsi hər iki halda eynidir.</string>
     <string name="oobe_update_auto_description">Onu arxa planda endirir ki, istədiyiniz anda hazır olsun. Android yenə də sizdən təsdiq istəyəcək.</string>
     <string name="oobe_polls_answered">Bunu istənilən vaxt Ayarlarda, Suallar bölməsində dəyişə bilərsiniz.</string>
     <string name="poll_title">REVIBE-dan bir sual</string>
@@ -157,7 +157,7 @@
     <string name="grp_storage_and_downloads">Yaddaş və endirmələr</string>
     <string name="grp_listen_history">Dinləmə tarixçəsi</string>
     <string name="grp_search_history">Axtarış tarixçəsi</string>
-    <string name="settings_account_sync_description">YouTube Music-ə daxil olun və nəyin sinxronlaşacağını seçin.</string>
+    <string name="settings_account_sync_description">ReVibe-ə daxil olun və nəyin sinxronlaşacağını seçin.</string>
     <string name="settings_library_description">Tövsiyələrin haradan gəldiyi, dil və region, və kitabxananızda nəyin göründüyü.</string>
     <string name="settings_local_description">Bu cihazda saxlanan musiqi faylları və tətbiqin onları necə tapması.</string>
     <string name="settings_look_and_feel_description">Mövzu və rənglər, aşağıdakı bölmələr və sürüşdürmə jestləri.</string>
@@ -172,14 +172,14 @@
     <string name="song_cache_max_size">Mahnı keşinin maksimum həcmi</string>
     <string name="image_cache_max_size">Üz qabığı keşinin maksimum həcmi</string>
     <string name="max_queues_description">Tətbiqin eyni anda saxladığı növbələrin sayı. Bu saydan keçdikdə ən köhnəsi atılır.</string>
-    <string name="enable_proxy_description">YouTube Music sorğularını və yayımlarını əvvəlcə başqa serverdən keçir. Şəkillər, mahnı sözləri və tətbiqin istifadə etdiyi digər xidmətlər yenə birbaşa qoşulur. Ehtiyacınız olduğunu bilmirsinizsə, sönülü saxlayın.</string>
+    <string name="enable_proxy_description">ReVibe sorğularını və yayımlarını əvvəlcə başqa serverdən keçir. Şəkillər, mahnı sözləri və tətbiqin istifadə etdiyi digər xidmətlər yenə birbaşa qoşulur. Ehtiyacınız olduğunu bilmirsinizsə, sönülü saxlayın.</string>
     <string name="show_liked_and_downloaded_playlist_description">Bəyənilən mahnıları və endirilmiş mahnıları kitabxananızda pleylist kimi göstər.</string>
     <string name="pause_listen_history_description">Tarixçənizə mahnı əlavə etməyi dayandır. Orada artıq olan heç nə silinmir.</string>
-    <string name="pause_remote_listen_history_description">YouTube Music-ə nə oxutduğunuzu bildirməyi dayandır. Bu tətbiqin daxilindəki tarixçə hər halda davam edir.</string>
+    <string name="pause_remote_listen_history_description">ReVibe-ə nə oxutduğunuzu bildirməyi dayandır. Bu tətbiqin daxilindəki tarixçə hər halda davam edir.</string>
     <string name="clear_listen_history_description">Tətbiqin nə oxutduğunuz barədə qeyd etdiyi hər şeyi sil.</string>
     <string name="pause_search_history_description">Axtardıqlarınızı saxlamağı dayandır.</string>
     <string name="clear_search_history_description">Tətbiqin saxladığı bütün axtarışları sil.</string>
-    <string name="sync_params_description">Yalnız oxumaq o deməkdir ki, tətbiq YouTube Music hesabınızda heç vaxt heç nəyi dəyişmir. Münaqişənin həlli pleylistin burada və orada fərqli olduğu halda nə olacağını müəyyən edir.</string>
+    <string name="sync_params_description">Yalnız oxumaq o deməkdir ki, tətbiq ReVibe hesabınızda heç vaxt heç nəyi dəyişmir. Münaqişənin həlli pleylistin burada və orada fərqli olduğu halda nə olacağını müəyyən edir.</string>
     <string name="enable_lrclib_description">Sözləri LRCLIB-də axtar, bu pulsuz və icma tərəfindən qurulan sözlər bazasıdır.</string>
     <string name="enable_kugou_description">Sözləri KuGou-da axtar. Kolleksiyası genişdir və Çin musiqisi üçün ən güclüsüdür.</string>
     <string name="audio_normalization_description">Mahnılar arasında səs səviyyəsini bərabərləşdirir ki, biri qəflətən əvvəlkindən xeyli ucadan gəlməsin.</string>
@@ -188,5 +188,5 @@
     <string name="enable_dynamic_theme_description">Tətbiqin rənglərini divar kağızınızdan götür.</string>
     <string name="pure_black_description">Tünd boz əvəzinə əsl qaradan istifadə et. OLED ekranda bu, bir az batareya da qənaət edir.</string>
     <string name="min_playback_duration_short">Bir mahnının dinlənilmiş sayılması üçün nə qədəri oxunmalıdır.</string>
-    <string name="throttle_banner_title">YouTube bu bağlantını dayandırdı</string>
+    <string name="throttle_banner_title">ReVibe bu bağlantını dayandırdı</string>
 </resources>

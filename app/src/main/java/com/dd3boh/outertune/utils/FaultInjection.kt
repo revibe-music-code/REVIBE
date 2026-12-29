@@ -39,7 +39,7 @@ object FaultInjection {
         PLAYER_HANGS_VISIONOS("/player hangs for VISIONOS"),
         STREAM_STOPS("The stream stops after 1 MB, once"),
         STREAM_403("The stream gets 403 after 1 MB"),
-        SONG_GONE("The next song fetched is gone from YouTube"),
+        SONG_GONE("The next song fetched is gone from the ReVibe catalog"),
     }
 
     /** Where an interceptor sits. */

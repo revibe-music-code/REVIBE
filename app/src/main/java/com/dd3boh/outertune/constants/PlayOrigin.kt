@@ -38,7 +38,9 @@ enum class PlayOrigin(val code: Int) {
     /** A card tapped on the home screen widget: the Quick picks row, outside the app. */
     WIDGET(17),
     /** A card tapped in Discover something new, the row of songs never played. */
-    DISCOVER(18);
+    DISCOVER(18),
+    /** A song played from ReVibe Charts. */
+    CHARTS(19);
 
     companion object {
         fun fromCode(code: Int): PlayOrigin = entries.firstOrNull { it.code == code } ?: UNKNOWN

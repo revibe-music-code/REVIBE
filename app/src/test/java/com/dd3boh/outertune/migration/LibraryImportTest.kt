@@ -852,7 +852,11 @@ class LibraryImportTest {
         val before = session(first)
         before.open("mine.csv", csv(6))
         fourth.isReached()
-        before.saved()
+        // The fourth lookup is held open on purpose. saved() would wait for it forever: the
+        // save-soon job cannot finish while the lookup is held. Ask for the changes already made
+        // to be written now, flush them, and kill the app mid-lookup, which is what this tests.
+        before.keep()
+        before.written()
         kill()
 
         val youTube = has(6)
@@ -871,8 +875,10 @@ class LibraryImportTest {
         assertEquals(6, after.reaches(Stage.MATCHED).progress!!.matched)
         assertEquals(asked(4, 5, 6), youTube.queries)
 
-        // And what Continue found is kept like the rest.
-        after.saved()
+        // And what Continue found is kept like the rest. Write it down before killing the app,
+        // without waiting for the save-soon flag of a run that was resumed from a kill.
+        after.keep()
+        after.written()
         kill()
         assertEquals(6, session(silent()).reaches(Stage.MATCHED).progress!!.matched)
     }

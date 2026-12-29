@@ -7,19 +7,24 @@
  */
 package com.dd3boh.outertune.ui.screens.settings.fragments
 
+import android.widget.Toast
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.Logout
+import androidx.compose.material.icons.rounded.Delete
 import androidx.compose.material.icons.rounded.Person
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
@@ -30,6 +35,9 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.sp
 import androidx.navigation.NavController
 import com.dd3boh.outertune.App.Companion.forgetAccount
+import com.dd3boh.outertune.control.ControlSyncWorker
+import dagger.hilt.EntryPoints
+import kotlinx.coroutines.launch
 import com.dd3boh.outertune.R
 import com.dd3boh.outertune.constants.AccountChannelHandleKey
 import com.dd3boh.outertune.constants.AccountEmailKey
@@ -75,6 +83,11 @@ fun ColumnScope.AccountFrag(navController: NavController) {
     var showTokenEditor by remember {
         mutableStateOf(false)
     }
+    val scope = rememberCoroutineScope()
+    var showDeleteAccount by remember { mutableStateOf(false) }
+    var deletingAccount by remember { mutableStateOf(false) }
+    val deleteDoneMessage = stringResource(R.string.revibe_delete_account_done)
+    val deleteFailedMessage = stringResource(R.string.revibe_delete_account_failed)
 
     PreferenceEntry(
         modifier = Modifier.tourTarget(Tour.SETTING_LOGIN).settingRow(R.string.login),
@@ -102,6 +115,13 @@ fun ColumnScope.AccountFrag(navController: NavController) {
             )
         }
     }
+    PreferenceEntry(
+        modifier = Modifier.settingRow(R.string.revibe_delete_account),
+        title = { Text(stringResource(R.string.revibe_delete_account)) },
+        icon = { Icon(Icons.Rounded.Delete, null) },
+        onClick = { showDeleteAccount = true },
+    )
+
     InfoLabel(text = stringResource(R.string.account_notice_body))
 
     PreferenceEntry(
@@ -175,6 +195,46 @@ fun ColumnScope.AccountFrag(navController: NavController) {
             extraContent = {
                 InfoLabel(text = stringResource(R.string.token_adv_login_description))
             }
+        )
+    }
+
+    if (showDeleteAccount) {
+        AlertDialog(
+            onDismissRequest = { if (!deletingAccount) showDeleteAccount = false },
+            title = { Text(stringResource(R.string.revibe_delete_account)) },
+            text = { Text(stringResource(R.string.revibe_delete_account_body)) },
+            confirmButton = {
+                TextButton(
+                    enabled = !deletingAccount,
+                    onClick = {
+                        deletingAccount = true
+                        scope.launch {
+                            val done = runCatching {
+                                forgetAccount(context)
+                                EntryPoints.get(context.applicationContext, ControlSyncWorker.Deps::class.java)
+                                    .repository().deleteAccountData()
+                            }.isSuccess
+                            deletingAccount = false
+                            showDeleteAccount = false
+                            Toast.makeText(
+                                context,
+                                if (done) deleteDoneMessage else deleteFailedMessage,
+                                Toast.LENGTH_SHORT,
+                            ).show()
+                        }
+                    },
+                ) {
+                    Text(stringResource(R.string.revibe_delete_account_confirm))
+                }
+            },
+            dismissButton = {
+                TextButton(
+                    enabled = !deletingAccount,
+                    onClick = { showDeleteAccount = false },
+                ) {
+                    Text(stringResource(R.string.revibe_delete_account_cancel))
+                }
+            },
         )
     }
 }

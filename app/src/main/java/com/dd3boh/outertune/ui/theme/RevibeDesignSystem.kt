@@ -47,14 +47,17 @@ import androidx.compose.ui.unit.sp
  * REVIBE's design tokens.
  *
  * These are deliberately independent from the upstream app's material defaults: a dark canvas,
- * restrained violet accent, quiet separators and generous type. Screens keep their existing
+ * a restrained orange accent, quiet separators and generous type. Screens keep their existing
  * behaviour and callbacks; only the visual language is centralised here.
+ *
+ * The accent shades are read from [RevibeBrand], so the colour chosen in Settings repaints the app
+ * without a restart. Everything else is fixed brand structure.
  */
 object RevibeTokens {
-    val Accent = Color(0xFFB69CFF)
-    val AccentBright = Color(0xFFD6C7FF)
-    val AccentDeep = Color(0xFF6E56CF)
-    val AccentInk = Color(0xFF1A1230)
+    val Accent: Color get() = RevibeBrand.ramp.accent
+    val AccentBright: Color get() = RevibeBrand.ramp.bright
+    val AccentDeep: Color get() = RevibeBrand.ramp.deep
+    val AccentInk: Color get() = RevibeBrand.ramp.ink
 
     val Canvas = Color(0xFF08080B)
     val Surface = Color(0xFF0E0E13)

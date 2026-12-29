@@ -6,6 +6,7 @@
 
 package com.dd3boh.outertune.utils
 
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import java.io.File
@@ -25,6 +26,14 @@ class NotificationIdsTest {
         assertTrue("found only ${ids.size} notification ids", ids.size >= 6)
         val shared = ids.groupBy { it.first }.filterValues { it.size > 1 }
         assertTrue("shared notification ids: $shared", shared.isEmpty())
+    }
+
+    @Test
+    fun `ReVibe Control messages do not share one notification id`() {
+        val source = File("src/main/java/com/dd3boh/outertune/control/ControlNotifier.kt").readText()
+        assertTrue("control messages need their own tag", "NOTIFICATION_TAG" in source)
+        assertTrue("control messages need a per message id", "ControlPolicy.notificationId(item.localKey)" in source)
+        assertFalse("a fixed control id would replace earlier messages", "CONTROL_NOTIFICATION_ID" in source)
     }
 
     @Test

@@ -188,6 +188,10 @@ class SettingsIndexTest {
             "update_install" to "A step of an update that has been found.",
             "update_open_page" to "A step of an update that has been found.",
             "update_skip" to "A step of an update that has been found.",
+            "revibe_control_mandatory" to "A badge on a release, not a setting.",
+            "revibe_control_enable" to "The switch of the ReVibe Control screen that this page leads to.",
+            "revibe_control_refresh" to "A button that asks ReVibe Control again, not a setting.",
+            "revibe_control_install" to "A step of a release that has been checked, not a setting.",
             "import_library_source_other" to "A step of the import, which its own row in Backup leads to.",
             "settings/player/equalizer:equalizer" to "The switch of the screen that the Equalizer row of Player and audio leads to.",
             // A card of Widgets is one widget on the home screen: there once for each, and not at all without one.
@@ -212,6 +216,7 @@ class SettingsIndexTest {
         val WORKED_OUT_TITLES = setOf(
             "RecommendationsDoingSettings.kt",
             "ExclusionsSettings.kt",
+            "ReVibeControlSettings.kt",
         )
     }
 }

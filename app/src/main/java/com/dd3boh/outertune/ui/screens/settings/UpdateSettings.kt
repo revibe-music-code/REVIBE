@@ -354,6 +354,18 @@ fun UpdateSettings(
             }
         }
 
+        PreferenceGroupTitle(title = stringResource(R.string.revibe_control_title))
+
+        ElevatedCard(modifier = Modifier.fillMaxWidth()) {
+            PreferenceEntry(
+                modifier = Modifier.settingRow(R.string.revibe_control_title),
+                title = { Text(stringResource(R.string.revibe_control_title)) },
+                description = stringResource(R.string.revibe_control_notifications_title),
+                icon = { Icon(Icons.Rounded.Update, null) },
+                onClick = { navController.navigate("settings/revibe_control") }
+            )
+        }
+
         PreferenceGroupTitle(title = stringResource(R.string.app_info_title))
 
         ElevatedCard(modifier = Modifier.fillMaxWidth()) {

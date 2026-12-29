@@ -46,12 +46,12 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="tap_show_more">Tap to show more information</string>
 
 <!-- Player -->
-    <string name="err_invalid_ytm_song">Failed to play song. Only content accessible on YouTube Music can be played</string>
+    <string name="err_invalid_ytm_song">Failed to play song. Only content accessible on ReVibe can be played</string>
     <string name="err_play_next_on_error">Error occurred. Playing next</string>
     <string name="err_stop_on_error">Error occurred. Playback stopped</string>
     <string name="err_stop_on_too_many_errors">Too many errors. Playback stopped</string>
     <string name="wait_to_reconnect">Wait to reconnect</string>
-    <string name="err_youtube_busy">YouTube has temporarily stopped serving music to this internet connection. It is not your phone, your account or this song, and it clears by itself. Another network, such as mobile data, often works. Otherwise leave it a little while and try again.</string>
+    <string name="err_youtube_busy">ReVibe has temporarily stopped serving music to this internet connection. It is not your phone, your account or this song, and it clears by itself. Another network, such as mobile data, often works. Otherwise leave it a little while and try again.</string>
     <string name="spatial_audio">Spatial audio</string>
     <string name="spatial_audio_description">Puts the music in front of you instead of inside your head.</string>
     <string name="spatial_audio_off">Off</string>
@@ -72,7 +72,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="auto_more_shuffle_line">Everything you saved, mixed</string>
     <!-- The last row of a search in the car when YouTube Music gave nothing back: why, then what a tap does (it searches again). -->
     <string name="auto_search_offline">No internet on the phone</string>
-    <string name="auto_search_no_answer">YouTube Music did not answer</string>
+    <string name="auto_search_no_answer">ReVibe did not answer</string>
     <string name="auto_search_again">Tap to search again</string>
     <string name="auto_settings_sound">Sound</string>
     <string name="auto_settings_playback">Playback</string>
@@ -190,15 +190,15 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="adaptive_pick_mark">New pick</string>
     <!-- End of Keep radios up to date, 0.12. -->
     <string name="playback_auth_mode">Use my account to play</string>
-    <string name="playback_auth_mode_description">Whether REVIBE can ask YouTube for songs as your account. Some songs need it.</string>
+    <string name="playback_auth_mode_description">Whether REVIBE can ask ReVibe for songs as your account. Some songs need it.</string>
     <string name="playback_auth_never">Never</string>
     <string name="playback_auth_when_refused">Only when a song is refused</string>
     <string name="playback_auth_always">Always</string>
-    <string name="err_age_restricted">YouTube will not play this one without an account old enough to see it. Other songs are unaffected.</string>
-    <string name="err_song_unavailable">YouTube no longer has this song, or not where you are.</string>
-    <string name="err_not_audio">What came back for this song is not audio. Something on this connection may be answering in YouTube\'s place, like a VPN or an ad blocker.</string>
-    <string name="err_sign_in_wanted">YouTube wants a sign-in to play from this network. VPNs and shared connections are often refused.</string>
-    <string name="gone_song_skipped">Skipped a song not available on YouTube: “%1$s”</string>
+    <string name="err_age_restricted">ReVibe will not play this one without an account old enough to see it. Other songs are unaffected.</string>
+    <string name="err_song_unavailable">ReVibe no longer has this song, or not where you are.</string>
+    <string name="err_not_audio">What came back for this song is not audio. Something on this connection may be answering in ReVibe\'s place, like a VPN or an ad blocker.</string>
+    <string name="err_sign_in_wanted">ReVibe wants a sign-in to play from this network. VPNs and shared connections are often refused.</string>
+    <string name="gone_song_skipped">Skipped a song not available on ReVibe: “%1$s”</string>
     <string name="err_copy_details">Copy error details</string>
     <string name="player_error_report">Report</string>
 
@@ -212,14 +212,14 @@ while also allowing users to translate our app as well. New, specific strings to
 <!-- Dialog -->
     <string name="bits_per_sample">Bits per sample</string>
     <string name="create_sync_playlist">Sync Playlist</string>
-    <string name="create_sync_playlist_description">Syncs with YouTube Music. You can\'t change this later, and local songs can\'t be added.</string>
-    <string name="create_sync_playlist_failed">Could not create the playlist on YouTube Music. Try again online.</string>
+    <string name="create_sync_playlist_description">Syncs with ReVibe. You can\'t change this later, and local songs can\'t be added.</string>
+    <string name="create_sync_playlist_failed">Could not create the playlist on ReVibe. Try again online.</string>
     <string name="disc_number">Disc number</string>
     <string name="extra_details">Extra details</string>
     <string name="file_path">File path</string>
     <string name="track_number">Track number</string>
     <string name="play_count">Play count</string>
-    <string name="playlist_add_local_to_synced_note">Adding files from this phone to a playlist synced with YouTube Music is not supported.</string>
+    <string name="playlist_add_local_to_synced_note">Adding files from this phone to a playlist synced with ReVibe is not supported.</string>
     <plurals name="playlist_add_skipped">
         <item quantity="one">%1$d song could not be added to the playlist.</item>
         <item quantity="other">%1$d songs could not be added to the playlist.</item>
@@ -228,7 +228,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="toggle_lyrics">Toggle lyrics</string>
 
 <!-- Sync-->
-    <string name="sync_progress_active">Syncing with YouTube account…</string>
+    <string name="sync_progress_active">Syncing with ReVibe account…</string>
     <string name="sync_progress_success">Sync complete</string>
     <string name="sync_progress_failed">Sync did not finish. Nothing was removed; try again later.</string>
     <string name="sync_progress_nothing">Nothing to sync. Check that sync is on for at least one kind of content.</string>
@@ -249,7 +249,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="grp_lyrics_parser">Parser</string>
     <string name="grp_lyrics_source">Lyric sources</string>
     <string name="grp_manual_scanner">Manual scanner</string>
-    <string name="proxy_examples">Format is host:port, for example 127.0.0.1:8118. Tor through Orbot gives 127.0.0.1:8118 for HTTP or 127.0.0.1:9050 for SOCKS, but YouTube often holds back search results and mixes over Tor. Avoid public proxy lists: whoever runs one sees everything you fetch.</string>
+    <string name="proxy_examples">Format is host:port, for example 127.0.0.1:8118. Tor through Orbot gives 127.0.0.1:8118 for HTTP or 127.0.0.1:9050 for SOCKS, but ReVibe often holds back search results and mixes over Tor. Avoid public proxy lists: whoever runs one sees everything you fetch.</string>
     <string name="grp_sync">Sync</string>
 
 <!-- About settings -->
@@ -309,8 +309,8 @@ while also allowing users to translate our app as well. New, specific strings to
 
 <!-- Content settings -->
     <string name="like_autodownload">Automatically download your liked songs</string>
-    <string name="action_logout_tooltip">To fully log out, please sign out of your YouTube account in the web portal before using this logout button</string>
-    <string name="token_adv_login_description">For advanced use: paste a login token instead of signing in on the web page. Anyone with this token can use your YouTube account, so never share it.</string>
+    <string name="action_logout_tooltip">To fully log out, please sign out of your ReVibe account in the web portal before using this logout button</string>
+    <string name="token_adv_login_description">For advanced use: paste a login token instead of signing in on the web page. Anyone with this token can use your ReVibe account, so never share it.</string>
     <string name="token_hidden">Tap to show token</string>
     <string name="token_shown">Tap again to copy or edit</string>
     <string name="sync_conflict_add_only">Keep all local content, add new remote content</string>
@@ -319,7 +319,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="sync_mode">Sync mode</string>
     <string name="sync_mode_ro">Read only (View remote content)</string>
     <string name="sync_mode_rw">Read write (Also allow changes to remote content)</string>
-    <string name="ytm_sync">Automatically sync with your YouTube Music account</string>
+    <string name="ytm_sync">Automatically sync with your ReVibe account</string>
     <string name="wifi_only">Wi-Fi only</string>
 
 <!-- Player settings -->
@@ -349,17 +349,17 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="loudness_repair_available">Finds the right volume for songs missing it, so none blares out louder. %1$d songs still need it. Tap to start.</string>
     <string name="loudness_repair_running">Checking song %1$d of %2$d, fixed %3$d so far. Tap to stop.</string>
     <string name="loudness_repair_done">Done. Fixed %1$d songs, they now play at the same volume as everything else.</string>
-    <string name="loudness_repair_done_partial">Fixed %1$d songs. %2$d have no volume information on YouTube and were left alone.</string>
+    <string name="loudness_repair_done_partial">Fixed %1$d songs. %2$d have no volume information on ReVibe and were left alone.</string>
     <string name="loudness_repair_stopped">Stopped. Fixed %1$d songs, the rest are still to do. Tap to carry on.</string>
     <string name="loudness_repair_offline">Needs an internet connection to look up song volumes.</string>
-    <string name="loudness_repair_blocked">Stopped after several failures in a row, which usually means YouTube wants a break. Fixed %1$d. Try again in a little while.</string>
+    <string name="loudness_repair_blocked">Stopped after several failures in a row, which usually means ReVibe wants a break. Fixed %1$d. Try again in a little while.</string>
     <string name="quick_picks_source">Quick picks source</string>
-    <string name="quick_picks_source_youtube">YouTube Music</string>
+    <string name="quick_picks_source_youtube">ReVibe</string>
     <string name="quick_picks_source_library">Your library</string>
     <string name="quick_picks_source_engine">Best recommendations (experimental)</string>
     <string name="quick_picks_source_compare">Try both (experimental)</string>
     <string name="quick_picks_source_off">Off</string>
-    <string name="quick_picks_source_description">Where \"Quick picks\" gets its songs. \"YouTube Music\" uses YouTube\'s picks for you, \"Your library\" songs related to what you play, \"Best recommendations\" learns from how you listen, and \"Try both\" mixes it with another source.</string>
+    <string name="quick_picks_source_description">Where \"Quick picks\" gets its songs. \"ReVibe\" uses ReVibe\'s picks for you, \"Your library\" songs related to what you play, \"Best recommendations\" learns from how you listen, and \"Try both\" mixes it with another source.</string>
     <string name="oobe_update_auto_description">Download it in the background so it\'s ready. Android still asks you first.</string>
     <string name="oobe_polls_answered">You can change this any time in Settings, under Questions and news.</string>
     <string name="oobe_usage_count_answered">You can change this any time in Settings, under Anonymous count.</string>
@@ -454,7 +454,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="keep_alive_description">Use a persistent foreground service to prevent REVIBE from being closed in the background</string>
     <string name="persistent_queue_desc_ot">Restore previous open queue(s) when the app starts</string>
     <string name="min_playback_duration">Minimum playback duration</string>
-    <string name="min_playback_duration_description">How much of a song has to play to count as a play, for play counts, the most played and your YouTube history. History still lists everything you hear.</string>
+    <string name="min_playback_duration_description">How much of a song has to play to count as a play, for play counts, the most played and your ReVibe history. History still lists everything you hear.</string>
     <string name="swipe2Queue">Swipe to queue</string>
     <string name="swipe2Queue_description">Swipe a song to play it next.</string>
     <string name="seek_increment">Seek increment</string>
@@ -535,9 +535,9 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="scanner_progress_syncing">Syncing…</string>
 	<string name="scanner_scan_fail">Scanner failed</string>
 
-	<string name="scanner_ytm_link_fail">YouTube artist linking job failed</string>
-	<string name="scanner_ytm_link_start">Starting YouTube artist linking…</string>
-	<string name="scanner_ytm_link_success">YouTube artist linking job complete</string>
+	<string name="scanner_ytm_link_fail">ReVibe artist linking job failed</string>
+	<string name="scanner_ytm_link_start">Starting ReVibe artist linking…</string>
+	<string name="scanner_ytm_link_success">ReVibe artist linking job complete</string>
 
     <plurals name="scanner_n_song_processed">
         <item quantity="one">%d song processed</item>
@@ -554,7 +554,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="scanner_strict_file_paths_title">Match file paths instead of metadata</string>
     <string name="scanner_strict_file_paths_description">Turns off smart matching of song info. Moving files can then cause trouble, but the same song can live in two folders.</string>
     <string name="scanner_sensitivity_title">Configure scanner sensitivity</string>
-    <string name="scanner_sensitivity_L0">Take first result provided by YouTube when searching on YouTube is enabled, otherwise match title</string>
+    <string name="scanner_sensitivity_L0">Take first result provided by ReVibe when searching on ReVibe is enabled, otherwise match title</string>
     <string name="scanner_sensitivity_L1">Match title</string>
     <string name="scanner_sensitivity_L2">Match title and artists</string>
     <string name="scanner_sensitivity_L3">Match title, artists, albums</string>
@@ -566,7 +566,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="scanner_type_ffmpeg_ext">Use FFmpeg metadata extractor. Please only use the "full" variant of the app. The "core" variant could cause issues with song tracking</string>
 
     <string name="scanner_variant_rescan">Rescan the entire library and reload all songs\' metadata</string>
-    <string name="scanner_online_artist_linking">Try to link local files\' artists with ones on YouTube Music</string>
+    <string name="scanner_online_artist_linking">Try to link local files\' artists with ones on ReVibe</string>
 
 <!-- Storage setting -->
     <string name="clear_downloads_confirm">Remove all internal downloads? External downloads and extra imports are not touched.</string>
@@ -603,7 +603,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="liked_autodownload_stopped_failed">Stopped. %1$d downloaded and %2$d failed, the rest were cancelled.</string>
     <string name="liked_autodownload_needs_wifi">You are not on Wi-Fi. Connect to Wi-Fi and try again.</string>
     <string name="liked_autodownload_nothing_to_do">Your liked songs are already downloaded.</string>
-    <string name="liked_autodownload_blocked">Paused. YouTube has temporarily stopped serving music to this connection, so downloads are waiting rather than failing. They carry on by themselves.</string>
+    <string name="liked_autodownload_blocked">Paused. ReVibe has temporarily stopped serving music to this connection, so downloads are waiting rather than failing. They carry on by themselves.</string>
     <string name="dl_extra_path_title">Configure extra import locations…</string>
     <!-- Issue 122. -->
     <string name="dl_extra_path_dialog_title">Extra import locations</string>
@@ -633,7 +633,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="restart_to_apply_changes">An app restart is required for changes to take effect</string>
 
 <!-- Privacy settings -->
-    <string name="pause_remote_listen_history">Pause sharing listen history with YouTube Music</string>
+    <string name="pause_remote_listen_history">Pause sharing listen history with ReVibe</string>
 
 <!-- Backup and restore settings -->
     <string name="err_restore_incompatible_database">Could not restore incompatible database</string>
@@ -651,12 +651,12 @@ while also allowing users to translate our app as well. New, specific strings to
 
 <!-- Setup wizard -->
     <string name="oobe_welcome_message">Welcome to REVIBE</string>
-    <string name="oobe_welcome_tip">For the best experience, we recommend completing a quick setup to personalize key settings like theme, YouTube account, local media, and downloads.</string>
+    <string name="oobe_welcome_tip">For the best experience, we recommend completing a quick setup to personalize key settings like theme, ReVibe account, local media, and downloads.</string>
 
     <!-- Landing -->
-    <string name="oobe_ytm_integration">YouTube Music Integration</string>
+    <string name="oobe_ytm_integration">ReVibe Integration</string>
     <string name="oobe_ytm_integration_description">Access your favorite tracks seamlessly</string>
-    <string name="oobe_ad_free_exp">No YouTube ADs</string>
+    <string name="oobe_ad_free_exp">No ReVibe ADs</string>
     <string name="oobe_ad_free_exp_description">Enjoy uninterrupted music playback</string>
     <string name="oobe_local_music_support">Extensive Local Music Support</string>
     <string name="oobe_local_music_support_description">Play your music files (ex. MP3, OGG, FLAC, etc.)</string>
@@ -693,7 +693,7 @@ while also allowing users to translate our app as well. New, specific strings to
 
     <!-- The short setup (ShortSetup.kt), on in every build from 0.11.5 (Unreleased.SHORT_SETUP). -->
     <string name="setup_welcome_body">Good to have you here. This is what you get.</string>
-    <string name="setup_does_youtube_music">All of YouTube Music</string>
+    <string name="setup_does_youtube_music">All of ReVibe</string>
     <string name="setup_does_youtube_music_more">Signed in or not, as you like</string>
     <string name="setup_does_files">Your own files</string>
     <string name="setup_does_files_more">The music already on this device</string>
@@ -704,14 +704,14 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="setup_does_no_adverts">No adverts</string>
     <string name="setup_does_no_adverts_more">Not between songs, not anywhere</string>
     <string name="setup_sign_in_title">Sign in</string>
-    <string name="setup_sign_in_body">Your YouTube Music account brings your playlists, likes and recommendations here. The app works without one.</string>
-    <string name="setup_sign_in">Sign in to YouTube Music</string>
+    <string name="setup_sign_in_body">Your ReVibe account brings your playlists, likes and recommendations here. The app works without one.</string>
+    <string name="setup_sign_in">Sign in to ReVibe</string>
     <string name="setup_signed_in_as">You are signed in as %1$s.</string>
     <string name="setup_signed_in">You are signed in.</string>
     <string name="setup_other_account">Use another account</string>
     <!-- What signing in can cost. Said where somebody signs in (setup, and Account and sync in Settings) and once, in a dialog, to whoever was signed in before this was said anywhere. -->
     <string name="account_notice_title">About your account</string>
-    <string name="account_notice_body">There\'s a small chance YouTube restricts or closes an account used with this app. To protect your main account, use the app signed out or with a second account.</string>
+    <string name="account_notice_body">There\'s a small chance ReVibe restricts or closes an account used with this app. To protect your main account, use the app signed out or with a second account.</string>
     <!-- Under account_notice_body in the dialog. %1$s is the name of the Settings entry, grp_account_sync. -->
     <string name="account_notice_signed_in">You are signed in. Signing out is in Settings, under %1$s.</string>
     <!-- On setup's first page, beside "I have a backup", each on half the page: two lines of words at most. It opens the screen of the same name (import_library_title). -->
@@ -747,7 +747,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="m3u_import_failed"> "No songs found. Invalid M3U file, or no song matches were found"</string>
     <string name="m3u_import_playlist">Import a playlist (m3u)</string>
     <string name="m3u_import_playlist_failed">Failed to import</string>
-    <string name="m3u_ytm_lookup">Search on YouTube Music for songs not found in the app database</string>
+    <string name="m3u_ytm_lookup">Search on ReVibe for songs not found in the app database</string>
     <string name="export_playlists_m3u">Export playlists as M3U</string>
     <string name="export_playlists_m3u_description">Every playlist in your library as a file you can open anywhere.</string>
     <plurals name="exported_playlists">
@@ -776,7 +776,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="grp_search_history">Search history</string>
 
     <!-- Settings index: one line per entry, so nobody has to open a screen to find out what is on it -->
-    <string name="settings_account_sync_description">Sign in to YouTube Music, and choose what gets synced.</string>
+    <string name="settings_account_sync_description">Sign in to ReVibe, and choose what gets synced.</string>
     <string name="settings_library_description">Where recommendations come from, language and region, and what appears in your library.</string>
     <string name="settings_local_description">Music files kept on this device, and how the app finds them.</string>
     <string name="settings_look_and_feel_description">Theme and colours, the tabs along the bottom, and swipe gestures.</string>
@@ -800,20 +800,20 @@ while also allowing users to translate our app as well. New, specific strings to
 
     <!-- Descriptions for rows whose titles alone did not say what they do -->
     <string name="pause_listen_history_description">Stop adding songs to your history. Nothing already in it is removed.</string>
-    <string name="pause_remote_listen_history_description">Stop telling YouTube Music what you play. Your history in the app carries on.</string>
+    <string name="pause_remote_listen_history_description">Stop telling ReVibe what you play. Your history in the app carries on.</string>
     <string name="clear_listen_history_description">Delete everything the app has recorded about what you have played.</string>
     <string name="pause_search_history_description">Stop saving what you search for.</string>
     <string name="clear_search_history_description">Delete every search the app has saved.</string>
-    <string name="sync_params_description">\"Read write\" lets the app change your YouTube Music likes, library and playlists. \"Overwrite\" removes from this phone anything that isn\'t in your account.</string>
+    <string name="sync_params_description">\"Read write\" lets the app change your ReVibe likes, library and playlists. \"Overwrite\" removes from this phone anything that isn\'t in your account.</string>
     <string name="enable_lrclib_description">Look for lyrics on LRCLIB, a free community lyrics database.</string>
     <string name="enable_kugou_description">Look for lyrics on KuGou. Its collection is large, and strongest for Chinese music.</string>
     <!-- Lyrics sources (Unreleased.LYRICS_SOURCES). -->
     <string name="lyrics_sources">Lyrics sources</string>
     <string name="lyrics_sources_hint">Asked from the top. The first timed lyrics found are shown, and plain words only when no source has timed ones.</string>
-    <string name="lyrics_source_youtube_captions">YouTube captions</string>
+    <string name="lyrics_source_youtube_captions">ReVibe captions</string>
     <string name="lyrics_source_youtube_captions_line">The video\'s own timed captions.</string>
-    <string name="lyrics_source_youtube_music">YouTube Music</string>
-    <string name="lyrics_source_youtube_music_line">The words YouTube Music shows, not timed.</string>
+    <string name="lyrics_source_youtube_music">ReVibe</string>
+    <string name="lyrics_source_youtube_music_line">The words ReVibe shows, not timed.</string>
     <string name="lyrics_source_lrclib">LRCLIB</string>
     <string name="lyrics_source_better_lyrics">Better Lyrics</string>
     <string name="lyrics_source_better_lyrics_line">Timed word by word, when it has the song.</string>
@@ -825,7 +825,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="enable_dynamic_theme_description">Take the app\'s colours from the cover of the song that is playing. Off, or with nothing playing, it uses your phone\'s own colours (Android 12 and newer).</string>
     <string name="pure_black_description">True black instead of dark grey. On OLED screens it saves a little battery.</string>
     <string name="min_playback_duration_short">How much of a song has to play to count as a play. History still lists everything you hear.</string>
-    <string name="throttle_banner_title">YouTube has paused this connection</string>
+    <string name="throttle_banner_title">ReVibe has paused this connection</string>
     <plurals name="throttle_banner_body">
         <item quantity="one">Recommendations, downloads and sync are on hold for about a minute. Songs you tap still try to play.</item>
         <item quantity="other">Recommendations, downloads and sync are on hold for about %1$d minutes. Songs you tap still try to play.</item>
@@ -887,7 +887,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="walkthrough_next">Next</string>
     <string name="walkthrough_done">Done</string>
     <string name="tour_search_title">Find anything</string>
-    <string name="tour_search_body">Search your library and YouTube Music from the same box.</string>
+    <string name="tour_search_body">Search your library and ReVibe from the same box.</string>
     <string name="tour_quickpicks_title">Quick picks</string>
     <string name="tour_quickpicks_body">Change the mix: Auto follows your listening, Discover reaches further out.</string>
     <string name="tour_recognise_body">Tap this and hold the phone up. REVIBE listens through the microphone for a few seconds and names the song playing around you.</string>
@@ -951,8 +951,8 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="new_radios_here">When it is on, the songs further down a radio change with what you skip and like.</string>
     <string name="new_share_links_title">Links for any music app</string>
     <string name="new_share_links_body">Share can send a page where whoever opens it picks their own music app. Your next share asks which link to send, and the shares after it use your pick.</string>
-    <string name="new_share_links_way">What Share sends is set in here: the YouTube Music link, or a page for any music app.</string>
-    <string name="new_share_links_here">What Share sends for a song or an album: the YouTube Music link, or a page where whoever opens it picks their own app. Until you pick one, your next share asks.</string>
+    <string name="new_share_links_way">What Share sends is set in here: the ReVibe link, or a page for any music app.</string>
+    <string name="new_share_links_here">What Share sends for a song or an album: the ReVibe link, or a page where whoever opens it picks their own app. Until you pick one, your next share asks.</string>
     <!-- What's new in 0.12.5 (his yes of 27 Oct 2026). -->
     <string name="new_widget_styles_title">The widget in three styles</string>
     <string name="new_widget_styles_body">Cover, Full cover or Shelf, picked in the widget\'s settings and laid out for every size. A heart likes the song playing.</string>
@@ -968,7 +968,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="new_battery_use_here">Pick Full, Balanced or Saver in here, and Saver comes on with the phone\'s battery saver.</string>
     <!-- About in a fork's build, in place of InterTune's name and logo (FORKS.md, his yes of 27 Oct 2026). -->
     <string name="unofficial_build">Unofficial build. This app is based on InterTune but is not InterTune, and InterTune\'s maker does not support it.</string>
-    <string name="new_import_body">Bring your playlists from Spotify, Apple Music, Deezer and others. Each song is looked up on YouTube Music.</string>
+    <string name="new_import_body">Bring your playlists from Spotify, Apple Music, Deezer and others. Each song is looked up on ReVibe.</string>
     <string name="new_import_way">Import from another app is in here. It brings your playlists over from Spotify, Apple Music and others.</string>
     <string name="new_import_here">Pick the app your playlists are in and follow its three steps.</string>
     <string name="new_explain_pictures_title">Pictures in the explanations</string>
@@ -1010,14 +1010,14 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="tour_closer_question_body">The tour can go on through Settings and stop at the ones people change most, with a line on each. Skip ends it any time.</string>
     <string name="tour_closer_next_category">Next category</string>
     <string name="tour_closer_entry">Tour of the settings</string>
-    <string name="tour_closer_login">Signing in to your YouTube Music account brings your playlists, likes and recommendations here. The app works without it.</string>
+    <string name="tour_closer_login">Signing in to your ReVibe account brings your playlists, likes and recommendations here. The app works without it.</string>
     <string name="tour_closer_lastfm">For those who keep a Last.fm profile: once connected, the songs you finish here are added to it.</string>
-    <string name="tour_closer_ytm_sync">Keeps the library here and the one in your YouTube Music account the same without being asked. Signed out, there is nothing for it to sync with.</string>
+    <string name="tour_closer_ytm_sync">Keeps the library here and the one in your ReVibe account the same without being asked. Signed out, there is nothing for it to sync with.</string>
     <string name="tour_closer_sync_mode">Choose read only if likes and playlists made here should stay here and never reach your account.</string>
     <string name="tour_closer_quick_picks_source">Who chooses the songs in the Quick picks row at the top of Home. It changes that one row and nothing else.</string>
-    <string name="tour_closer_content_language">The language YouTube Music answers in: song and artist names, and the titles of the rows on Home.</string>
+    <string name="tour_closer_content_language">The language ReVibe answers in: song and artist names, and the titles of the rows on Home.</string>
     <string name="tour_closer_content_country">The country whose charts and new releases you are shown. Change it if the suggestions are for somewhere you are not.</string>
-    <string name="tour_closer_local_media">With this on, the music files on this phone sit in the same library as YouTube Music. Off hides them, and the scanner on this screen with them.</string>
+    <string name="tour_closer_local_media">With this on, the music files on this phone sit in the same library as ReVibe. Off hides them, and the scanner on this screen with them.</string>
     <string name="tour_closer_scan_paths">Which folders are searched for music. Leave out the ones that hold ringtones or voice notes and they stay out of the library.</string>
     <string name="tour_closer_scanner_sensitivity">How much has to agree for two files to count as the same song: the title alone, or the artists and the album as well.</string>
     <string name="tour_closer_dark_theme">Light, dark, or whichever the phone is using. With Pure black on as well, the dark theme is true black and not dark grey.</string>
@@ -1046,7 +1046,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="tour_closer_restore">Brings a backup file back. The library and the settings in the app now are replaced by what the file holds.</string>
     <string name="tour_closer_auto_backup">So that a lost or reset phone costs what changed since the last backup and not the whole library.</string>
     <string name="tour_closer_pause_history">Quick picks and the recommendations learn from this history, so they learn nothing while it is paused.</string>
-    <string name="tour_closer_pause_remote_history">For listening that should not shape what YouTube Music suggests to you elsewhere. It needs you to be signed in.</string>
+    <string name="tour_closer_pause_remote_history">For listening that should not shape what ReVibe suggests to you elsewhere. It needs you to be signed in.</string>
     <string name="tour_closer_polls">Your say in what gets built next. What is sent when you answer is behind the i.</string>
     <string name="tour_closer_update_check">Off, a new version only reaches you when you look for one yourself, with Check for updates further down.</string>
     <string name="tour_closer_background_check">Whether the app also looks while it is closed, and how often.</string>
@@ -1098,12 +1098,12 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="playlist_empty_hint">Search above to add your first song.</string>
     <string name="playlist_empty_no_results">Nothing found for that.</string>
     <string name="playlist_empty_done">Done</string>
-    <string name="youtube_picks">YouTube Music picks</string>
+    <string name="youtube_picks">ReVibe picks</string>
     <string name="recognition_listening">Listening</string>
     <string name="recognition_identifying">Working out what that is</string>
     <string name="recognition_found">Here is what it heard</string>
     <string name="recognition_pick_version">Pick the version to add. Searching by name can turn up live takes and covers.</string>
-    <string name="recognition_not_on_youtube">Nothing on YouTube matched that name.</string>
+    <string name="recognition_not_on_youtube">Nothing on ReVibe matched that name.</string>
     <string name="recognise_listen_seconds">How long to listen</string>
     <string name="recognise_seconds">%1$d seconds</string>
     <string name="recognise_auto_add">Add matches to the playlist</string>
@@ -1112,7 +1112,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="recognise_keep_awake">Keep the screen on while listening</string>
     <string name="recognise_keep_awake_desc">Listening continues with the screen off either way</string>
     <string name="recognition_find_other">Not the right one? Search for it</string>
-    <string name="recognition_find_nothing">Nothing on YouTube matched it. Search for it yourself.</string>
+    <string name="recognition_find_nothing">Nothing on ReVibe matched it. Search for it yourself.</string>
     <string name="recognition_history">What you have heard</string>
     <string name="recognition_history_empty">Nothing yet. Songs you identify will be listed here.</string>
     <string name="recognition_no_match">Shazam did not recognise that.</string>
@@ -1302,7 +1302,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="reason_wildcard">A wildcard from your related songs</string>
     <string name="quick_picks_try_both_label">Try both: Best recommendations and the other source, one after the other</string>
     <string name="quick_picks_showing_library">Showing your library\'s picks: not enough listening yet for Best recommendations</string>
-    <string name="quick_picks_showing_youtube">Showing YouTube\'s picks: not enough listening yet for Best recommendations</string>
+    <string name="quick_picks_showing_youtube">Showing ReVibe\'s picks: not enough listening yet for Best recommendations</string>
     <string name="rank_with_listening">Rank with your listening</string>
     <string name="rank_with_listening_description">Orders Quick picks by what you tend to finish, search for and like.</string>
     <string name="show_reasons">Show reasons</string>
@@ -1315,7 +1315,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="new_songs_only">New songs only</string>
     <string name="new_songs_only_description">Every card in the Best recommendations row is a song new to you.</string>
     <string name="similar_source">Similar songs from</string>
-    <string name="login_reassurance">This is Google\'s own sign-in page. REVIBE never sees your password. It keeps only the sign-in YouTube Music hands back.</string>
+    <string name="login_reassurance">This is Google\'s own sign-in page. REVIBE never sees your password. It keeps only the sign-in ReVibe hands back.</string>
     <string name="login_secure">Secure connection</string>
     <string name="login_signing_in_as">Signing in as %1$s</string>
     <string name="login_no_account_picked">No account from this phone</string>
@@ -1323,24 +1323,24 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="login_pick_account">Pick one</string>
     <string name="login_another_account">Another account</string>
     <string name="login_not_secure">Not a secure connection</string>
-    <string name="login_reassurance_other_page">REVIBE never sees your password. It keeps only the sign-in YouTube Music hands back.</string>
+    <string name="login_reassurance_other_page">REVIBE never sees your password. It keeps only the sign-in ReVibe hands back.</string>
     <string name="login_no_page_yet">No page yet</string>
     <!-- The sign-in page once the sign-in is made, on in every build from 0.11.5 (Unreleased.LOGIN_RETURNS). -->
     <string name="login_signed_in_as">Signed in as %1$s</string>
     <string name="login_signed_in">Signed in</string>
     <string name="login_going_back">Taking you back.</string>
     <string name="lastfm_opt_in_title">Similar songs from Last.fm too?</string>
-    <string name="lastfm_opt_in_body">Best recommendations can ask Last.fm as well as YouTube for songs like yours, and lean toward whichever finds songs you keep. For that it sends Last.fm the title and artist of each song you play, plus once the ones you played last month and liked. Nothing else, and no account. You can change this later in Settings, under Recommendations.</string>
+    <string name="lastfm_opt_in_body">Best recommendations can ask Last.fm as well as ReVibe for songs like yours, and lean toward whichever finds songs you keep. For that it sends Last.fm the title and artist of each song you play, plus once the ones you played last month and liked. Nothing else, and no account. You can change this later in Settings, under Recommendations.</string>
     <string name="lastfm_opt_in_yes">Yes, use both</string>
     <string name="lastfm_opt_in_enabled">Similar songs from Last.fm too</string>
     <string name="oobe_lastfm_answered">You can change this any time in Settings, under Recommendations.</string>
     <string name="similar_source_both">Both, learning which you prefer</string>
-    <string name="similar_source_youtube">YouTube only</string>
+    <string name="similar_source_youtube">ReVibe only</string>
     <string name="similar_source_lastfm">Last.fm only</string>
     <string name="similar_mix">How similar songs are split</string>
-    <string name="similar_mix_share">Last.fm %1$s, YouTube %2$s</string>
+    <string name="similar_mix_share">Last.fm %1$s, ReVibe %2$s</string>
     <string name="similar_mix_lastfm_line">Last.fm: %1$.1f heard per 100 of %2$d cards</string>
-    <string name="similar_mix_youtube_line">YouTube: %1$.1f heard per 100 of %2$d cards</string>
+    <string name="similar_mix_youtube_line">ReVibe: %1$.1f heard per 100 of %2$d cards</string>
     <plurals name="similar_mix_days">
         <item quantity="one">From %1$d day of listening</item>
         <item quantity="other">From %1$d days of listening, the latest counting most</item>
@@ -1359,11 +1359,11 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="exclusion_reason_artist_ban">Never this artist</string>
     <string name="exclusion_reason_snooze">Less of this artist, for a month</string>
     <string name="exclusion_reason_rest">Rested after a skip</string>
-    <string name="exclusion_reason_gone">No longer on YouTube</string>
-    <string name="error_youtube_not_answering">YouTube is not answering right now. The song was tried several ways.</string>
-    <string name="error_cached_part_stale">The saved part of this song no longer matches what YouTube serves. Press play to load it again.</string>
-    <string name="error_connection_turned_away">YouTube refuses this connection. Try without a VPN or on other Wi-Fi.</string>
-    <string name="error_sign_in_wanted">YouTube wants a sign-in on this network. Try without a VPN.</string>
+    <string name="exclusion_reason_gone">No longer on ReVibe</string>
+    <string name="error_youtube_not_answering">ReVibe is not answering right now. The song was tried several ways.</string>
+    <string name="error_cached_part_stale">The saved part of this song no longer matches what ReVibe serves. Press play to load it again.</string>
+    <string name="error_connection_turned_away">ReVibe refuses this connection. Try without a VPN or on other Wi-Fi.</string>
+    <string name="error_sign_in_wanted">ReVibe wants a sign-in on this network. Try without a VPN.</string>
     <string name="menu_not_this_song">Not this song</string>
     <string name="menu_less_of_artist">Less of this artist</string>
     <string name="menu_never_artist">Never this artist (recommendations)</string>
@@ -1391,11 +1391,11 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="recommendations_wins_line">%1$s: %2$d of %3$d, about %4$s in 100</string>
     <string name="recommendations_team_engine">Best recommendations</string>
     <string name="recommendations_team_library">Your library</string>
-    <string name="recommendations_team_youtube">YouTube Music</string>
+    <string name="recommendations_team_youtube">ReVibe</string>
     <string name="rest_songs_i_skip">Rest songs I skip</string>
     <string name="rest_songs_i_skip_description">Skip a favourite early and it sits out of Best recommendations for a week.</string>
     <string name="rests_everywhere">Rests apply to every row</string>
-    <string name="rests_everywhere_description">Keeps rested songs out of the YouTube Music and Your library rows too. Needs Tidy Home rows.</string>
+    <string name="rests_everywhere_description">Keeps rested songs out of the ReVibe and Your library rows too. Needs Tidy Home rows.</string>
     <string name="forget_last_session">Forget the last session</string>
     <string name="forget_last_session_description">What you played then stops teaching Best recommendations.</string>
     <string name="forget_today">Forget today\'s listening</string>
@@ -1690,7 +1690,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="tidy_home_rows_info">A song shows once on Home, not in two rows, and versions of a song (live, remix, video) count as one. Rows can come up a bit short.</string>
     <string name="rank_with_listening_info">Puts \"Quick picks\" in an order that suits you: songs you play often, lately or liked come first. Nothing is added or removed.</string>
     <string name="recommendations_engine_title_info">Songs like what you play, favourites old and new, more from your artists and a few surprises. They show when \"Quick picks source\" is \"Best recommendations\" or \"Try both\", so pull down on Home to see a change.</string>
-    <string name="similar_source_info">Where \"Best recommendations\" and \"Discover something new\" look for songs like yours. With \"Both\" or \"Last.fm only\", the title and artist of songs you play or like go to Last.fm, with no account. \"YouTube only\" sends Last.fm nothing.</string>
+    <string name="similar_source_info">Where \"Best recommendations\" and \"Discover something new\" look for songs like yours. With \"Both\" or \"Last.fm only\", the title and artist of songs you play or like go to Last.fm, with no account. \"ReVibe only\" sends Last.fm nothing.</string>
     <string name="new_songs_only_info">Fills the whole row with songs you haven\'t really heard yet. The row can come up short, and then \"Quick picks\" uses another source.</string>
     <string name="show_reasons_info">Each card says why it\'s there: a song it goes with, an artist you play, a like, or that it\'s new to you. A wildcard is picked at random to keep things fresh.</string>
     <string name="exclusions_info">Long-press a card in \"Quick picks\" for \"Not this song\", \"Less of this artist\" or \"Never this artist\". This only affects recommendations, never search, your library or playlists. Lift one here to undo it.</string>
@@ -1717,7 +1717,7 @@ while also allowing users to translate our app as well. New, specific strings to
   does not offer, so these say the same thing without them. The Quick picks source setting is the
   only place left that shows either. They go when Unreleased.ENGINE does.
 -->
-    <string name="quick_picks_source_description_basic">Where the \"Quick picks\" row gets its songs. \"YouTube Music\" uses the shelf YouTube makes for your account, and \"Your library\" uses songs related to what you play. Only this row changes, nothing else on Home.</string>
+    <string name="quick_picks_source_description_basic">Where the \"Quick picks\" row gets its songs. \"ReVibe\" uses the shelf ReVibe makes for your account, and \"Your library\" uses songs related to what you play. Only this row changes, nothing else on Home.</string>
     <plurals name="adaptive_tail_hidden">
         <item quantity="one">%1$d more song waiting, picked from what you play next</item>
         <item quantity="other">%1$d more songs waiting, picked from what you play next</item>
@@ -1887,7 +1887,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="import_library_step_export_tunemymusic">Pick your playlists, then export to a CSV file</string>
     <string name="import_library_step_come_back">Come back here and choose the file</string>
     <string name="import_library_recommendations">The import brings your playlists. The recommendations learn only from what you play here, so they know nothing of what you liked or skipped in the other app.</string>
-    <string name="import_library_premium">With YouTube Music Premium, YouTube\'s own transfer, under Settings, Privacy and data, can also move playlists over.</string>
+    <string name="import_library_premium">With ReVibe Premium, ReVibe\'s own transfer, under Settings, Privacy and data, can also move playlists over.</string>
     <string name="import_library_choose">Choose a file</string>
     <string name="import_library_reading">Reading the file</string>
     <string name="import_library_error_unreadable">That file could not be opened.</string>
@@ -1907,8 +1907,8 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="import_library_start_over_title">Start over?</string>
     <string name="import_library_start_over_body">Everything matched and picked from this file is dropped. Playlists already created stay as they are.</string>
     <string name="import_library_stopped">Stopped. What was found so far is kept, and Continue picks up where it left off.</string>
-    <string name="import_library_offline">YouTube could not be reached. Check the connection, then continue.</string>
-    <string name="import_library_paused">Paused. YouTube is turning this connection away for now. What was found so far is kept: try Continue again later.</string>
+    <string name="import_library_offline">ReVibe could not be reached. Check the connection, then continue.</string>
+    <string name="import_library_paused">Paused. ReVibe is turning this connection away for now. What was found so far is kept: try Continue again later.</string>
     <string name="import_library_review_title">Check these (%1$d)</string>
     <string name="import_library_review_help">Tap the right version, or Skip. Anything you do not pick is left out.</string>
     <string name="import_library_take_first_all">Take the first one for all</string>
@@ -1981,30 +1981,30 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="why_these_lean">Leaning toward: %1$s, %2$d of the %3$d cards on screen</string>
     <string name="adventurousness_description_lean_new">Set by Quick picks leaning toward songs you have never heard: %1$d of 20 cards.</string>
     <string name="share_link_kind_title">Links you share</string>
-    <string name="share_link_youtube_music">YouTube Music link</string>
+    <string name="share_link_youtube_music">ReVibe link</string>
     <string name="share_link_page">A page for any music app</string>
     <!-- No longer shown: from 0.12.5 the first share asks once and keeps the answer (ShareLinks.START). To go, with its translations, once the released line has 0.12.5: 0.12.1's InterfaceFrag still reads it. -->
     <string name="share_link_ask">Ask each time</string>
     <string name="share_link_choice_title">Which link?</string>
-    <string name="share_link_youtube_music_description">Opens in YouTube Music or in REVIBE</string>
+    <string name="share_link_youtube_music_description">Opens in ReVibe or in REVIBE</string>
     <string name="share_link_page_description">They pick their own app: Spotify, Apple Music, Deezer and others</string>
     <!-- Links you share from 0.12.5: the line under the question the first share asks (%1$s is the Settings screen, Library and content), and the row's value before anything is picked. -->
     <string name="share_link_choice_kept">Your pick is kept for later shares. You can change it any time in Settings, under %1$s.</string>
     <string name="share_link_not_chosen">Not chosen yet</string>
     <!-- Open links in InterTune (OpenLinks): %1$s is the build's own name, InterTune, InterTune Preview or InterTune Debug. -->
     <string name="open_links_title">Open links in %1$s</string>
-    <string name="open_links_description">YouTube Music and REVIBE.app links open here. Off, another app like REVIBE Preview can open them.</string>
+    <string name="open_links_description">ReVibe and REVIBE.app links open here. Off, another app like REVIBE Preview can open them.</string>
     <string name="open_links_android_off">Android\'s own link setting is off for this app, so no link opens here.</string>
     <string name="open_links_android_settings">Android\'s link settings</string>
     <string name="favourites_strict" translatable="false">Favourites only</string>
     <string name="favourites_strict_on" translatable="false">Turn off to let similar artists join in.</string>
     <string name="favourites_strict_off" translatable="false">Similar artists join in, one song in four at most.</string>
-    <string name="favourites_strict_off_none" translatable="false">No similar artists yet. They come from what YouTube lists beside the songs you play.</string>
+    <string name="favourites_strict_off_none" translatable="false">No similar artists yet. They come from what ReVibe lists beside the songs you play.</string>
     <string name="history_address_check" translatable="false">Check the history address</string>
-    <string name="history_address_check_description" translatable="false">Asks YouTube where a play of the song now playing would be reported, as your account and as a visitor, and shows what came back. Nothing is reported.</string>
-    <string name="history_address_check_asking" translatable="false">Asking YouTube</string>
+    <string name="history_address_check_description" translatable="false">Asks ReVibe where a play of the song now playing would be reported, as your account and as a visitor, and shows what came back. Nothing is reported.</string>
+    <string name="history_address_check_asking" translatable="false">Asking ReVibe</string>
     <string name="premium_check" translatable="false">Check Premium formats</string>
-    <string name="premium_check_description" translatable="false">Asks YouTube, as your account, which audio streams it offers for the song now playing. A Premium account may get 256 kbps.</string>
+    <string name="premium_check_description" translatable="false">Asks ReVibe, as your account, which audio streams it offers for the song now playing. A Premium account may get 256 kbps.</string>
     <string name="stats_nothing_played">Nothing was played in this period.</string>
     <string name="sort_order_ascending">Ascending order</string>
     <string name="sort_order_descending">Descending order</string>
@@ -2022,7 +2022,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="visionos_test_off" translatable="false">Off</string>
     <string name="visionos_test_own" translatable="false">This app\'s version only</string>
     <string name="visionos_test_all" translatable="false">Every version</string>
-    <string name="web_client_first" translatable="false">Ask YouTube Music\'s web client first</string>
+    <string name="web_client_first" translatable="false">Ask ReVibe\'s web client first</string>
     <string name="web_client_first_description" translatable="false">An experiment. Every song is asked of the web client before the usual ones.</string>
 
     <!-- Report a problem (ProblemReportDialog), opened from About. -->
@@ -2123,7 +2123,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="ai_filter_off" translatable="false">Off</string>
     <string name="ai_filter_recommendations" translatable="false">Hide from recommendations</string>
     <string name="ai_filter_everywhere" translatable="false">Block everywhere</string>
-    <string name="ai_filter_note" translatable="false">Uses a hand-made list of AI artists: CevvalKoala\'s YouTube blocklist and a few known AI acts. It can be wrong, so long-press an artist to mark it AI or not.</string>
+    <string name="ai_filter_note" translatable="false">Uses a hand-made list of AI artists: CevvalKoala\'s ReVibe blocklist and a few known AI acts. It can be wrong, so long-press an artist to mark it AI or not.</string>
     <string name="ai_filter_explain" translatable="false">\"Hide from recommendations\" keeps AI songs off Home, radios and autoplay. \"Block everywhere\" also hides them in search and skips them in the queue. Songs in your library and your own playlists are never touched.</string>
     <string name="ai_filter_mark_ai" translatable="false">Mark as AI</string>
     <string name="ai_filter_not_ai" translatable="false">Not AI</string>
@@ -2137,7 +2137,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <!-- The recognition widget in the launcher's picker (recognition_widget_info). -->
     <string name="recognition_widget_description">One button that names the song playing around you.</string>
     <!-- The phone's own search (search/SystemSearch.kt), in every build from 0.12. -->
-    <string name="system_search_description">Songs, artists, albums and playlists in your library, then on YouTube Music.</string>
+    <string name="system_search_description">Songs, artists, albums and playlists in your library, then on ReVibe.</string>
     <string name="system_search_artist">Artist</string>
     <string name="system_search_album">Album • %1$s</string>
     <string name="system_search_playlist">Playlist</string>
@@ -2239,7 +2239,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="sabr_only" translatable="false">Stream over SABR only</string>
     <string name="every_direct_refused" translatable="false">Take every direct address for refused</string>
     <string name="every_direct_refused_description" translatable="false">Plays the day direct addresses stop: every client\'s address counts as refused, so SABR, the last try, has to take over.</string>
-    <string name="sabr_only_description" translatable="false">Plays each song over SABR, as YouTube\'s own apps stream, from the VISIONOS answer the app already has. A song that cannot be started that way plays as before.</string>
+    <string name="sabr_only_description" translatable="false">Plays each song over SABR, as ReVibe\'s own apps stream, from the VISIONOS answer the app already has. A song that cannot be started that way plays as before.</string>
     <!-- Battery use, on its own page under Storage and downloads (BatterySettings, BatteryUseFrag, Unreleased.BATTERY_MODES). The notes go under the rows that Saver holds; %1$s is the name of the background drawn in place of Living blur (Blur or Gradient). -->
     <string name="battery_use">Battery use</string>
     <string name="battery_use_entry">How much the app does while you listen, to make the battery last longer.</string>
@@ -2263,14 +2263,14 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="search_settings_none">No setting matches \"%1$s\".</string>
     <string name="search_settings_clear">Clear the search</string>
     <!-- Words that also find a setting in that search, never shown: what people may type for it that its name and line do not say. Comma separated, any order. -->
-    <string name="search_words_login">sign in, account, Google, YouTube</string>
+    <string name="search_words_login">sign in, account, Google, ReVibe</string>
     <string name="search_words_logout">sign out, account</string>
     <string name="search_words_token">token, cookie, advanced login</string>
     <string name="search_words_lastfm">lastfm, scrobble, scrobbling</string>
-    <string name="search_words_ytm_sync">YouTube Music, playlists, likes, library</string>
+    <string name="search_words_ytm_sync">ReVibe, playlists, likes, library</string>
     <string name="search_words_sync_now">sync now, refresh</string>
     <string name="search_words_share_links">share, link, song link</string>
-    <string name="search_words_open_links">supported links, open by default, default app, YouTube, YouTube Music, Preview</string>
+    <string name="search_words_open_links">supported links, open by default, default app, ReVibe, ReVibe, Preview</string>
     <string name="search_words_explicit">explicit, parental, children, swear words</string>
     <string name="search_words_language">language, locale</string>
     <string name="search_words_country">country, region</string>
@@ -2331,8 +2331,8 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="search_words_developer">developer, debug</string>
     <!-- Signal path (SignalPathDialog): what changes the sound between YouTube and the ear. -->
     <string name="signal_path">Signal path</string>
-    <string name="signal_path_sub">From YouTube to your ears, right now</string>
-    <string name="signal_source_stream">From YouTube</string>
+    <string name="signal_path_sub">From ReVibe to your ears, right now</string>
+    <string name="signal_source_stream">From ReVibe</string>
     <string name="signal_source_local">From this phone</string>
     <string name="signal_format">%1$s, %2$d kbps</string>
     <string name="signal_text">%1$s</string>
@@ -2429,22 +2429,22 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="saved_twice_single">%1$s (single)</string>
     <string name="saved_twice_none">Nothing in here is saved twice.</string>
     <!-- #68: where YouTube Music has no free plan (South Korea), on Home, above search results and on an album that did not load. -->
-    <string name="region_note_title">YouTube Music in South Korea</string>
-    <string name="region_note_body">YouTube Music has no free plan in South Korea, so YouTube shows songs, albums and mixes there only to Premium members. Songs in your playlists still play, and search still finds videos. A Premium account, or a VPN or proxy outside Korea, brings the rest back.</string>
+    <string name="region_note_title">ReVibe in South Korea</string>
+    <string name="region_note_body">ReVibe has no free plan in South Korea, so ReVibe shows songs, albums and mixes there only to Premium members. Songs in your playlists still play, and search still finds videos. A Premium account, or a VPN or proxy outside Korea, brings the rest back.</string>
     <string name="region_note_proxy">Proxy settings</string>
     <string name="proxy_restart_title">Restart to apply the proxy setting</string>
     <string name="proxy_restart_description">REVIBE picks up the proxy when it starts. Tap to restart it now. The music stops.</string>
     <!-- Why search, radios, mixes or Home stopped loading (WhyStopped): on Home, on a search, album or playlist page that failed, and under a radio that did not start. -->
-    <string name="why_stopped_sign_in_title">Your YouTube sign-in expired</string>
-    <string name="why_stopped_sign_in_body">YouTube no longer accepts the sign-in REVIBE keeps, so search, radios and mixes don\'t load. Sign in again to bring them back.</string>
+    <string name="why_stopped_sign_in_title">Your ReVibe sign-in expired</string>
+    <string name="why_stopped_sign_in_body">ReVibe no longer accepts the sign-in REVIBE keeps, so search, radios and mixes don\'t load. Sign in again to bring them back.</string>
     <string name="why_stopped_sign_in_again">Sign in again</string>
-    <string name="why_stopped_unreachable_title">YouTube can\'t be reached</string>
-    <string name="why_stopped_unreachable_body">This connection isn\'t getting through to YouTube. If you use a VPN, make sure its split tunnelling includes REVIBE, or try another network.</string>
+    <string name="why_stopped_unreachable_title">ReVibe can\'t be reached</string>
+    <string name="why_stopped_unreachable_body">This connection isn\'t getting through to ReVibe. If you use a VPN, make sure its split tunnelling includes REVIBE, or try another network.</string>
     <!-- Under a radio's songs in the queue when YouTube gave the radio nothing and InterTune picked them itself (LocalRadio, Unreleased.RADIO_FALLBACK). -->
     <string name="radio_from_REVIBE_title">Picked by REVIBE</string>
-    <string name="radio_from_REVIBE_body">YouTube sent no radio</string>
+    <string name="radio_from_REVIBE_body">ReVibe sent no radio</string>
     <string name="album_not_loaded_title">This album did not load</string>
-    <string name="album_not_loaded_body">YouTube did not send it, so only the songs REVIBE already had are shown.</string>
+    <string name="album_not_loaded_body">ReVibe did not send it, so only the songs REVIBE already had are shown.</string>
     <string name="lyrics_refetch_failed">Lyrics could not be fetched. Check the connection.</string>
     <string name="lyrics_refetch_none">No other lyrics were found, so these stay.</string>
     <string name="play_search_failed">The search did not work, so nothing was played.</string>
@@ -2522,8 +2522,8 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="download_bitrate">Bitrate</string>
     <string name="download_bitrate_auto">Auto</string>
     <string name="download_bitrate_kbps">%1$d kbps</string>
-    <string name="download_bitrate_description">Auto fits each song to what YouTube sent. Converting cannot add quality YouTube did not send.</string>
-    <string name="download_bitrate_aac_kept">Songs YouTube sent as AAC are kept as they are.</string>
+    <string name="download_bitrate_description">Auto fits each song to what ReVibe sent. Converting cannot add quality ReVibe did not send.</string>
+    <string name="download_bitrate_aac_kept">Songs ReVibe sent as AAC are kept as they are.</string>
     <!-- Converting songs (ConvertNotice, Unreleased.DOWNLOAD_FORMATS): the notice while it runs and the line that stays when some songs could not be converted. -->
     <string name="convert_notice_title">Converting to %1$s</string>
     <string name="convert_notice_text">%1$d of %2$d</string>
@@ -2580,7 +2580,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="new_liked_sync_way">Downloads and the space they take are set in here.</string>
     <string name="new_liked_sync_here">On, unliking a song removes the download made for it. It works while liked songs download themselves.</string>
     <string name="new_album_goes_on_title">Albums go on after their last song</string>
-    <string name="new_album_goes_on_body">With Auto load more songs on, an album that ends carries on with a radio from its last song, as in YouTube Music.</string>
+    <string name="new_album_goes_on_body">With Auto load more songs on, an album that ends carries on with a radio from its last song, as in ReVibe.</string>
     <string name="new_album_goes_on_way">How the queue goes on at its end is set in here.</string>
     <string name="new_album_goes_on_here">On, an album that ends goes on with a radio from its last song.</string>
     <string name="new_recognise_offline_title">Song recognition works offline</string>
@@ -2597,12 +2597,12 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="new_downloads_move_body">Choosing a download folder now offers to move the songs you already downloaded, with a notification while they move. If the folder can\'t be opened, the app says so.</string>
     <string name="new_downloads_move_here">Choose the folder here. Songs you downloaded before can move there with it.</string>
     <string name="new_original_audio_title">Podcasts and videos in their own language</string>
-    <string name="new_original_audio_body">When YouTube dubs a podcast or a video into other languages, REVIBE now plays the language it was made in.</string>
+    <string name="new_original_audio_body">When ReVibe dubs a podcast or a video into other languages, REVIBE now plays the language it was made in.</string>
     <!-- What's new in 0.12.8 (Walkthrough.kt, V0_12_8). -->
     <string name="new_report_send_title">Send a report to REVIBE</string>
     <string name="new_report_send_body">Report a problem can now send the report to REVIBE itself, no GitHub account needed. Or share it as a file to post on Discord.</string>
     <string name="new_backup_parts_title">Backups leave your sign-ins out</string>
-    <string name="new_backup_parts_body">Backup now asks what goes in the file. Your YouTube Music and Last.fm sign-ins only go in if you tick them.</string>
+    <string name="new_backup_parts_body">Backup now asks what goes in the file. Your ReVibe and Last.fm sign-ins only go in if you tick them.</string>
     <string name="new_backup_parts_way">Backups are made and restored in here.</string>
     <string name="new_backup_parts_here">Tap Backup to pick what goes in the file. Your sign-ins only go in if you tick them.</string>
     <string name="new_lyrics_save_title">Save lyrics cards and videos</string>
@@ -2624,7 +2624,7 @@ while also allowing users to translate our app as well. New, specific strings to
     <string name="backup_part_photos">Playlist photos</string>
     <string name="backup_part_photos_note">Covers you picked from your phone</string>
     <string name="backup_part_signins">Your sign-ins</string>
-    <string name="backup_part_signins_note">YouTube Music and Last.fm</string>
+    <string name="backup_part_signins_note">ReVibe and Last.fm</string>
     <string name="backup_part_signins_warning">Anyone with this file could use these accounts.</string>
     <string name="backup_parts_confirm">Back up</string>
     <!-- The Animations switch, first row of Look and feel (Animations, his yes of 4 Nov 2026): held from translators until his go, their French beside them in values-fr. -->

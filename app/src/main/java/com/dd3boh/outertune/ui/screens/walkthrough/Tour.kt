@@ -281,6 +281,7 @@ object Tour {
     const val ROUTE_BACKUP = "settings/backup"
     const val ROUTE_PRIVACY = "settings/privacy"
     const val ROUTE_UPDATES = "settings/updates"
+    const val ROUTE_REVIBE_CONTROL = "settings/revibe_control"
     const val ROUTE_RECOMMENDATIONS = "settings/recommendations"
     const val ROUTE_ADVANCED = "settings/advanced"
     const val ROUTE_ABOUT = "settings/about"

@@ -101,6 +101,7 @@ import com.dd3boh.outertune.ui.dialog.SupportDialog
 import com.dd3boh.outertune.ui.theme.RevibeCard
 import com.dd3boh.outertune.ui.theme.RevibeTokens
 import com.dd3boh.outertune.ui.theme.RevibeTypography
+import com.dd3boh.outertune.ui.component.RevibeMark
 import com.dd3boh.outertune.ui.theme.RevibeWaveMark
 import com.dd3boh.outertune.utils.Toaster
 
@@ -143,7 +144,7 @@ fun AboutScreen(
                         .border(1.dp, RevibeTokens.Accent.copy(alpha = 0.30f), CircleShape),
                     contentAlignment = Alignment.Center,
                 ) {
-                    RevibeWaveMark(Modifier.size(24.dp))
+                    RevibeMark(size = 24.dp)
                 }
                 Spacer(Modifier.width(12.dp))
                 Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {

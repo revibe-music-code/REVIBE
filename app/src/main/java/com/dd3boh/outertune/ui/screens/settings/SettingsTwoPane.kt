@@ -149,6 +149,7 @@ internal fun settingsFurtherIn(import: Boolean = Unreleased.LIBRARY_IMPORT, engi
     "settings/recommendations/developer".takeIf { engine },
     "settings/about/attribution",
     "settings/about/oss_licenses",
+    "settings/revibe_control",
 )
 
 /**

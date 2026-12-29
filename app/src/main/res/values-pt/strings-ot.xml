@@ -19,7 +19,7 @@
     <string name="more_settings">Mais configurações</string>
     <string name="delete_lyric_confirm">Tem certeza que deseja apagar a letra gravada de \"%s\"?</string>
     <string name="tap_show_more">Toque para mostrar mais informações</string>
-    <string name="err_invalid_ytm_song">Falha ao reproduzir a música. Somente conteúdo acessível pelo YouTube Music pode ser reproduzido</string>
+    <string name="err_invalid_ytm_song">Falha ao reproduzir a música. Somente conteúdo acessível pelo ReVibe pode ser reproduzido</string>
     <string name="err_play_next_on_error">Ocurreu um erro. A reproduzir a próxima</string>
     <string name="err_stop_on_error">Ocorreu um erro. A reprodução parou</string>
     <string name="err_stop_on_too_many_errors">Ocorreram muitos erros. A reprodução parou</string>
@@ -31,7 +31,7 @@
     <string name="sort_by_track_number">Número da faixa</string>
     <string name="bits_per_sample">Bits por amostra</string>
     <string name="create_sync_playlist">Sincronizar playlist</string>
-    <string name="create_sync_playlist_description">Observação: Isto permite a sincronização com o YouTube Music. NÃO pode ser alterado depois. Não pode adicionar músicas locais em playlists sincronizadas.</string>
+    <string name="create_sync_playlist_description">Observação: Isto permite a sincronização com o ReVibe. NÃO pode ser alterado depois. Não pode adicionar músicas locais em playlists sincronizadas.</string>
     <string name="disc_number">Número do disco</string>
     <string name="extra_details">Detalhes extras</string>
     <string name="file_path">Caminho do ficheiro</string>
@@ -39,7 +39,7 @@
     <string name="play_count">Número de reproduções</string>
     <string name="playlist_add_local_to_synced_note">Observação: Adicionar músicas locais em playlists sincronizadas/remotas não é suportado. Qualquer outra combinação é válida</string>
     <string name="playlist_missing_note">As suas playlists desapareceram? Clique aqui para ativar a sincronização no modo de ler/gravar nas configurações</string>
-    <string name="sync_progress_active">A sincronizar com a conta do YouTube…</string>
+    <string name="sync_progress_active">A sincronizar com a conta do ReVibe…</string>
     <string name="sync_progress_success">A sincronização foi concluída</string>
     <string name="settings_debug">Depuração</string>
     <string name="grp_account_sync">Conta e sincronização</string>
@@ -95,7 +95,7 @@
     <string name="sync_mode">Modo de sincronização</string>
     <string name="sync_mode_ro">Somente leitura (ver o conteúdo remoto)</string>
     <string name="sync_mode_rw">Leitura e gravação (também permitir fazer mudanças no conteúdo remoto)</string>
-    <string name="ytm_sync">Sincronizar com a sua conta do YouTube Music automaticamente</string>
+    <string name="ytm_sync">Sincronizar com a sua conta do ReVibe automaticamente</string>
     <string name="wifi_only">Somente no Wi-Fi</string>
     <string name="audio_offload">Ativar descarga</string>
     <string name="audio_offload_description">Utilize o caminho de áudio de descarregamento para a reprodução de áudio. A ativação desta opção pode reduzir o consumo de energia, mas pode causar problemas com a reprodução ou o pós-processamento de áudio. Esta preferência não tem qualquer efeito para codecs ou dispositivos não suportados</string>
@@ -142,9 +142,9 @@
     <string name="scanner_progress_processing">A processar…</string>
     <string name="scanner_progress_syncing">A sincronizar…</string>
     <string name="scanner_scan_fail">A análise falhou</string>
-    <string name="scanner_ytm_link_fail">O processo de vínculo de artistas do YouTube falhou</string>
-    <string name="scanner_ytm_link_start">A iniciar o vínculo de artistas do YouTube…</string>
-    <string name="scanner_ytm_link_success">O processo de vínculo de artistas do YouTube foi concluído</string>
+    <string name="scanner_ytm_link_fail">O processo de vínculo de artistas do ReVibe falhou</string>
+    <string name="scanner_ytm_link_start">A iniciar o vínculo de artistas do ReVibe…</string>
+    <string name="scanner_ytm_link_success">O processo de vínculo de artistas do ReVibe foi concluído</string>
     <plurals name="scanner_n_song_processed">
         <item quantity="one">%d música processada</item>
         <item quantity="many">%d de músicas processadas</item>
@@ -158,7 +158,7 @@
     <string name="scanner_strict_file_name_title">Nomes de ficheiro estritos</string>
     <string name="scanner_strict_file_name_description">Quando ativado, os nomes de ficheiro NÃO serão ignorados. Por exemplo, música.ogg será diferente de música.flac. A configuração de sensibilidade da análise ainda se aplica</string>
     <string name="scanner_sensitivity_title">Configurar sensibilidade da análise</string>
-    <string name="scanner_sensitivity_L0">Usar o primeiro resultado fornecido pelo YouTube quando a pesquisa no YouTube está ativada, correspondo contrário combinar título</string>
+    <string name="scanner_sensitivity_L0">Usar o primeiro resultado fornecido pelo ReVibe quando a pesquisa no ReVibe está ativada, correspondo contrário combinar título</string>
     <string name="scanner_sensitivity_L1">Combinar título</string>
     <string name="scanner_sensitivity_L2">Combinar título e artistas</string>
     <string name="scanner_sensitivity_L3">Combinar título, artistas e álbuns</string>
@@ -166,7 +166,7 @@
     <string name="scanner_type_taglib">Usar o extrator de metadados TagLib integrado</string>
     <string name="scanner_type_ffmpeg_ext">Utilize o extrator de metadados FFmpeg. Utilize apenas a versão completa da aplicação. A versão principal pode causar problemas com o rastreio de música</string>
     <string name="scanner_variant_rescan">Analisar a biblioteca inteira novamente e recarregar os metadados de todas as músicas</string>
-    <string name="scanner_online_artist_linking">Tentar sincronizar os artistas dos ficheiros locais com os no YouTube Music</string>
+    <string name="scanner_online_artist_linking">Tentar sincronizar os artistas dos ficheiros locais com os no ReVibe</string>
     <string name="clear_image_cache_confirm">Tem certeza que quer limpar a cache de imagens? Todas as miniaturas de álbuns serão removidas.</string>
     <string name="clear_song_cache_confirm">Tem certeza que quer limpar a cache de músicas?</string>
     <string name="dl_calculate_size">Toque para calcular o tamanho das descargas</string>
@@ -186,7 +186,7 @@
     <string name="dl_size_used_extra">Importados extra: %s usados</string>
     <string name="dl_storage_tooltip">As descargas internas são gravadas no armazenamento privado da app e não são acessíveis sem root.\n\nAs descargas externas são gravadas no armazenamento externo do seu dispositivo (ex: /sdcard ou em cartões micro SD) e podem serem acedidas e editados diretamente com um explorador de ficheiros. Para a pasta de descargas externas, recomendamos selecionar uma pasta vazia especificamente para descarregar músicas, já que o REVIBE pode modificar ou apagar ficheiros nesta pasta.\n\nPastas de importações extra são somente de leitura e são usadas para carregar músicas adicionais. O REVIBE nunca alterará ou apagará ficheiros nestas pastas. Pode selecionar uma dessas pastas na secção avançada.\n\nAo apagar descargas, somente as músicas internas serão apagadas. As descargas externas e as importações extra devem serem apagados manualmente, ou pelo menu da música ou manualmente usando um explorador de ficheiros.\n\nPastas de análise de descargas: Descargas de músicas externas e importações extra NÃO são atualizadas automaticamente. Se adicionar, remover, ou alterar ficheiros manualmente usando um explorador de ficheiros, precisará analisar as pastas de descargas novamente para atualizar a base de dados da app. Esta opção está disponível na secção avançada.</string>
     <string name="restart_to_apply_changes">Reinicie a app para que as alterações tomem efeito</string>
-    <string name="pause_remote_listen_history">Pausar o compartilhamento do histórico de reprodução com o YouTube Music</string>
+    <string name="pause_remote_listen_history">Pausar o compartilhamento do histórico de reprodução com o ReVibe</string>
     <string name="err_restore_incompatible_database">Não foi possível restaurar a base de dados incompatível</string>
     <string name="import_innertune_tooltip">Restaurar backups do InnerTune é suportado, mas há uma possibilidade de anomalias devido à limitações técnicas</string>
     <string name="dev_settings_title">Ativar configurações de programador</string>
@@ -194,9 +194,9 @@
     <string name="swipe_to_skip_title">Deslizar horizontalmente para mudar de música</string>
     <string name="swipe_to_skip_description">Deslize horizontalmente no reprodutor para mudar de música</string>
     <string name="oobe_welcome_message">Boas-vindas ao REVIBE</string>
-    <string name="oobe_ytm_integration">Integração com o YouTube Music</string>
+    <string name="oobe_ytm_integration">Integração com o ReVibe</string>
     <string name="oobe_ytm_integration_description">Aceda as suas músicas favoritas</string>
-    <string name="oobe_ad_free_exp">Sem anúncios do YouTube</string>
+    <string name="oobe_ad_free_exp">Sem anúncios do ReVibe</string>
     <string name="oobe_ad_free_exp_description">Aproveite uma reprodução de música sem interrupções</string>
     <string name="oobe_local_music_support">Apoio amplo à músicas locais</string>
     <string name="oobe_local_music_support_description">Toque os seus ficheiros de música (ex: MP3, OGG, FLAC, etc.)</string>
@@ -205,7 +205,7 @@
     <string name="oobe_use_backup">Tenho um backup</string>
     <string name="oobe_interface_subtitle">Personalize a aparência do REVIBE e o conteúdo que lhe mostra.</string>
     <string name="oobe_ytm_logon_title">Conta</string>
-    <string name="oobe_ytm_logon_subtitle">Conecte-se à sua conta do YouTube Music para sincronizar e aceder conteúdo privado da conta. Isto é opcional.</string>
+    <string name="oobe_ytm_logon_subtitle">Conecte-se à sua conta do ReVibe para sincronizar e aceder conteúdo privado da conta. Isto é opcional.</string>
     <string name="oobe_local_media_title">Média local</string>
     <string name="oobe_local_media_subtitle">Selecione as pastas que contém as suas músicas. Iremos analisar músicas nelas para importar.</string>
     <string name="oobe_downloads_title">Descargas de músicas</string>
@@ -219,7 +219,7 @@
     <string name="m3u_import_failed">Nenhuma música encontrada. Ficheiro M3U inválido, ou nenhuma correspondência das músicas foi encontrada</string>
     <string name="m3u_import_playlist">Importar uma playplist (m3u)</string>
     <string name="m3u_import_playlist_failed">Falha ao importar</string>
-    <string name="m3u_ytm_lookup">Pesquisar no YouTube Music por músicas ausentes na base de dados da app</string>
+    <string name="m3u_ytm_lookup">Pesquisar no ReVibe por músicas ausentes na base de dados da app</string>
     <string name="action_back">Voltar</string>
     <string name="action_next">Avançar</string>
     <string name="action_skip">Pular</string>
@@ -240,10 +240,10 @@
         <item quantity="many">%d segundos</item>
         <item quantity="other">%d segundos</item>
     </plurals>
-    <string name="action_logout_tooltip">Para sair completamente, saia da sua conta do YouTube no portal da web antes de usar este botão de saída</string>
+    <string name="action_logout_tooltip">Para sair completamente, saia da sua conta do ReVibe no portal da web antes de usar este botão de saída</string>
     <string name="max_queues_title">Número máximo de filas</string>
-    <string name="oobe_welcome_tip">Para uma melhor experiência, recomendamos concluir uma configuração rápida para personalizar as principais definições, como tema, conta do YouTube, mídia local e transferências.</string>
-    <string name="oobe_cache_subtitle">Escolha um tamanho para o cache de músicas. Isso pode ajudar a reduzir problemas de reprodução da Internet ou da API do YouTube</string>
+    <string name="oobe_welcome_tip">Para uma melhor experiência, recomendamos concluir uma configuração rápida para personalizar as principais definições, como tema, conta do ReVibe, mídia local e transferências.</string>
+    <string name="oobe_cache_subtitle">Escolha um tamanho para o cache de músicas. Isso pode ajudar a reduzir problemas de reprodução da Internet ou da API do ReVibe</string>
     <string name="auto_scanner_tooltip">Para mídias locais, a análise automática não recarrega os metadados das músicas existentes. Use o scanner manual com a opção re-verificar marcada se também desejar atualizar os metadados.</string>
     <string name="scanner_auto_end">Atualização completa dos downloads de mídia local e músicas!</string>
     <string name="scanner_auto_start">Atualizando mídia local e pastas de transferências…</string>
@@ -255,13 +255,13 @@
     <string name="download_on_wifi_only_title">Descarregar somente no Wi-Fi</string>
     <string name="download_waiting_for_wifi">Em espera. Será descarregada quando houver Wi-Fi</string>
     <string name="err_copy_details">Copiar detalhes do erro</string>
-    <string name="err_youtube_busy">O YouTube deixou temporariamente de fornecer música a esta ligação à Internet. Não é o seu telemóvel, a sua conta nem esta música, e resolve-se sozinho. Outra rede, como os dados móveis, costuma funcionar. Caso contrário, espere um pouco e tente novamente.</string>
+    <string name="err_youtube_busy">O ReVibe deixou temporariamente de fornecer música a esta ligação à Internet. Não é o seu telemóvel, a sua conta nem esta música, e resolve-se sozinho. Outra rede, como os dados móveis, costuma funcionar. Caso contrário, espere um pouco e tente novamente.</string>
     <string name="grouped_player_controls">Agrupar os botões do reprodutor</string>
     <string name="grouped_player_controls_description">Junta baralhar, avançar, reproduzir e repetir numa única barra de vidro. Desative para que os botões fiquem soltos sobre a capa. Requer o Vidro líquido ativado.</string>
     <string name="grp_updates">Atualizações</string>
     <string name="liked_autodownload_backfill_description">Descarrega todas as músicas favoritas que ainda não tem. Com \"Somente no Wi-Fi\" ativado, as músicas de que gosta com dados móveis são ignoradas em vez de ficarem em espera, por isso use isto quando voltar ao Wi-Fi. As músicas que apagou manualmente voltarão.</string>
     <string name="liked_autodownload_backfill_title">Descarregar todas as músicas favoritas agora</string>
-    <string name="liked_autodownload_blocked">Em pausa. O YouTube deixou temporariamente de fornecer música a esta ligação, por isso as descargas ficam à espera em vez de falharem. Continuam sozinhas.</string>
+    <string name="liked_autodownload_blocked">Em pausa. O ReVibe deixou temporariamente de fornecer música a esta ligação, por isso as descargas ficam à espera em vez de falharem. Continuam sozinhas.</string>
     <string name="liked_autodownload_finished">Descarregadas %1$d músicas favoritas.</string>
     <string name="liked_autodownload_needs_wifi">Não está ligado ao Wi-Fi. Ligue-se ao Wi-Fi e tente novamente.</string>
     <string name="liked_autodownload_nothing_to_do">As suas músicas favoritas já estão descarregadas.</string>
@@ -269,9 +269,9 @@
     <string name="liked_autodownload_stopped">Parado. %1$d descarregadas, as restantes foram canceladas.</string>
     <string name="loudness_repair">Corrigir o volume das músicas</string>
     <string name="loudness_repair_available">Procura o volume certo das músicas que não o têm, para que nada toque de repente mais alto do que o resto. Faltam %1$d músicas. Toque para começar.</string>
-    <string name="loudness_repair_blocked">Parou após várias falhas seguidas, o que costuma significar que o YouTube quer uma pausa. Corrigidas %1$d. Tente novamente daqui a pouco.</string>
+    <string name="loudness_repair_blocked">Parou após várias falhas seguidas, o que costuma significar que o ReVibe quer uma pausa. Corrigidas %1$d. Tente novamente daqui a pouco.</string>
     <string name="loudness_repair_done">Concluído. Corrigidas %1$d músicas, que agora tocam ao mesmo volume das restantes.</string>
-    <string name="loudness_repair_done_partial">Corrigidas %1$d músicas. %2$d não têm informação de volume no YouTube e ficaram como estavam.</string>
+    <string name="loudness_repair_done_partial">Corrigidas %1$d músicas. %2$d não têm informação de volume no ReVibe e ficaram como estavam.</string>
     <string name="loudness_repair_none">Procura o volume certo das músicas que não o têm, para que nada toque de repente mais alto do que o resto. Todas as suas músicas já o têm.</string>
     <string name="loudness_repair_offline">É preciso ligação à Internet para procurar o volume das músicas.</string>
     <string name="loudness_repair_running">A verificar a música %1$d de %2$d, %3$d corrigidas até agora. Toque para parar.</string>
@@ -299,9 +299,9 @@
     <string name="update_installed_version">Versão instalada</string>
     <string name="update_skip">Ignorar esta versão</string>
     <string name="quick_picks_source">Origem das escolhas rápidas</string>
-    <string name="quick_picks_source_youtube">YouTube Music</string>
+    <string name="quick_picks_source_youtube">ReVibe</string>
     <string name="quick_picks_source_library">A sua biblioteca</string>
-    <string name="quick_picks_source_description">De onde vêm as músicas da linha Escolhas rápidas. O YouTube Music escolhe-as para a sua conta. A sua biblioteca constrói a linha a partir de músicas relacionadas com o que já ouviu. Isto muda apenas essa linha; o resto do ecrã inicial é igual nos dois casos.</string>
+    <string name="quick_picks_source_description">De onde vêm as músicas da linha Escolhas rápidas. O ReVibe escolhe-as para a sua conta. A sua biblioteca constrói a linha a partir de músicas relacionadas com o que já ouviu. Isto muda apenas essa linha; o resto do ecrã inicial é igual nos dois casos.</string>
     <string name="oobe_update_auto_description">Transfere-a em segundo plano para estar pronta quando quiser. O Android continua a pedir-lhe confirmação.</string>
     <string name="oobe_polls_answered">Pode alterar isto a qualquer momento nas Definições, em Perguntas.</string>
     <string name="poll_title">Uma pergunta do REVIBE</string>
@@ -350,7 +350,7 @@
     <string name="grp_storage_and_downloads">Armazenamento e transferências</string>
     <string name="grp_listen_history">Histórico de reprodução</string>
     <string name="grp_search_history">Histórico de pesquisa</string>
-    <string name="settings_account_sync_description">Inicie sessão no YouTube Music e escolha o que é sincronizado.</string>
+    <string name="settings_account_sync_description">Inicie sessão no ReVibe e escolha o que é sincronizado.</string>
     <string name="settings_library_description">De onde vêm as recomendações, idioma e região, e o que aparece na sua biblioteca.</string>
     <string name="settings_local_description">Ficheiros de música guardados neste dispositivo, e como a aplicação os encontra.</string>
     <string name="settings_look_and_feel_description">Tema e cores, os separadores em baixo, e os gestos de deslize.</string>
@@ -365,14 +365,14 @@
     <string name="song_cache_max_size">Tamanho máximo da cache de músicas</string>
     <string name="image_cache_max_size">Tamanho máximo da cache de capas</string>
     <string name="max_queues_description">Quantas filas a aplicação mantém ao mesmo tempo. A mais antiga é descartada quando passa deste número.</string>
-    <string name="enable_proxy_description">Enviar os pedidos e as transmissões do YouTube Music primeiro através de outro servidor. As imagens, as letras e os outros serviços que a aplicação usa continuam a ligar-se diretamente. Deixe isto desativado a menos que saiba que precisa.</string>
+    <string name="enable_proxy_description">Enviar os pedidos e as transmissões do ReVibe primeiro através de outro servidor. As imagens, as letras e os outros serviços que a aplicação usa continuam a ligar-se diretamente. Deixe isto desativado a menos que saiba que precisa.</string>
     <string name="show_liked_and_downloaded_playlist_description">Mostrar Músicas que gostou e Músicas transferidas como listas na sua biblioteca.</string>
     <string name="pause_listen_history_description">Deixar de adicionar músicas ao seu histórico. Nada do que já lá está é removido.</string>
-    <string name="pause_remote_listen_history_description">Deixar de dizer ao YouTube Music o que reproduz. O histórico dentro desta aplicação continua na mesma.</string>
+    <string name="pause_remote_listen_history_description">Deixar de dizer ao ReVibe o que reproduz. O histórico dentro desta aplicação continua na mesma.</string>
     <string name="clear_listen_history_description">Eliminar tudo o que a aplicação registou sobre o que reproduziu.</string>
     <string name="pause_search_history_description">Deixar de guardar o que pesquisa.</string>
     <string name="clear_search_history_description">Eliminar todas as pesquisas guardadas pela aplicação.</string>
-    <string name="sync_params_description">Apenas leitura significa que a aplicação nunca altera nada na sua conta do YouTube Music. A resolução de conflitos decide o que acontece quando uma lista é diferente aqui e lá.</string>
+    <string name="sync_params_description">Apenas leitura significa que a aplicação nunca altera nada na sua conta do ReVibe. A resolução de conflitos decide o que acontece quando uma lista é diferente aqui e lá.</string>
     <string name="enable_lrclib_description">Procurar letras no LRCLIB, uma base de dados de letras livre e comunitária.</string>
     <string name="enable_kugou_description">Procurar letras no KuGou. A coleção é grande, e mais forte para música chinesa.</string>
     <string name="audio_normalization_description">Nivela o volume entre músicas, para que nenhuma soe de repente muito mais alta do que a anterior.</string>
@@ -381,7 +381,7 @@
     <string name="enable_dynamic_theme_description">Tirar as cores da aplicação do seu fundo do ecrã.</string>
     <string name="pure_black_description">Usar preto verdadeiro em vez de cinzento escuro. Num ecrã OLED isto também poupa alguma bateria.</string>
     <string name="min_playback_duration_short">Quanto de uma música tem de tocar para contar como reprodução.</string>
-    <string name="throttle_banner_title">O YouTube pausou esta ligação</string>
+    <string name="throttle_banner_title">O ReVibe pausou esta ligação</string>
     <string name="back">Voltar</string>
     <string name="queue_default_name">Fila</string>
     <string name="save_queue_as_playlist">Fila salva como uma playlist</string>

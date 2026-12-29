@@ -261,7 +261,7 @@ fun ColumnScope.DeveloperFrag(navController: NavController) {
         )
 
         PreferenceEntry(
-            title = { Text("DEBUG: Trip the YouTube back off NOW") },
+            title = { Text("DEBUG: Trip the catalog back off NOW") },
             icon = { Icon(Icons.Rounded.CloudOff, null) },
             onClick = { Throttle.trip("tripped by hand from developer settings") }
         )

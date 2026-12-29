@@ -42,6 +42,7 @@ import com.dd3boh.outertune.ui.screens.AccountScreen
 import com.dd3boh.outertune.ui.screens.SavedTwiceScreen
 import com.dd3boh.outertune.ui.screens.AlbumScreen
 import com.dd3boh.outertune.ui.screens.BrowseScreen
+import com.dd3boh.outertune.ui.screens.ChartsScreen
 import com.dd3boh.outertune.ui.screens.HistoryScreen
 import com.dd3boh.outertune.ui.screens.HomeScreen
 import com.dd3boh.outertune.ui.screens.LastFmLoginScreen
@@ -96,6 +97,7 @@ import com.dd3boh.outertune.ui.screens.settings.BackupSettings
 import com.dd3boh.outertune.ui.screens.settings.BatterySettings
 import com.dd3boh.outertune.ui.screens.settings.StorageSettings
 import com.dd3boh.outertune.ui.screens.settings.UpdateSettings
+import com.dd3boh.outertune.ui.screens.settings.ReVibeControlSettings
 import com.dd3boh.outertune.ui.screens.settings.WidgetsSettings
 import com.dd3boh.outertune.ui.screens.walkthrough.SETTINGS_CLOSER_LOOK
 import com.dd3boh.outertune.ui.screens.walkthrough.Tour
@@ -180,6 +182,9 @@ fun NavGraphBuilder.appDestinations(
         }
         screen("stats") {
             StatsScreen(navController)
+        }
+        screen("charts") {
+            ChartsScreen(navController)
         }
         screen("mood_and_genres") {
             MoodAndGenresScreen(navController, scrollBehavior)
@@ -508,6 +513,9 @@ fun NavGraphBuilder.appDestinations(
         }
         screen("settings/updates") {
             UpdateSettings(navController, scrollBehavior)
+        }
+        screen("settings/revibe_control") {
+            ReVibeControlSettings(navController, scrollBehavior)
         }
         screen("settings/about") {
             AboutScreen(navController, scrollBehavior)

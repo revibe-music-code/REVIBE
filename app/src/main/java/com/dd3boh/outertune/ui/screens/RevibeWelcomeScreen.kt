@@ -44,7 +44,7 @@ import com.dd3boh.outertune.R
 import com.dd3boh.outertune.ui.theme.LocalRevibeMotion
 import com.dd3boh.outertune.ui.theme.RevibeTokens
 import com.dd3boh.outertune.ui.theme.RevibeTypography
-import com.dd3boh.outertune.ui.theme.RevibeWaveMark
+import com.dd3boh.outertune.ui.component.RevibeMark
 import com.dd3boh.outertune.ui.theme.revibeClickable
 import com.dd3boh.outertune.ui.theme.revibeReveal
 import kotlinx.coroutines.delay
@@ -147,7 +147,7 @@ fun RevibeWelcomeScreen(
                     .revibeReveal(visible = stage >= 1, config = motion),
                 contentAlignment = Alignment.Center,
             ) {
-                RevibeWaveMark(modifier = Modifier.size(64.dp))
+                RevibeMark(size = 64.dp)
             }
 
             Spacer(Modifier.height(30.dp))

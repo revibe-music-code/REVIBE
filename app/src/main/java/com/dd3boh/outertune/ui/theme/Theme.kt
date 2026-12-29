@@ -32,8 +32,8 @@ import com.google.material.color.hct.Hct
 import com.google.material.color.scheme.SchemeTonalSpot
 import com.google.material.color.score.Score
 
-// REVIBE's signature accent: a soft violet that remains consistent across devices.
-val DefaultThemeColor = Color(0xFFB69CFF)
+// REVIBE's signature accent: the orange the brand is recognised by.
+val DefaultThemeColor = Color(0xFFFF8A3D)
 
 @Composable
 fun OuterTuneTheme(
@@ -44,7 +44,10 @@ fun OuterTuneTheme(
     themeColor: Color = DefaultThemeColor,
     content: @Composable () -> Unit,
 ) {
-    val colorScheme = remember(darkTheme, pureBlack, themeColor, highContrastCompat) {
+    // Read as a key: the tokens below are snapshot state, and a change of accent has to rebuild
+    // the ColorScheme rather than leave the old one in the remember slot.
+    val brandAccent = RevibeBrand.accent
+    val colorScheme = remember(darkTheme, pureBlack, themeColor, highContrastCompat, brandAccent) {
         val source = Hct.fromInt(themeColor.toArgb())
         val base = (if (Unreleased.COVER_ACCENT) CoverAccent.scheme(source, darkTheme) else SchemeTonalSpot(source, darkTheme, 0.0))
             .toColorScheme()
@@ -68,10 +71,16 @@ fun OuterTuneTheme(
                 surfaceContainerHighest = RevibeTokens.SurfaceOverlay,
                 outline = RevibeTokens.OutlineSoft,
                 outlineVariant = RevibeTokens.OutlineSoft.copy(alpha = 0.6f),
+                primary = RevibeTokens.Accent,
+                onPrimary = RevibeTokens.AccentInk,
+                primaryContainer = RevibeTokens.AccentDeep.copy(alpha = 0.32f),
+                onPrimaryContainer = RevibeTokens.AccentBright,
                 secondary = RevibeTokens.Accent,
                 onSecondary = RevibeTokens.AccentInk,
                 secondaryContainer = RevibeTokens.AccentDeep.copy(alpha = 0.28f),
                 onSecondaryContainer = RevibeTokens.AccentBright,
+                tertiary = RevibeTokens.AccentBright,
+                onTertiary = RevibeTokens.AccentInk,
                 error = RevibeTokens.Danger,
                 onError = Color(0xFF2A0710),
             )

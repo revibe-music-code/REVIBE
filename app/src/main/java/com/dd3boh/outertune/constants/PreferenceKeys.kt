@@ -34,6 +34,20 @@ val AnimationsKey = booleanPreferencesKey("animations")
 val BackAnimationsKey = booleanPreferencesKey("backAnimations")
 
 /**
+ * REVIBE's own identity: the accent colour, the mark, the name the interface signs itself with,
+ * the Christmas edition, and how much the interface may cost.
+ *
+ * The launcher label cannot be changed at runtime on Android; [RevibeAppNameKey] therefore renames
+ * the app inside REVIBE (Home, About, player) and never touches the package, the signature or the
+ * icon on the home screen. See AppIdentitySettings.
+ */
+val RevibeAccentKey = stringPreferencesKey("revibeAccent")
+val RevibeLogoKey = stringPreferencesKey("revibeLogo")
+val RevibeAppNameKey = stringPreferencesKey("revibeAppName")
+val ChristmasModeKey = stringPreferencesKey("revibeChristmasMode")
+val PerformanceModeKey = stringPreferencesKey("revibePerformanceMode")
+
+/**
  * REVIBE's motion controls. They are a layer on top of the general Animations preference, which stays the one master
  * switch: when it is off, or Android's own Remove animations is on, none of these can bring motion
  * back. Every one is read through [com.dd3boh.outertune.ui.theme.rememberRevibeMotionConfig], so
@@ -51,6 +65,11 @@ val RevibeWelcomeMotionKey = booleanPreferencesKey("revibeWelcomeMotion")
 val RevibeReduceMotionKey = booleanPreferencesKey("revibeReduceMotion")
 /** The first-open presentation has been shown. Replay is the only other way to see it. */
 val RevibeWelcomeSeenKey = booleanPreferencesKey("revibeWelcomeSeen")
+/**
+ * Version of the legal documents the person accepted. Anything below [com.dd3boh.outertune.ui.screens.LEGAL_VERSION]
+ * sees the terms and the privacy policy again, before login, setup or playback.
+ */
+val LegalAcceptedVersionKey = intPreferencesKey("revibeLegalAcceptedVersion")
 val ShowLikedAndDownloadedPlaylist = booleanPreferencesKey("showLikedAndDownloadedPlaylist")
 /** What Home, search, artist pages and radio leave out (ContentFilter). Both off by default. */
 val HideExplicitKey = booleanPreferencesKey("hideExplicit")

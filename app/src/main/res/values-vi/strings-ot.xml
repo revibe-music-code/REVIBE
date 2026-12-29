@@ -8,7 +8,7 @@
     <string name="grp_audio">Âm thanh</string>
     <string name="create_sync_playlist">Đồng bộ danh sách phát</string>
     <string name="remote_history">Từ bên ngoài</string>
-    <string name="create_sync_playlist_description">Note: Điều này sẽ đồng bộ với YouTube Music. Điều này sẽ không thể thay đổi sau này. Bạn sẽ không thể thêm được bài hát có sẵn trong máy vào danh sách đã được đồng bộ hóa.</string>
+    <string name="create_sync_playlist_description">Note: Điều này sẽ đồng bộ với ReVibe. Điều này sẽ không thể thay đổi sau này. Bạn sẽ không thể thêm được bài hát có sẵn trong máy vào danh sách đã được đồng bộ hóa.</string>
     <string name="grp_extra_scanner_settings">Cài đặt bổ sung về scanner</string>
     <string name="show_liked_and_downloaded_playlist">Hiện danh sách phát đã thích và bài hát đã tải xuống trong thư viện</string>
     <string name="tab_arrangement_disable_tip">Kéo xuống dưới mục này để vô hiệu hóa</string>
@@ -21,7 +21,7 @@
     <string name="queues_empty">Không có hàng chờ nào</string>
     <string name="err_stop_on_too_many_errors">Quá nhiều lỗi đã xảy ra. Đã dừng trình phát nhạc</string>
     <string name="wait_to_reconnect">Đang chờ kết nối lại</string>
-    <string name="sync_progress_active">Đang đồng bộ với tài khoản YouTube của bạn…</string>
+    <string name="sync_progress_active">Đang đồng bộ với tài khoản ReVibe của bạn…</string>
     <string name="grp_lyrics_parser">Trình bày</string>
     <string name="player_background_blur">Làm mờ</string>
     <string name="slim_navbar_title">Làm thanh điều chỉnh mỏng hơn</string>
@@ -76,7 +76,7 @@
     <string name="sync_mode_ro">Chỉ đọc (Xem nội dung từ xa)</string>
     <string name="sync_mode_rw">Đọc và ghi (Cũng cho phép thay đổi nội dung từ xa)</string>
     <string name="token_adv_login_description">Đây là một phương thức đăng nhập NÂNG CAO. Thay vì sử dụng cổng web, bạn có thể nhập hoặc cập nhật mã đăng nhập (token) trực tiếp tại đây. Cách này giúp tăng tốc quá trình đăng nhập trên nhiều thiết bị. Lưu ý: mọi mã token không hợp lệ hoặc không thể phân tích sẽ không được chấp nhận</string>
-    <string name="ytm_sync">Tự động đồng bộ với tài khoản YouTube Music của bạn</string>
+    <string name="ytm_sync">Tự động đồng bộ với tài khoản ReVibe của bạn</string>
     <string name="android_auto">Android Auto</string>
     <string name="app_info_title">Thông tin ứng dụng</string>
     <string name="device_info_title">Thông tin thiết bị</string>
@@ -87,7 +87,7 @@
     <string name="audio_offload_description">Sử dụng đường dẫn truyền tải âm thanh. Tắt cài đặt này có thể làm tăng mức tiêu thụ pin, nhưng sẽ hữu dụng nếu bạn gặp các vấn đề về phát lại hoặc xử lí</string>
     <string name="keep_alive_title">Cho phép ứng dụng chạy ngầm</string>
     <string name="tap_show_more">Chạm để hiện thêm thông tin</string>
-    <string name="err_invalid_ytm_song">Phát bài hát không thành công. Chỉ có nội dung khả dụng trên Youtube Music mới có thể được phát</string>
+    <string name="err_invalid_ytm_song">Phát bài hát không thành công. Chỉ có nội dung khả dụng trên ReVibe mới có thể được phát</string>
     <string name="file_path">Đường dẫn của tệp</string>
     <string name="extra_details">Thông tin thêm</string>
     <string name="library_filter">Bộ lọc thư viện</string>
@@ -96,7 +96,7 @@
     <string name="lyrics_karaoke_title">Kiểu lời bài hát karaoke</string>
     <string name="m3u_export">Xuất file với định dạng M3U</string>
     <string name="m3u_import_playlist_failed">Không thể nhập tệp</string>
-    <string name="oobe_ad_free_exp">Không có quảng cáo YouTube</string>
+    <string name="oobe_ad_free_exp">Không có quảng cáo ReVibe</string>
     <string name="m3u_import_playlist">Nhập một danh sách phát (m3u)</string>
     <string name="action_back">Quay lại</string>
     <string name="action_next">Tiếp theo</string>
@@ -112,13 +112,13 @@
     <string name="download_on_wifi_only_title">Chỉ tải xuống qua Wi-Fi</string>
     <string name="download_waiting_for_wifi">Đang trong hàng chờ. Sẽ tải xuống khi có Wi-Fi</string>
     <string name="err_copy_details">Sao chép chi tiết lỗi</string>
-    <string name="err_youtube_busy">YouTube tạm thời ngừng phục vụ nhạc cho kết nối mạng này. Đây không phải lỗi của điện thoại, tài khoản hay bài hát này, và nó sẽ tự hết. Một mạng khác, chẳng hạn dữ liệu di động, thường dùng được. Nếu không, hãy chờ một lát rồi thử lại.</string>
+    <string name="err_youtube_busy">ReVibe tạm thời ngừng phục vụ nhạc cho kết nối mạng này. Đây không phải lỗi của điện thoại, tài khoản hay bài hát này, và nó sẽ tự hết. Một mạng khác, chẳng hạn dữ liệu di động, thường dùng được. Nếu không, hãy chờ một lát rồi thử lại.</string>
     <string name="grouped_player_controls">Gộp các nút của trình phát</string>
     <string name="grouped_player_controls_description">Đặt nút trộn bài, chuyển bài, phát và lặp lại chung trong một thanh kính. Tắt đi thì các nút nằm riêng trên ảnh bìa. Cần bật Kính lỏng.</string>
     <string name="grp_updates">Cập nhật</string>
     <string name="liked_autodownload_backfill_description">Tải nốt những bài hát bạn đã thích mà chưa có. Khi bật chỉ tải qua Wi-Fi, bài bạn thích lúc đang dùng dữ liệu di động sẽ bị bỏ qua chứ không xếp hàng chờ, nên hãy dùng mục này khi đã có Wi-Fi. Những bài bạn tự xóa sẽ được tải lại.</string>
     <string name="liked_autodownload_backfill_title">Tải xuống mọi bài hát đã thích ngay</string>
-    <string name="liked_autodownload_blocked">Đã tạm dừng. YouTube tạm thời ngừng phục vụ nhạc cho kết nối này, nên các mục tải xuống đang chờ chứ không bị lỗi. Chúng sẽ tự tiếp tục.</string>
+    <string name="liked_autodownload_blocked">Đã tạm dừng. ReVibe tạm thời ngừng phục vụ nhạc cho kết nối này, nên các mục tải xuống đang chờ chứ không bị lỗi. Chúng sẽ tự tiếp tục.</string>
     <string name="liked_autodownload_finished">Đã tải xuống %1$d bài hát đã thích.</string>
     <string name="liked_autodownload_needs_wifi">Bạn không dùng Wi-Fi. Hãy kết nối Wi-Fi rồi thử lại.</string>
     <string name="liked_autodownload_nothing_to_do">Các bài hát bạn đã thích đều đã được tải xuống.</string>
@@ -126,9 +126,9 @@
     <string name="liked_autodownload_stopped">Đã dừng. Đã tải %1$d bài, số còn lại bị hủy.</string>
     <string name="loudness_repair">Sửa âm lượng bài hát</string>
     <string name="loudness_repair_available">Tra cứu âm lượng phù hợp cho những bài còn thiếu, để không bài nào bỗng kêu to hơn hẳn. Còn %1$d bài cần xử lý. Chạm để bắt đầu.</string>
-    <string name="loudness_repair_blocked">Đã dừng sau nhiều lần lỗi liên tiếp, thường là do YouTube cần nghỉ. Đã sửa %1$d bài. Hãy thử lại sau một lát.</string>
+    <string name="loudness_repair_blocked">Đã dừng sau nhiều lần lỗi liên tiếp, thường là do ReVibe cần nghỉ. Đã sửa %1$d bài. Hãy thử lại sau một lát.</string>
     <string name="loudness_repair_done">Xong. Đã sửa %1$d bài, giờ chúng phát cùng âm lượng với các bài khác.</string>
-    <string name="loudness_repair_done_partial">Đã sửa %1$d bài. %2$d bài không có thông tin âm lượng trên YouTube nên được giữ nguyên.</string>
+    <string name="loudness_repair_done_partial">Đã sửa %1$d bài. %2$d bài không có thông tin âm lượng trên ReVibe nên được giữ nguyên.</string>
     <string name="loudness_repair_none">Tra cứu âm lượng phù hợp cho những bài còn thiếu, để không bài nào bỗng kêu to hơn hẳn. Mọi bài hát của bạn đều đã có.</string>
     <string name="loudness_repair_offline">Cần kết nối mạng để tra cứu âm lượng bài hát.</string>
     <string name="loudness_repair_running">Đang kiểm tra bài %1$d trong %2$d, đã sửa %3$d bài. Chạm để dừng.</string>
@@ -156,9 +156,9 @@
     <string name="update_installed_version">Phiên bản đã cài</string>
     <string name="update_skip">Bỏ qua phiên bản này</string>
     <string name="quick_picks_source">Nguồn cho Chọn nhanh</string>
-    <string name="quick_picks_source_youtube">YouTube Music</string>
+    <string name="quick_picks_source_youtube">ReVibe</string>
     <string name="quick_picks_source_library">Thư viện của bạn</string>
-    <string name="quick_picks_source_description">Các bài hát ở hàng Chọn nhanh lấy từ đâu. YouTube Music chọn chúng cho tài khoản của bạn. Thư viện của bạn thì dựng hàng này từ những bài liên quan đến những gì bạn đã nghe. Việc này chỉ đổi hàng đó; phần còn lại của màn hình chính vẫn như nhau trong cả hai trường hợp.</string>
+    <string name="quick_picks_source_description">Các bài hát ở hàng Chọn nhanh lấy từ đâu. ReVibe chọn chúng cho tài khoản của bạn. Thư viện của bạn thì dựng hàng này từ những bài liên quan đến những gì bạn đã nghe. Việc này chỉ đổi hàng đó; phần còn lại của màn hình chính vẫn như nhau trong cả hai trường hợp.</string>
     <string name="oobe_update_auto_description">Tải sẵn ở chế độ nền để có ngay khi bạn cần. Android vẫn sẽ hỏi bạn xác nhận.</string>
     <string name="oobe_polls_answered">Bạn có thể thay đổi bất cứ lúc nào trong Cài đặt, mục Câu hỏi.</string>
     <string name="poll_title">Một câu hỏi từ REVIBE</string>
@@ -207,7 +207,7 @@
     <string name="grp_storage_and_downloads">Bộ nhớ và tải xuống</string>
     <string name="grp_listen_history">Lịch sử nghe</string>
     <string name="grp_search_history">Lịch sử tìm kiếm</string>
-    <string name="settings_account_sync_description">Đăng nhập YouTube Music và chọn những gì được đồng bộ.</string>
+    <string name="settings_account_sync_description">Đăng nhập ReVibe và chọn những gì được đồng bộ.</string>
     <string name="settings_library_description">Đề xuất đến từ đâu, ngôn ngữ và khu vực, và những gì xuất hiện trong thư viện của bạn.</string>
     <string name="settings_local_description">Tệp nhạc lưu trên thiết bị này, và cách ứng dụng tìm thấy chúng.</string>
     <string name="settings_look_and_feel_description">Chủ đề và màu sắc, các thẻ ở dưới cùng, và cử chỉ vuốt.</string>
@@ -222,14 +222,14 @@
     <string name="song_cache_max_size">Dung lượng tối đa cho bộ nhớ đệm bài hát</string>
     <string name="image_cache_max_size">Dung lượng tối đa cho bộ nhớ đệm ảnh bìa</string>
     <string name="max_queues_description">Ứng dụng giữ bao nhiêu hàng đợi cùng lúc. Cái cũ nhất bị bỏ khi bạn vượt quá con số này.</string>
-    <string name="enable_proxy_description">Cho các yêu cầu và luồng phát của YouTube Music đi qua một máy chủ khác trước. Hình ảnh, lời bài hát và các dịch vụ khác mà ứng dụng dùng vẫn kết nối trực tiếp. Cứ để tắt trừ khi bạn biết mình cần.</string>
+    <string name="enable_proxy_description">Cho các yêu cầu và luồng phát của ReVibe đi qua một máy chủ khác trước. Hình ảnh, lời bài hát và các dịch vụ khác mà ứng dụng dùng vẫn kết nối trực tiếp. Cứ để tắt trừ khi bạn biết mình cần.</string>
     <string name="show_liked_and_downloaded_playlist_description">Hiện Bài hát đã thích và Bài hát đã tải như danh sách phát trong thư viện của bạn.</string>
     <string name="pause_listen_history_description">Ngừng thêm bài hát vào lịch sử của bạn. Những gì đã có trong đó không bị xóa.</string>
-    <string name="pause_remote_listen_history_description">Ngừng báo cho YouTube Music biết bạn đang nghe gì. Lịch sử bên trong ứng dụng này vẫn tiếp tục.</string>
+    <string name="pause_remote_listen_history_description">Ngừng báo cho ReVibe biết bạn đang nghe gì. Lịch sử bên trong ứng dụng này vẫn tiếp tục.</string>
     <string name="clear_listen_history_description">Xóa mọi thứ ứng dụng đã ghi lại về những gì bạn đã nghe.</string>
     <string name="pause_search_history_description">Ngừng lưu những gì bạn tìm kiếm.</string>
     <string name="clear_search_history_description">Xóa mọi tìm kiếm ứng dụng đã lưu.</string>
-    <string name="sync_params_description">Chỉ đọc nghĩa là ứng dụng không bao giờ thay đổi gì trong tài khoản YouTube Music của bạn. Cách xử lý xung đột quyết định điều gì xảy ra khi một danh sách phát khác nhau ở hai bên.</string>
+    <string name="sync_params_description">Chỉ đọc nghĩa là ứng dụng không bao giờ thay đổi gì trong tài khoản ReVibe của bạn. Cách xử lý xung đột quyết định điều gì xảy ra khi một danh sách phát khác nhau ở hai bên.</string>
     <string name="enable_lrclib_description">Tìm lời bài hát trên LRCLIB, một kho lời cộng đồng miễn phí.</string>
     <string name="enable_kugou_description">Tìm lời bài hát trên KuGou. Kho của nó rất lớn, và mạnh nhất với nhạc Trung Quốc.</string>
     <string name="audio_normalization_description">Cân bằng âm lượng giữa các bài, để không bài nào bỗng nhiên to hơn hẳn bài trước.</string>
@@ -238,5 +238,5 @@
     <string name="enable_dynamic_theme_description">Lấy màu của ứng dụng từ hình nền của bạn.</string>
     <string name="pure_black_description">Dùng màu đen thật thay cho xám đậm. Trên màn hình OLED việc này cũng tiết kiệm chút pin.</string>
     <string name="min_playback_duration_short">Một bài phải phát bao nhiêu thì mới được tính là đã nghe.</string>
-    <string name="throttle_banner_title">YouTube đã tạm dừng kết nối này</string>
+    <string name="throttle_banner_title">ReVibe đã tạm dừng kết nối này</string>
 </resources>

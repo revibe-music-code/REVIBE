@@ -10,13 +10,13 @@
     <string name="download_on_wifi_only_title">Ladda bara ner via Wi-Fi</string>
     <string name="download_waiting_for_wifi">I kö. Laddas ner när Wi-Fi finns tillgängligt</string>
     <string name="err_copy_details">Kopiera felinformation</string>
-    <string name="err_youtube_busy">YouTube har tillfälligt slutat leverera musik till den här internetanslutningen. Det beror inte på din telefon, ditt konto eller den här låten, och det löser sig av sig självt. Ett annat nätverk, till exempel mobildata, fungerar ofta. Annars kan du vänta en stund och försöka igen.</string>
+    <string name="err_youtube_busy">ReVibe har tillfälligt slutat leverera musik till den här internetanslutningen. Det beror inte på din telefon, ditt konto eller den här låten, och det löser sig av sig självt. Ett annat nätverk, till exempel mobildata, fungerar ofta. Annars kan du vänta en stund och försöka igen.</string>
     <string name="grouped_player_controls">Gruppera spelarens knappar</string>
     <string name="grouped_player_controls_description">Samlar blanda, hoppa över, spela och upprepa i en glaslist. Stäng av så ligger knapparna fritt över omslaget. Kräver att Liquid glass är på.</string>
     <string name="grp_updates">Uppdateringar</string>
     <string name="liked_autodownload_backfill_description">Hämtar alla gillade låtar du inte redan har. Om du bara laddar ner via Wi-Fi hoppas låtar du gillar på mobildata över i stället för att ställas i kö, så använd det här när du är tillbaka på Wi-Fi. Låtar du själv har tagit bort kommer tillbaka.</string>
     <string name="liked_autodownload_backfill_title">Ladda ner alla gillade låtar nu</string>
-    <string name="liked_autodownload_blocked">Pausad. YouTube har tillfälligt slutat leverera musik till den här anslutningen, så nedladdningarna väntar i stället för att misslyckas. De fortsätter av sig själva.</string>
+    <string name="liked_autodownload_blocked">Pausad. ReVibe har tillfälligt slutat leverera musik till den här anslutningen, så nedladdningarna väntar i stället för att misslyckas. De fortsätter av sig själva.</string>
     <string name="liked_autodownload_finished">Laddade ner %1$d gillade låtar.</string>
     <string name="liked_autodownload_needs_wifi">Du är inte ansluten till Wi-Fi. Anslut till Wi-Fi och försök igen.</string>
     <string name="liked_autodownload_nothing_to_do">Dina gillade låtar är redan nedladdade.</string>
@@ -24,9 +24,9 @@
     <string name="liked_autodownload_stopped">Stoppad. %1$d nedladdade, resten avbröts.</string>
     <string name="loudness_repair">Fixa låtarnas volym</string>
     <string name="loudness_repair_available">Hämtar rätt volym för låtar som saknar den, så att inget plötsligt dånar högre än resten. %1$d låtar saknar den fortfarande. Tryck för att börja.</string>
-    <string name="loudness_repair_blocked">Stoppad efter flera misslyckanden i rad, vilket oftast betyder att YouTube vill ha en paus. %1$d fixade. Försök igen om en stund.</string>
+    <string name="loudness_repair_blocked">Stoppad efter flera misslyckanden i rad, vilket oftast betyder att ReVibe vill ha en paus. %1$d fixade. Försök igen om en stund.</string>
     <string name="loudness_repair_done">Klart. Fixade %1$d låtar, de spelas nu med samma volym som allt annat.</string>
-    <string name="loudness_repair_done_partial">Fixade %1$d låtar. %2$d saknar volyminformation på YouTube och lämnades orörda.</string>
+    <string name="loudness_repair_done_partial">Fixade %1$d låtar. %2$d saknar volyminformation på ReVibe och lämnades orörda.</string>
     <string name="loudness_repair_none">Hämtar rätt volym för låtar som saknar den, så att inget plötsligt dånar högre än resten. Alla dina låtar har den redan.</string>
     <string name="loudness_repair_offline">Behöver en internetanslutning för att hämta låtarnas volym.</string>
     <string name="loudness_repair_running">Kontrollerar låt %1$d av %2$d, %3$d fixade hittills. Tryck för att stoppa.</string>
@@ -54,9 +54,9 @@
     <string name="update_installed_version">Installerad version</string>
     <string name="update_skip">Hoppa över den här versionen</string>
     <string name="quick_picks_source">Källa för snabbval</string>
-    <string name="quick_picks_source_youtube">YouTube Music</string>
+    <string name="quick_picks_source_youtube">ReVibe</string>
     <string name="quick_picks_source_library">Ditt bibliotek</string>
-    <string name="quick_picks_source_description">Var låtarna i raden Snabbval kommer ifrån. YouTube Music väljer dem åt ditt konto. Ditt bibliotek bygger i stället raden av låtar som hänger ihop med det du redan har lyssnat på. Detta ändrar bara den raden; resten av startskärmen är densamma i båda fallen.</string>
+    <string name="quick_picks_source_description">Var låtarna i raden Snabbval kommer ifrån. ReVibe väljer dem åt ditt konto. Ditt bibliotek bygger i stället raden av låtar som hänger ihop med det du redan har lyssnat på. Detta ändrar bara den raden; resten av startskärmen är densamma i båda fallen.</string>
     <string name="oobe_update_auto_description">Hämtar den i bakgrunden så att den är klar när du vill ha den. Android ber dig ändå bekräfta.</string>
     <string name="oobe_polls_answered">Du kan ändra detta när som helst i Inställningar, under Frågor.</string>
     <string name="poll_title">En fråga från REVIBE</string>
@@ -105,7 +105,7 @@
     <string name="grp_storage_and_downloads">Lagring och nedladdningar</string>
     <string name="grp_listen_history">Lyssningshistorik</string>
     <string name="grp_search_history">Sökhistorik</string>
-    <string name="settings_account_sync_description">Logga in på YouTube Music och välj vad som synkas.</string>
+    <string name="settings_account_sync_description">Logga in på ReVibe och välj vad som synkas.</string>
     <string name="settings_library_description">Var rekommendationerna kommer ifrån, språk och region, och vad som syns i ditt bibliotek.</string>
     <string name="settings_local_description">Musikfiler som ligger på den här enheten, och hur appen hittar dem.</string>
     <string name="settings_look_and_feel_description">Tema och färger, flikarna längst ner, och svepgester.</string>
@@ -120,14 +120,14 @@
     <string name="song_cache_max_size">Största storlek för låtcachen</string>
     <string name="image_cache_max_size">Största storlek för omslagscachen</string>
     <string name="max_queues_description">Hur många köer appen håller samtidigt. Den äldsta slängs när du går över det här antalet.</string>
-    <string name="enable_proxy_description">Skicka YouTube Musics förfrågningar och strömmar genom en annan server först. Bilder, låttexter och de andra tjänster appen använder ansluter fortfarande direkt. Låt det vara av om du inte vet att du behöver det.</string>
+    <string name="enable_proxy_description">Skicka ReVibes förfrågningar och strömmar genom en annan server först. Bilder, låttexter och de andra tjänster appen använder ansluter fortfarande direkt. Låt det vara av om du inte vet att du behöver det.</string>
     <string name="show_liked_and_downloaded_playlist_description">Visa Gillade låtar och Nedladdade låtar som spellistor i ditt bibliotek.</string>
     <string name="pause_listen_history_description">Sluta lägga till låtar i din historik. Inget som redan finns där tas bort.</string>
-    <string name="pause_remote_listen_history_description">Sluta berätta för YouTube Music vad du spelar. Historiken inne i den här appen fortsätter oavsett.</string>
+    <string name="pause_remote_listen_history_description">Sluta berätta för ReVibe vad du spelar. Historiken inne i den här appen fortsätter oavsett.</string>
     <string name="clear_listen_history_description">Radera allt appen har registrerat om vad du har spelat.</string>
     <string name="pause_search_history_description">Sluta spara det du söker efter.</string>
     <string name="clear_search_history_description">Radera varje sökning appen har sparat.</string>
-    <string name="sync_params_description">Skrivskyddat betyder att appen aldrig ändrar något på ditt YouTube Music-konto. Konflikthanteringen avgör vad som händer när en spellista skiljer sig här och där.</string>
+    <string name="sync_params_description">Skrivskyddat betyder att appen aldrig ändrar något på ditt ReVibe-konto. Konflikthanteringen avgör vad som händer när en spellista skiljer sig här och där.</string>
     <string name="enable_lrclib_description">Leta efter låttexter på LRCLIB, en fri textdatabas byggd av användarna.</string>
     <string name="enable_kugou_description">Leta efter låttexter på KuGou. Samlingen är stor, och starkast för kinesisk musik.</string>
     <string name="audio_normalization_description">Jämnar ut volymen mellan låtar, så att ingen plötsligt låter mycket starkare än den förra.</string>
@@ -136,5 +136,5 @@
     <string name="enable_dynamic_theme_description">Ta appens färger från din bakgrundsbild.</string>
     <string name="pure_black_description">Använd äkta svart i stället för mörkgrått. På en OLED-skärm sparar det också lite batteri.</string>
     <string name="min_playback_duration_short">Hur mycket av en låt som måste spelas för att räknas som en lyssning.</string>
-    <string name="throttle_banner_title">YouTube har pausat den här anslutningen</string>
+    <string name="throttle_banner_title">ReVibe har pausat den här anslutningen</string>
 </resources>

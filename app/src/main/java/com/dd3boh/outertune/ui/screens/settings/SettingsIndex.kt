@@ -80,6 +80,7 @@ val SETTINGS_INDEX: List<SettingEntry> = listOf(
     // Account and sync
     SettingEntry(Tour.ROUTE_ACCOUNT, R.string.login, words = listOf(R.string.search_words_login)),
     SettingEntry(Tour.ROUTE_ACCOUNT, R.string.action_logout, under = R.string.login, words = listOf(R.string.search_words_logout)),
+    SettingEntry(Tour.ROUTE_ACCOUNT, R.string.revibe_delete_account, under = R.string.login, words = listOf(R.string.revibe_delete_account_search_words)),
     SettingEntry(Tour.ROUTE_ACCOUNT, R.string.token_hidden, words = listOf(R.string.search_words_token)),
     SettingEntry(Tour.ROUTE_ACCOUNT, R.string.use_login_for_browse, R.string.use_login_for_browse_desc),
     SettingEntry(Tour.ROUTE_ACCOUNT, R.string.lastfm_connect, R.string.lastfm_connect_description, under = R.string.lastfm_scrobble, words = listOf(R.string.search_words_lastfm)),
@@ -120,6 +121,13 @@ val SETTINGS_INDEX: List<SettingEntry> = listOf(
     SettingEntry(Tour.ROUTE_LOOK_AND_FEEL, R.string.revibe_animations_welcome_title, R.string.revibe_animations_welcome_description),
     SettingEntry(Tour.ROUTE_LOOK_AND_FEEL, R.string.revibe_animations_reduce_title, R.string.revibe_animations_reduce_description),
     SettingEntry(Tour.ROUTE_LOOK_AND_FEEL, R.string.revibe_animations_replay_title, R.string.revibe_animations_replay_description),
+
+    // REVIBE's own identity and performance, on the same Look and feel screen.
+    SettingEntry(Tour.ROUTE_LOOK_AND_FEEL, R.string.revibe_accent_title, words = listOf(R.string.revibe_accent_orange, R.string.revibe_accent_blue, R.string.revibe_accent_green, R.string.revibe_accent_red, R.string.revibe_accent_pink, R.string.revibe_accent_cyan, R.string.revibe_accent_yellow, R.string.revibe_accent_mono)),
+    SettingEntry(Tour.ROUTE_LOOK_AND_FEEL, R.string.revibe_logo_title, words = listOf(R.string.revibe_logo_wordmark, R.string.revibe_logo_minimal, R.string.revibe_logo_monochrome, R.string.revibe_logo_holiday)),
+    SettingEntry(Tour.ROUTE_LOOK_AND_FEEL, R.string.revibe_app_name_title),
+    SettingEntry(Tour.ROUTE_LOOK_AND_FEEL, R.string.revibe_christmas_title, words = listOf(R.string.revibe_christmas_off, R.string.revibe_christmas_on, R.string.revibe_christmas_auto)),
+    SettingEntry(Tour.ROUTE_LOOK_AND_FEEL, R.string.revibe_performance_title, words = listOf(R.string.revibe_performance_balanced, R.string.revibe_performance_saver)),
     SettingEntry(Tour.ROUTE_LOOK_AND_FEEL, R.string.enable_dynamic_theme, R.string.enable_dynamic_theme_description, words = listOf(R.string.search_words_dynamic_theme)),
     SettingEntry(Tour.ROUTE_LOOK_AND_FEEL, R.string.high_contrast, R.string.high_contrast_description, under = R.string.enable_dynamic_theme),
     SettingEntry(Tour.ROUTE_LOOK_AND_FEEL, R.string.dark_theme, words = listOf(R.string.search_words_dark_theme)),
@@ -264,6 +272,7 @@ val SETTINGS_INDEX: List<SettingEntry> = listOf(
     SettingEntry(Tour.ROUTE_UPDATES, R.string.background_check_interval),
     SettingEntry(Tour.ROUTE_UPDATES, R.string.check_for_update, words = listOf(R.string.search_words_updates)),
     SettingEntry(Tour.ROUTE_UPDATES, R.string.update_installed_version, words = listOf(R.string.search_words_version)),
+    SettingEntry(Tour.ROUTE_UPDATES, R.string.revibe_control_title, words = listOf(R.string.revibe_control_search_words)),
 
     // Recommendations
     SettingEntry(Tour.ROUTE_RECOMMENDATIONS, R.string.tidy_home_rows, R.string.tidy_home_rows_description),

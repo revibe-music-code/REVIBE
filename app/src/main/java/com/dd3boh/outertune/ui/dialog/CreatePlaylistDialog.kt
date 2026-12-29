@@ -71,8 +71,8 @@ fun CreatePlaylistDialog(
                     // crash the app. Now nothing is created, rather than a synced playlist with
                     // no YouTube side, and the person is told.
                     YouTube.createPlaylist(playlistName).getOrElse {
-                        Log.w("CreatePlaylistDialog", "Could not create the playlist on YouTube Music", ErrorText.forLog(it))
-                        FailureLog.record("Creating the playlist on YouTube Music", it)
+                        Log.w("CreatePlaylistDialog", "Could not create the playlist in the ReVibe catalog", ErrorText.forLog(it))
+                        FailureLog.record("Creating the playlist in the ReVibe catalog", it)
                         withContext(Dispatchers.Main) {
                             Toaster.show(appContext, R.string.create_sync_playlist_failed, Toast.LENGTH_LONG)
                         }

@@ -104,6 +104,8 @@ import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.drop
+import kotlinx.coroutines.flow.flatMapLatest
+import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
@@ -122,6 +124,9 @@ private const val SIMILAR_WAIT_MS = 20_000L
 
 /** One line under a card: a feature name and, for the seed and artist reasons, what it names. */
 data class CardReason(val key: String, val arg: String?)
+
+/** A real, counted play in the last seven days, for Home's compact Charts shelf. */
+data class HomeChartSong(val song: Song, val plays: Int)
 
 /**
  * Whether YouTube's row is the Quick picks row on screen: on the YouTube source, or when the
@@ -1146,6 +1151,30 @@ class HomeViewModel @Inject constructor(
     val explorePage = MutableStateFlow<ExplorePage?>(null)
     val playlists = database.playlists(PlaylistFilter.LIBRARY, PlaylistSortType.NAME, true)
         .stateIn(viewModelScope, SharingStarted.Lazily, null)
+
+    /**
+     * The Charts shelf on Home: five real songs from the last seven days.
+     *
+     * Kept out of [load] on purpose: it is a bounded read of `event`, observed on its own, so a
+     * large play log can never hold up Quick picks or the pull-to-refresh indicator.
+     */
+    val chartPreview: StateFlow<List<HomeChartSong>> = run {
+        val window = ChartRange.WEEK.window()
+        database.chartPlays(window.from, window.to, 5)
+            .flatMapLatest { plays ->
+                if (plays.isEmpty()) {
+                    flowOf(emptyList())
+                } else {
+                    database.chartSongs(plays.map { it.songId }).map { songs ->
+                        val byId = songs.associateBy { it.id }
+                        plays.mapNotNull { row ->
+                            byId[row.songId]?.let { HomeChartSong(it, row.plays) }
+                        }
+                    }
+                }
+            }
+            .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyList())
+    }
 
     val allLocalItems = MutableStateFlow<List<LocalItem>>(emptyList())
     val allYtItems = MutableStateFlow<List<YTItem>>(emptyList())

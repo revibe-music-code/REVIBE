@@ -34,6 +34,8 @@ import com.dd3boh.outertune.ui.screens.settings.fragments.AppearanceMiscFrag
 import com.dd3boh.outertune.ui.screens.settings.fragments.MediaControlButtonsFrag
 import com.dd3boh.outertune.ui.screens.settings.fragments.PlayerButtonsFrag
 import com.dd3boh.outertune.ui.screens.settings.fragments.RevibeAnimationsFrag
+import com.dd3boh.outertune.ui.screens.settings.fragments.RevibeIdentityFrag
+import com.dd3boh.outertune.ui.screens.settings.fragments.RevibePerformanceFrag
 import com.dd3boh.outertune.ui.screens.settings.fragments.ShareLinksFrag
 import com.dd3boh.outertune.ui.screens.settings.fragments.SwipeGesturesFrag
 import com.dd3boh.outertune.ui.screens.settings.fragments.TabArrangementFrag
@@ -68,6 +70,19 @@ fun LookAndFeelSettings(
             modifier = Modifier.fillMaxWidth()
         ) {
             ThemeAppFrag()
+        }
+        Spacer(modifier = Modifier.height(16.dp))
+
+        // REVIBE's own identity: colour, mark, internal name and the Christmas edition. Kept apart
+        // from the inherited appearance rows so a user looking for "make it mine" finds it at once.
+        PreferenceGroupTitle(
+            title = stringResource(R.string.revibe_appearance_personalization)
+        )
+
+        ElevatedCard(
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            RevibeIdentityFrag()
         }
         Spacer(modifier = Modifier.height(16.dp))
 
@@ -124,6 +139,17 @@ fun LookAndFeelSettings(
             modifier = Modifier.fillMaxWidth()
         ) {
             RevibeAnimationsFrag()
+        }
+        Spacer(modifier = Modifier.height(16.dp))
+
+        PreferenceGroupTitle(
+            title = stringResource(R.string.revibe_performance_group)
+        )
+
+        ElevatedCard(
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            RevibePerformanceFrag()
         }
     }
 

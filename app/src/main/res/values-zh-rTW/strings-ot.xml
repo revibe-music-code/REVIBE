@@ -18,7 +18,7 @@
     <string name="auto_playlist">自動播放清單</string>
     <string name="more_settings">更多設定</string>
     <string name="delete_lyric_confirm">您確定要刪除已儲存的\"%s\"歌詞嗎?</string>
-    <string name="err_invalid_ytm_song">無法播放歌曲。僅能播放 Youtube Music 上可存取的內容</string>
+    <string name="err_invalid_ytm_song">無法播放歌曲。僅能播放 ReVibe 上可存取的內容</string>
     <string name="err_play_next_on_error">發生錯誤。播放下一首</string>
     <string name="err_stop_on_error">發生錯誤。播放暫停</string>
     <string name="err_stop_on_too_many_errors">太多錯誤。播放暫停</string>
@@ -28,11 +28,11 @@
     <string name="sort_by_like_date">喜歡的日期</string>
     <string name="sort_by_play_count">播放次數</string>
     <string name="create_sync_playlist">同步播放清單</string>
-    <string name="create_sync_playlist_description">注意：這僅允許與Youtube Music同步。不可於未來更改。您不可新增本地歌曲到同步的播放清單。</string>
+    <string name="create_sync_playlist_description">注意：這僅允許與ReVibe同步。不可於未來更改。您不可新增本地歌曲到同步的播放清單。</string>
     <string name="play_count">播放次數</string>
-    <string name="sync_progress_active">正在與Youtube Music同步…</string>
+    <string name="sync_progress_active">正在與ReVibe同步…</string>
     <string name="grp_account_sync">帳號與同步</string>
-    <string name="ytm_sync">自動與您的Youtube Music帳號同步</string>
+    <string name="ytm_sync">自動與您的ReVibe帳號同步</string>
     <string name="oobe_ytm_logon_title">帳號</string>
     <string name="grp_sync">同步</string>
     <string name="extra_details">額外資訊</string>
@@ -108,13 +108,13 @@
     <string name="download_on_wifi_only_title">僅限 Wi-Fi 下載</string>
     <string name="download_waiting_for_wifi">已排入等候。有 Wi-Fi 時會開始下載</string>
     <string name="err_copy_details">複製錯誤詳細資訊</string>
-    <string name="err_youtube_busy">YouTube 暫時停止向這個網路連線提供音樂。這不是你的手機、你的帳號或這首歌的問題，過一陣子就會自行恢復。改用其他網路（例如行動數據）往往可以播放，否則請稍等一會兒再試。</string>
+    <string name="err_youtube_busy">ReVibe 暫時停止向這個網路連線提供音樂。這不是你的手機、你的帳號或這首歌的問題，過一陣子就會自行恢復。改用其他網路（例如行動數據）往往可以播放，否則請稍等一會兒再試。</string>
     <string name="grouped_player_controls">集中播放器按鈕</string>
     <string name="grouped_player_controls_description">把隨機播放、上下一首、播放和重複播放集中在同一條玻璃列上。關閉後按鈕會各自浮在封面上方。需要開啟液態玻璃。</string>
     <string name="grp_updates">更新</string>
     <string name="liked_autodownload_backfill_description">補下載所有你喜歡但尚未下載的歌曲。開啟僅限 Wi-Fi 下載時，使用行動數據期間按喜歡的歌曲會被略過而不會等候，所以請在回到 Wi-Fi 後使用。你手動刪除過的歌曲會再次下載。</string>
     <string name="liked_autodownload_backfill_title">立即下載所有喜歡的歌曲</string>
-    <string name="liked_autodownload_blocked">已暫停。YouTube 暫時停止向這個連線提供音樂，因此下載會先等候而不是失敗，稍後會自行繼續。</string>
+    <string name="liked_autodownload_blocked">已暫停。ReVibe 暫時停止向這個連線提供音樂，因此下載會先等候而不是失敗，稍後會自行繼續。</string>
     <string name="liked_autodownload_finished">已下載 %1$d 首喜歡的歌曲。</string>
     <string name="liked_autodownload_needs_wifi">目前不在 Wi-Fi 下。請連上 Wi-Fi 後再試一次。</string>
     <string name="liked_autodownload_nothing_to_do">你喜歡的歌曲都已經下載完成。</string>
@@ -122,9 +122,9 @@
     <string name="liked_autodownload_stopped">已停止。已下載 %1$d 首，其餘已取消。</string>
     <string name="loudness_repair">修正歌曲音量</string>
     <string name="loudness_repair_available">為缺少音量資訊的歌曲查詢正確音量，避免某些歌突然特別大聲。還有 %1$d 首需要處理。點擊以開始。</string>
-    <string name="loudness_repair_blocked">連續失敗數次後已停止，通常代表 YouTube 需要休息一下。已修正 %1$d 首。請稍後再試。</string>
+    <string name="loudness_repair_blocked">連續失敗數次後已停止，通常代表 ReVibe 需要休息一下。已修正 %1$d 首。請稍後再試。</string>
     <string name="loudness_repair_done">完成。已修正 %1$d 首歌曲，音量現在和其他歌曲一致。</string>
-    <string name="loudness_repair_done_partial">已修正 %1$d 首歌曲。另有 %2$d 首在 YouTube 上沒有音量資訊，維持原樣。</string>
+    <string name="loudness_repair_done_partial">已修正 %1$d 首歌曲。另有 %2$d 首在 ReVibe 上沒有音量資訊，維持原樣。</string>
     <string name="loudness_repair_none">為缺少音量資訊的歌曲查詢正確音量，避免某些歌突然特別大聲。你的歌曲都已經有音量資訊了。</string>
     <string name="loudness_repair_offline">需要網路連線才能查詢歌曲音量。</string>
     <string name="loudness_repair_running">正在檢查第 %1$d 首，共 %2$d 首，已修正 %3$d 首。點擊以停止。</string>
@@ -152,9 +152,9 @@
     <string name="update_installed_version">已安裝的版本</string>
     <string name="update_skip">略過此版本</string>
     <string name="quick_picks_source">快速精選來源</string>
-    <string name="quick_picks_source_youtube">YouTube Music</string>
+    <string name="quick_picks_source_youtube">ReVibe</string>
     <string name="quick_picks_source_library">你的音樂庫</string>
-    <string name="quick_picks_source_description">快速精選那一列的歌曲從哪裡來。YouTube Music 會為你的帳戶挑選。你的音樂庫則依據你已經聽過的內容，用相關歌曲組成這一列。這只會變更那一列，首頁其餘部分在兩種設定下都相同。</string>
+    <string name="quick_picks_source_description">快速精選那一列的歌曲從哪裡來。ReVibe 會為你的帳戶挑選。你的音樂庫則依據你已經聽過的內容，用相關歌曲組成這一列。這只會變更那一列，首頁其餘部分在兩種設定下都相同。</string>
     <string name="oobe_update_auto_description">在背景下載，需要時就已準備好。Android 仍會請你確認。</string>
     <string name="oobe_polls_answered">你隨時可以在設定的「問題」中變更。</string>
     <string name="poll_title">來自 REVIBE 的問題</string>
@@ -203,7 +203,7 @@
     <string name="grp_storage_and_downloads">儲存空間與下載</string>
     <string name="grp_listen_history">收聽紀錄</string>
     <string name="grp_search_history">搜尋紀錄</string>
-    <string name="settings_account_sync_description">登入 YouTube Music，並選擇要同步的內容。</string>
+    <string name="settings_account_sync_description">登入 ReVibe，並選擇要同步的內容。</string>
     <string name="settings_library_description">推薦從哪裡來、語言與地區，以及音樂庫中會顯示什麼。</string>
     <string name="settings_local_description">儲存在這台裝置上的音樂檔案，以及應用程式如何找到它們。</string>
     <string name="settings_look_and_feel_description">主題與配色、底部的分頁，以及滑動手勢。</string>
@@ -218,14 +218,14 @@
     <string name="song_cache_max_size">歌曲快取上限</string>
     <string name="image_cache_max_size">封面快取上限</string>
     <string name="max_queues_description">應用程式同時保留多少個播放佇列。超過後最舊的會被捨棄。</string>
-    <string name="enable_proxy_description">讓 YouTube Music 的請求和串流先經過另一台伺服器。圖片、歌詞以及應用程式使用的其他服務仍會直接連線。除非你確定需要，否則請保持關閉。</string>
+    <string name="enable_proxy_description">讓 ReVibe 的請求和串流先經過另一台伺服器。圖片、歌詞以及應用程式使用的其他服務仍會直接連線。除非你確定需要，否則請保持關閉。</string>
     <string name="show_liked_and_downloaded_playlist_description">在音樂庫中把「已按讚的歌曲」和「已下載的歌曲」顯示為播放清單。</string>
     <string name="pause_listen_history_description">不再將歌曲加入你的收聽紀錄。已經在其中的內容不會被移除。</string>
-    <string name="pause_remote_listen_history_description">不再把你播放的內容告訴 YouTube Music。這個應用程式內的紀錄照常繼續。</string>
+    <string name="pause_remote_listen_history_description">不再把你播放的內容告訴 ReVibe。這個應用程式內的紀錄照常繼續。</string>
     <string name="clear_listen_history_description">刪除應用程式記錄的所有你播放過的內容。</string>
     <string name="pause_search_history_description">不再儲存你搜尋的內容。</string>
     <string name="clear_search_history_description">刪除應用程式儲存的所有搜尋紀錄。</string>
-    <string name="sync_params_description">唯讀表示應用程式絕不會變更你 YouTube Music 帳戶中的任何內容。衝突處理決定當播放清單在兩邊不一致時會怎麼做。</string>
+    <string name="sync_params_description">唯讀表示應用程式絕不會變更你 ReVibe 帳戶中的任何內容。衝突處理決定當播放清單在兩邊不一致時會怎麼做。</string>
     <string name="enable_lrclib_description">在 LRCLIB 上尋找歌詞，這是一個免費的社群歌詞資料庫。</string>
     <string name="enable_kugou_description">在酷狗上尋找歌詞。它的收錄量很大，中文音樂尤其完整。</string>
     <string name="audio_normalization_description">拉平歌曲之間的音量，避免某一首突然比上一首大聲很多。</string>
@@ -234,5 +234,5 @@
     <string name="enable_dynamic_theme_description">從你的桌布取用應用程式的配色。</string>
     <string name="pure_black_description">使用純黑而非深灰。在 OLED 螢幕上這還能省一點電。</string>
     <string name="min_playback_duration_short">一首歌要播放多少才算一次播放。</string>
-    <string name="throttle_banner_title">YouTube 已暫停這個連線</string>
+    <string name="throttle_banner_title">ReVibe 已暫停這個連線</string>
 </resources>

@@ -38,7 +38,7 @@
     <string name="grp_localization">Localisation</string>
     <string name="token_hidden">Appuyez pour afficher le jeton</string>
     <string name="token_shown">Appuyez à nouveau pour copier ou modifier</string>
-    <string name="ytm_sync">Synchronisation automatique avec votre compte YouTube Music</string>
+    <string name="ytm_sync">Synchronisation automatique avec votre compte ReVibe</string>
     <string name="wifi_only">Wi-Fi uniquement</string>
     <string name="grp_audio">Audio</string>
     <string name="auto_scanner_description">Cherche les nouveaux titres locaux à l\'ouverture de l\'application.</string>
@@ -56,7 +56,7 @@
     <string name="scanner_sensitivity_L3">Correspondance titre, artistes, albums</string>
     <string name="scanner_type_title">Extracteur de métadonnées</string>
     <string name="scanner_variant_rescan">Réanalyser l\'intégralité de la bibliothèque et recharger les métadonnées de tous les titres</string>
-    <string name="scanner_online_artist_linking">Essayer de lier les artistes des fichiers locaux avec ceux de YouTube Music</string>
+    <string name="scanner_online_artist_linking">Essayer de lier les artistes des fichiers locaux avec ceux de ReVibe</string>
     <string name="import_failed_songs">Impossible d\'importer</string>
     <string name="dev_settings_title">Activer les paramètres du développeur</string>
     <string name="oobe_welcome_message">Bienvenue sur REVIBE</string>
@@ -65,13 +65,13 @@
     <string name="action_skip">Passer</string>
     <string name="folders">Dossiers</string>
     <string name="create_sync_playlist">Synchroniser la playlist</string>
-    <string name="create_sync_playlist_description">Synchronisée avec YouTube Music. Impossible de changer ce choix plus tard, et les titres locaux ne peuvent pas y être ajoutés.</string>
+    <string name="create_sync_playlist_description">Synchronisée avec ReVibe. Impossible de changer ce choix plus tard, et les titres locaux ne peuvent pas y être ajoutés.</string>
     <string name="audio_offload">Activer le déchargement</string>
     <string name="local_library_enable_title">Activer les médias locaux</string>
-    <string name="token_adv_login_description">Pour un usage avancé : collez un jeton de connexion au lieu de passer par la page web. Toute personne qui a ce jeton peut utiliser votre compte YouTube, ne le partagez jamais.</string>
+    <string name="token_adv_login_description">Pour un usage avancé : collez un jeton de connexion au lieu de passer par la page web. Toute personne qui a ce jeton peut utiliser votre compte ReVibe, ne le partagez jamais.</string>
     <string name="audio_offload_description">Peut économiser la batterie, mais peut causer des problèmes de lecture sur certains téléphones.</string>
     <string name="min_playback_duration">Durée minimale de lecture</string>
-    <string name="min_playback_duration_description">La part d\'un titre à écouter pour qu\'il compte comme lu, pour le nombre de lectures, les plus écoutés et votre historique YouTube. L\'historique liste quand même tout ce que vous écoutez.</string>
+    <string name="min_playback_duration_description">La part d\'un titre à écouter pour qu\'il compte comme lu, pour le nombre de lectures, les plus écoutés et votre historique ReVibe. L\'historique liste quand même tout ce que vous écoutez.</string>
     <string name="lyrics_prefer_local">Préférez les fichiers de paroles locaux</string>
     <string name="lyrics_settings_title">Paroles</string>
     <string name="slim_navbar_title">Barre de navigation fine</string>
@@ -101,14 +101,14 @@
     <string name="scanner_type_ffmpeg_ext">Utilisez l\'extracteur de métadonnées FFmpeg. Veuillez utiliser uniquement la version complète de l\'application. La version « Core » pourrait entraîner des problèmes de suivi des titres.</string>
     <string name="scanner_strict_file_name_title">Noms de fichiers stricts</string>
     <string name="dev_settings_description">Révèle des paramètres avancés supplémentaires destinés à une utilisation en développement</string>
-    <string name="sync_progress_active">Synchronisation avec le compte YouTube…</string>
+    <string name="sync_progress_active">Synchronisation avec le compte ReVibe…</string>
     <string name="sync_progress_success">Synchronisation terminée</string>
     <string name="tab_arrangement_home_required">L\'onglet Accueil est obligatoire.</string>
     <string name="scanner_manual_btn">Déclencher la synchronisation manuelle</string>
     <string name="scanner_missing_storage_perm">Le scanner de médias locaux nécessite des autorisations d\'accès au stockage pour fonctionner</string>
     <string name="scanner_scan_fail">Échec de l\'analyse</string>
-    <string name="scanner_ytm_link_fail">La tâche de liaison des artistes YouTube a échoué</string>
-    <string name="scanner_ytm_link_success">Le travail de création de liens vers les artistes YouTube est terminé</string>
+    <string name="scanner_ytm_link_fail">La tâche de liaison des artistes ReVibe a échoué</string>
+    <string name="scanner_ytm_link_success">Le travail de création de liens vers les artistes ReVibe est terminé</string>
     <plurals name="scanner_n_song_found">
         <item quantity="one">%d titre trouvé</item>
         <item quantity="many">%d titres trouvés</item>
@@ -123,7 +123,7 @@
         <item quantity="other">%d titres traités</item>
     </plurals>
     <string name="swipe2Queue">Glisser pour mettre en file d’attente</string>
-    <string name="playlist_add_local_to_synced_note">L\'ajout de fichiers de ce téléphone à une playlist synchronisée avec YouTube Music n\'est pas pris en charge.</string>
+    <string name="playlist_add_local_to_synced_note">L\'ajout de fichiers de ce téléphone à une playlist synchronisée avec ReVibe n\'est pas pris en charge.</string>
     <plurals name="playlist_add_skipped">
         <item quantity="one">%1$d titre n\'a pas pu être ajouté à la playlist.</item>
         <item quantity="many">%1$d titres n\'ont pas pu être ajoutés à la playlist.</item>
@@ -132,7 +132,7 @@
     <string name="grp_lyrics_format">Formatage</string>
     <string name="tab_arrangement_disable_tip">--- Faites glisser ci-dessous pour désactiver ---</string>
     <string name="scanner_progress_syncing">Synchronisation…</string>
-    <string name="scanner_ytm_link_start">Démarrage de la création de liens d\'artistes sur YouTube…</string>
+    <string name="scanner_ytm_link_start">Démarrage de la création de liens d\'artistes sur ReVibe…</string>
     <string name="err_stop_on_error">Une erreur s\'est produite. La lecture s\'est arrêtée</string>
     <string name="err_play_next_on_error">Une erreur s\'est produite. Lecture suivante</string>
     <string name="err_stop_on_too_many_errors">Trop d\'erreurs. La lecture est arrêtée</string>
@@ -145,7 +145,7 @@
     <string name="action_cancel">Annuler</string>
     <string name="queues_empty">Pas de files d\'attente</string>
     <string name="queues_title">Files d\'attente</string>
-    <string name="pause_remote_listen_history">Partager l\'historique d\'écoute avec YouTube Music</string>
+    <string name="pause_remote_listen_history">Partager l\'historique d\'écoute avec ReVibe</string>
     <string name="swipe_to_skip_title">Balayer horizontalement pour changer de titre</string>
     <string name="swipe_to_skip_description">Activer le balayage horizontal dans le lecteur pour changer de titre</string>
     <string name="filter_arrangement">Organiser les filtres</string>
@@ -177,7 +177,7 @@
     <string name="speed_medium">Moyen</string>
     <string name="speed_fast">Rapide</string>
     <string name="lyrics_karaoke_description">Chaque mot s\'allume quand il est chanté, si les paroles sont minutées mot par mot.</string>
-    <string name="m3u_ytm_lookup">Rechercher sur YouTube Music des titres non trouvées dans la base de données de l\'application</string>
+    <string name="m3u_ytm_lookup">Rechercher sur ReVibe des titres non trouvées dans la base de données de l\'application</string>
     <string name="tablet_ui_title_description">Activer une interface paysage optimisée pour les écrans plus grands, quelle que soit la taille actuelle de l\'écran</string>
     <string name="attribution_title">Attribution</string>
     <string name="high_contrast">Compatibilité avec le mode contraste élevé</string>
@@ -193,9 +193,9 @@
     <string name="dl_extra_path_dialog_title">Emplacements d\'importation supplémentaires</string>
     <string name="dl_main_path_description">Choisissez un dossier vide : REVIBE peut y modifier ou supprimer des fichiers.</string>
     <string name="dl_rescan_confirm">Souhaitez-vous réanalyser tous les dossiers de téléchargement maintenant ? Cela peut prendre quelques minutes selon la taille de votre bibliothèque.</string>
-    <string name="oobe_ytm_integration">Intégration de YouTube Music</string>
+    <string name="oobe_ytm_integration">Intégration de ReVibe</string>
     <string name="oobe_ytm_integration_description">Accédez à vos morceaux préférés en toute transparence</string>
-    <string name="oobe_ad_free_exp">Pas de publicités sur YouTube</string>
+    <string name="oobe_ad_free_exp">Pas de publicités sur ReVibe</string>
     <string name="oobe_local_music_support">Prise en charge de la musique locale</string>
     <string name="oobe_local_music_support_description">Lisez vos fichiers musicaux (ex. MP3, OGG, FLAC, etc.)</string>
     <string name="oobe_cross_platform_sync">Synchronisation multiplateforme</string>
@@ -233,14 +233,14 @@
     <string name="dl_size_used_main">Externe : %s utilisés</string>
     <string name="dl_size_used_extra">Importations supplémentaires : %s utilisés</string>
     <string name="dl_storage_tooltip">Les téléchargements internes sont stockés dans la mémoire privée de l\'application. Les téléchargements externes sont enregistrés dans un dossier de votre choix ; choisissez-en un vide, car REVIBE peut modifier ou supprimer les fichiers qu\'il contient. Les dossiers d\'importation supplémentaires sont en lecture seule et ne sont jamais modifiés.</string>
-    <string name="scanner_sensitivity_L0">Prendre le premier résultat fourni par YouTube lorsque la recherche sur YouTube est activée ; sinon, rechercher une correspondance avec le titre</string>
+    <string name="scanner_sensitivity_L0">Prendre le premier résultat fourni par ReVibe lorsque la recherche sur ReVibe est activée ; sinon, rechercher une correspondance avec le titre</string>
     <string name="app_info_title">Informations sur l\'application</string>
     <string name="device_info_title">Informations sur l\'appareil</string>
     <string name="help_bug_report_action">Signaler un problème</string>
     <string name="help_contact_email_inquiries">Autres demandes (Appuyez pour copier l\'adresse e-mail)</string>
     <string name="help_support_forum">Aide et support (via GitHub)</string>
     <string name="wiki">Wiki</string>
-    <string name="err_invalid_ytm_song">Impossible de lire le titre. Seuls les contenus accessibles sur YouTube Music peuvent être lus.</string>
+    <string name="err_invalid_ytm_song">Impossible de lire le titre. Seuls les contenus accessibles sur ReVibe peuvent être lus.</string>
     <string name="err_restore_incompatible_database">Impossible de restaurer une base de données incompatible</string>
     <string name="m3u_import_failed">Aucun titre trouvé. Fichier M3U non valide ou aucun titre correspondant n\'a été trouvé.</string>
     <string name="tap_show_more">Appuyez pour afficher plus d\'informations</string>
@@ -271,9 +271,9 @@
     <string name="audio_decoder_system_only">Décodeurs système uniquement</string>
     <string name="audio_decoder_system_with_ffmpeg">Donner la priorité aux décodeurs système</string>
     <string name="max_queues_title">Nombre maximal de files d\'attente</string>
-    <string name="oobe_welcome_tip">Pour une expérience optimale, nous vous recommandons d\'effectuer une configuration rapide pour personnaliser les paramètres clés tels que le thème, le compte YouTube, les médias locaux et les téléchargements.</string>
+    <string name="oobe_welcome_tip">Pour une expérience optimale, nous vous recommandons d\'effectuer une configuration rapide pour personnaliser les paramètres clés tels que le thème, le compte ReVibe, les médias locaux et les téléchargements.</string>
     <string name="oobe_cache_subtitle">Choisissez l\'espace réservé aux titres. Un cache plus grand aide quand la connexion est mauvaise.</string>
-    <string name="action_logout_tooltip">Pour vous déconnecter complètement, veuillez vous déconnecter de votre compte YouTube sur le portail Web avant d\'utiliser ce bouton de déconnexion.</string>
+    <string name="action_logout_tooltip">Pour vous déconnecter complètement, veuillez vous déconnecter de votre compte ReVibe sur le portail Web avant d\'utiliser ce bouton de déconnexion.</string>
     <string name="auto_scanner_tooltip">Pour les médias locaux, cette opération ne recharge pas les métadonnées des titres existants. Utilisez l\'analyse manuelle en cochant la case « Réanalyser » si vous souhaitez également actualiser les métadonnées.</string>
     <string name="scanner_auto_end">L\'actualisation des médias locaux et des téléchargements de titres est terminée !</string>
     <string name="scanner_auto_start">Actualisation des dossiers de téléchargement de médias locaux et de titres…</string>
@@ -293,13 +293,13 @@
     </plurals>
     <string name="err_copy_details">Copier les détails de l\'erreur</string>
     <string name="player_error_report">Signaler</string>
-    <string name="err_youtube_busy">YouTube a temporairement cessé d\'envoyer de la musique à cette connexion Internet. Ce n\'est ni votre téléphone, ni votre compte, ni ce titre, et cela se règle tout seul. Un autre réseau, comme les données mobiles, fonctionne souvent. Sinon, patientez un peu et réessayez.</string>
+    <string name="err_youtube_busy">ReVibe a temporairement cessé d\'envoyer de la musique à cette connexion Internet. Ce n\'est ni votre téléphone, ni votre compte, ni ce titre, et cela se règle tout seul. Un autre réseau, comme les données mobiles, fonctionne souvent. Sinon, patientez un peu et réessayez.</string>
     <string name="grouped_player_controls">Regrouper les boutons du lecteur</string>
     <string name="grouped_player_controls_description">Réunit les boutons de lecture dans une seule barre de verre. Nécessite Liquid glass.</string>
     <string name="grp_updates">Mises à jour</string>
     <string name="liked_autodownload_backfill_description">Télécharge tous les titres aimés que vous n\'avez pas encore, comme ceux aimés en données mobiles. Les titres supprimés à la main reviennent aussi.</string>
     <string name="liked_autodownload_backfill_title">Télécharger tous les titres aimés maintenant</string>
-    <string name="liked_autodownload_blocked">En pause. YouTube a temporairement cessé d\'envoyer de la musique à cette connexion : les téléchargements attendent au lieu d\'échouer. Ils reprendront tout seuls.</string>
+    <string name="liked_autodownload_blocked">En pause. ReVibe a temporairement cessé d\'envoyer de la musique à cette connexion : les téléchargements attendent au lieu d\'échouer. Ils reprendront tout seuls.</string>
     <string name="liked_autodownload_finished">%1$d titres aimés téléchargés.</string>
     <string name="liked_autodownload_needs_wifi">Vous n\'êtes pas en Wi-Fi. Connectez-vous au Wi-Fi et réessayez.</string>
     <string name="liked_autodownload_nothing_to_do">Vos titres aimés sont déjà téléchargés.</string>
@@ -307,9 +307,9 @@
     <string name="liked_autodownload_stopped">Arrêté. %1$d téléchargés, le reste a été annulé.</string>
     <string name="loudness_repair">Corriger le volume des titres</string>
     <string name="loudness_repair_available">Trouve le bon volume des titres qui n\'en ont pas, pour qu\'aucun ne sonne soudain plus fort. %1$d titres en ont encore besoin. Appuyez pour démarrer.</string>
-    <string name="loudness_repair_blocked">Arrêté après plusieurs échecs d\'affilée, ce qui veut souvent dire que YouTube a besoin d\'une pause. %1$d corrigés. Réessayez dans un moment.</string>
+    <string name="loudness_repair_blocked">Arrêté après plusieurs échecs d\'affilée, ce qui veut souvent dire que ReVibe a besoin d\'une pause. %1$d corrigés. Réessayez dans un moment.</string>
     <string name="loudness_repair_done">Terminé. %1$d titres corrigés, ils se lisent maintenant au même volume que les autres.</string>
-    <string name="loudness_repair_done_partial">%1$d titres corrigés. %2$d n\'ont aucune information de volume sur YouTube et ont été laissés tels quels.</string>
+    <string name="loudness_repair_done_partial">%1$d titres corrigés. %2$d n\'ont aucune information de volume sur ReVibe et ont été laissés tels quels.</string>
     <string name="loudness_repair_none">Tous vos titres ont déjà le bon volume.</string>
     <string name="loudness_repair_offline">Une connexion Internet est nécessaire pour rechercher le volume des titres.</string>
     <string name="loudness_repair_running">Vérification du titre %1$d sur %2$d, %3$d corrigés jusqu\'ici. Appuyez pour arrêter.</string>
@@ -337,9 +337,9 @@
     <string name="update_installed_version">Version installée</string>
     <string name="update_skip">Ignorer cette version</string>
     <string name="quick_picks_source">Source de la Sélection Rapide</string>
-    <string name="quick_picks_source_youtube">YouTube Music</string>
+    <string name="quick_picks_source_youtube">ReVibe</string>
     <string name="quick_picks_source_library">Votre bibliothèque</string>
-    <string name="quick_picks_source_description">D\'où viennent les titres de la « Sélection Rapide ». « YouTube Music » reprend les suggestions de YouTube, « Votre bibliothèque » des titres liés à ce que vous écoutez, « Meilleures recommandations » apprend de votre écoute, et « Essayer les deux » l\'alterne avec une autre source.</string>
+    <string name="quick_picks_source_description">D\'où viennent les titres de la « Sélection Rapide ». « ReVibe » reprend les suggestions de ReVibe, « Votre bibliothèque » des titres liés à ce que vous écoutez, « Meilleures recommandations » apprend de votre écoute, et « Essayer les deux » l\'alterne avec une autre source.</string>
     <string name="oobe_update_auto_description">Télécharger en arrière-plan pour qu\'elle soit prête. Android vous demande quand même d\'abord.</string>
     <string name="oobe_polls_answered">Vous pouvez changer cela à tout moment dans Paramètres, sous Questions et nouvelles.</string>
     <string name="poll_title">Une question d\'REVIBE</string>
@@ -416,7 +416,7 @@
     <string name="grp_storage_and_downloads">Stockage et Téléchargements</string>
     <string name="grp_listen_history">Historique d\'écoute</string>
     <string name="grp_search_history">Historique de recherche</string>
-    <string name="settings_account_sync_description">Connectez-vous à YouTube Music et choisissez ce qui est synchronisé.</string>
+    <string name="settings_account_sync_description">Connectez-vous à ReVibe et choisissez ce qui est synchronisé.</string>
     <string name="settings_library_description">D\'où viennent les recommandations, la langue et la région, et ce qui apparaît dans votre bibliothèque.</string>
     <string name="settings_local_description">Les fichiers musicaux conservés sur cet appareil, et comment l\'application les trouve.</string>
     <string name="settings_look_and_feel_description">Thème et couleurs, les onglets en bas, et les gestes de balayage.</string>
@@ -435,19 +435,19 @@
     <string name="enable_proxy_description">Fait passer tout ce que l\'application récupère par un autre serveur, images et paroles comprises. Laissez désactivé sauf si vous en avez besoin.</string>
     <string name="show_liked_and_downloaded_playlist_description">Afficher Titres aimés et Titres téléchargés comme des playlists dans votre bibliothèque.</string>
     <string name="pause_listen_history_description">Ne plus ajouter de morceaux à votre historique. Rien de ce qui s\'y trouve déjà n\'est supprimé.</string>
-    <string name="pause_remote_listen_history_description">Ne plus dire à YouTube Music ce que vous écoutez. L\'historique de l\'application continue.</string>
+    <string name="pause_remote_listen_history_description">Ne plus dire à ReVibe ce que vous écoutez. L\'historique de l\'application continue.</string>
     <string name="clear_listen_history_description">Supprimer tout ce que l\'application a enregistré sur ce que vous avez écouté.</string>
     <string name="pause_search_history_description">Ne plus enregistrer ce que vous recherchez.</string>
     <string name="clear_search_history_description">Supprimer toutes les recherches enregistrées par l\'application.</string>
-    <string name="sync_params_description">« Lecture / Écriture » permet à l\'application de modifier vos j\'aime, votre bibliothèque et vos playlists YouTube Music. « Remplacer le contenu local » retire de ce téléphone ce qui n\'est pas dans votre compte.</string>
+    <string name="sync_params_description">« Lecture / Écriture » permet à l\'application de modifier vos j\'aime, votre bibliothèque et vos playlists ReVibe. « Remplacer le contenu local » retire de ce téléphone ce qui n\'est pas dans votre compte.</string>
     <string name="enable_lrclib_description">Chercher les paroles sur LRCLIB, une base de paroles communautaire et gratuite.</string>
     <string name="enable_kugou_description">Chercher les paroles sur KuGou. Son catalogue est vaste et particulièrement riche en musique chinoise.</string>
     <string name="lyrics_sources">Sources des paroles</string>
     <string name="lyrics_sources_hint">Interrogées de haut en bas. Les premières paroles synchronisées trouvées s\'affichent, et les paroles simples seulement si aucune source n\'en a de synchronisées.</string>
-    <string name="lyrics_source_youtube_captions">Sous-titres YouTube</string>
+    <string name="lyrics_source_youtube_captions">Sous-titres ReVibe</string>
     <string name="lyrics_source_youtube_captions_line">Les sous-titres synchronisés de la vidéo.</string>
-    <string name="lyrics_source_youtube_music">YouTube Music</string>
-    <string name="lyrics_source_youtube_music_line">Les paroles affichées par YouTube Music, non synchronisées.</string>
+    <string name="lyrics_source_youtube_music">ReVibe</string>
+    <string name="lyrics_source_youtube_music_line">Les paroles affichées par ReVibe, non synchronisées.</string>
     <string name="lyrics_source_lrclib">LRCLIB</string>
     <string name="lyrics_source_better_lyrics">Better Lyrics</string>
     <string name="lyrics_source_better_lyrics_line">Synchronisées mot à mot, quand il a ce titre.</string>
@@ -459,7 +459,7 @@
     <string name="enable_dynamic_theme_description">Reprendre les couleurs de l\'application depuis la pochette du titre en cours de lecture. Désactivé, ou sans lecture, elle utilise les couleurs de votre téléphone (Android 12 ou plus récent).</string>
     <string name="pure_black_description">Du vrai noir au lieu du gris foncé. Sur écran OLED, cela économise un peu de batterie.</string>
     <string name="min_playback_duration_short">La part d\'un titre à écouter pour qu\'il compte comme lu. L\'historique liste quand même tout ce que vous écoutez.</string>
-    <string name="throttle_banner_title">YouTube a suspendu cette connexion</string>
+    <string name="throttle_banner_title">ReVibe a suspendu cette connexion</string>
     <!-- General -->
     <string name="back">Retour</string>
     <!-- Queue -->
@@ -568,23 +568,23 @@
     <string name="adaptive_pick_mark">Nouvelle suggestion</string>
     <!-- End of Keep radios up to date, 0.12. -->
     <string name="playback_auth_mode">Utiliser mon compte pour lire</string>
-    <string name="playback_auth_mode_description">Si REVIBE peut demander les titres à YouTube avec votre compte. Certains titres l\'exigent.</string>
+    <string name="playback_auth_mode_description">Si REVIBE peut demander les titres à ReVibe avec votre compte. Certains titres l\'exigent.</string>
     <string name="playback_auth_never">Jamais</string>
     <string name="playback_auth_when_refused">Seulement quand un titre est refusé</string>
     <string name="playback_auth_always">Toujours</string>
-    <string name="err_age_restricted">YouTube ne lira pas ce titre sans un compte ayant l\'âge requis. Les autres titres ne sont pas concernés.</string>
-    <string name="err_song_unavailable">YouTube n\'a plus ce titre, ou pas là où vous êtes.</string>
-    <string name="err_not_audio">Ce qui est arrivé pour ce titre n\'est pas de l\'audio. Quelque chose sur cette connexion répond peut-être à la place de YouTube, comme un VPN ou un bloqueur de pubs.</string>
-    <string name="err_sign_in_wanted">YouTube demande de se connecter pour lire depuis ce réseau. Les VPN et les connexions partagées sont souvent refusés.</string>
-    <string name="gone_song_skipped">Titre passé, indisponible sur YouTube : « %1$s »</string>
+    <string name="err_age_restricted">ReVibe ne lira pas ce titre sans un compte ayant l\'âge requis. Les autres titres ne sont pas concernés.</string>
+    <string name="err_song_unavailable">ReVibe n\'a plus ce titre, ou pas là où vous êtes.</string>
+    <string name="err_not_audio">Ce qui est arrivé pour ce titre n\'est pas de l\'audio. Quelque chose sur cette connexion répond peut-être à la place de ReVibe, comme un VPN ou un bloqueur de pubs.</string>
+    <string name="err_sign_in_wanted">ReVibe demande de se connecter pour lire depuis ce réseau. Les VPN et les connexions partagées sont souvent refusés.</string>
+    <string name="gone_song_skipped">Titre passé, indisponible sur ReVibe : « %1$s »</string>
     <!-- Dialog -->
-    <string name="create_sync_playlist_failed">Playlist non créée sur YouTube Music. Réessayez une fois en ligne.</string>
+    <string name="create_sync_playlist_failed">Playlist non créée sur ReVibe. Réessayez une fois en ligne.</string>
     <!-- Sync -->
     <string name="sync_progress_failed">La synchronisation n\'a pas abouti. Rien n\'a été supprimé ; réessayez plus tard.</string>
     <string name="sync_progress_nothing">Rien à synchroniser. Vérifiez que la synchronisation est activée pour au moins un type de contenu.</string>
     <string name="playlist_sync_failed">Impossible de synchroniser cette playlist. Elle a été laissée telle quelle.</string>
     <!-- Settings -->
-    <string name="proxy_examples">Le format est hôte:port, par exemple 127.0.0.1:8118. Tor via Orbot donne 127.0.0.1:8118 pour HTTP ou 127.0.0.1:9050 pour SOCKS, mais YouTube retient souvent les résultats de recherche et les mix via Tor. Évitez les listes de proxys publics : celui qui en gère un voit tout ce que vous récupérez.</string>
+    <string name="proxy_examples">Le format est hôte:port, par exemple 127.0.0.1:8118. Tor via Orbot donne 127.0.0.1:8118 pour HTTP ou 127.0.0.1:9050 pour SOCKS, mais ReVibe retient souvent les résultats de recherche et les mix via Tor. Évitez les listes de proxys publics : celui qui en gère un voit tout ce que vous récupérez.</string>
     <!-- About settings -->
     <string name="help_discord">Discussion de la communauté (via Discord)</string>
     <string name="help_translate">Aider à traduire REVIBE (via Weblate)</string>
@@ -705,7 +705,7 @@
     <string name="walkthrough_next">Suivant</string>
     <string name="walkthrough_done">Terminé</string>
     <string name="tour_search_title">Tout trouver</string>
-    <string name="tour_search_body">Cherchez dans votre bibliothèque et sur YouTube Music depuis le même champ.</string>
+    <string name="tour_search_body">Cherchez dans votre bibliothèque et sur ReVibe depuis le même champ.</string>
     <string name="tour_quickpicks_title">Sélection Rapide</string>
     <string name="tour_quickpicks_body">Changez le mélange : Auto suit votre écoute, Découverte va chercher plus loin.</string>
     <string name="tour_recognise_body">Appuyez ici et levez le téléphone. REVIBE écoute quelques secondes avec le micro et vous dit quel titre passe autour de vous.</string>
@@ -748,12 +748,12 @@
     <string name="playlist_empty_hint">Cherchez ci-dessus pour ajouter votre premier titre.</string>
     <string name="playlist_empty_no_results">Rien trouvé pour cela.</string>
     <string name="playlist_empty_done">Terminé</string>
-    <string name="youtube_picks">Sélection de YouTube Music</string>
+    <string name="youtube_picks">Sélection de ReVibe</string>
     <string name="recognition_listening">Écoute en cours</string>
     <string name="recognition_identifying">Identification en cours</string>
     <string name="recognition_found">Voici ce qui a été entendu</string>
     <string name="recognition_pick_version">Choisissez la version à ajouter. Une recherche par nom peut faire remonter des versions live et des reprises.</string>
-    <string name="recognition_not_on_youtube">Rien sur YouTube ne correspond à ce nom.</string>
+    <string name="recognition_not_on_youtube">Rien sur ReVibe ne correspond à ce nom.</string>
     <string name="recognise_listen_seconds">Durée d\'écoute</string>
     <string name="recognise_seconds">%1$d secondes</string>
     <string name="recognise_auto_add">Ajouter les titres reconnus à la playlist</string>
@@ -762,7 +762,7 @@
     <string name="recognise_keep_awake">Garder l\'écran allumé pendant l\'écoute</string>
     <string name="recognise_keep_awake_desc">L\'écoute se poursuit écran éteint dans tous les cas</string>
     <string name="recognition_find_other">Pas le bon ? Cherchez-le</string>
-    <string name="recognition_find_nothing">Rien sur YouTube ne correspond. Cherchez-le vous-même.</string>
+    <string name="recognition_find_nothing">Rien sur ReVibe ne correspond. Cherchez-le vous-même.</string>
     <string name="recognition_history">Ce que vous avez entendu</string>
     <string name="recognition_history_empty">Rien pour l\'instant. Les titres que vous identifiez apparaîtront ici.</string>
     <string name="recognition_no_match">Shazam n\'a pas reconnu ce titre.</string>
@@ -961,7 +961,7 @@
     <string name="reason_wildcard">Un joker parmi vos titres proches</string>
     <string name="quick_picks_try_both_label">Essayer les deux : Meilleures recommandations et l\'autre source, l\'une après l\'autre</string>
     <string name="quick_picks_showing_library">Sélection de votre bibliothèque affichée : pas encore assez d\'écoute pour Meilleures recommandations</string>
-    <string name="quick_picks_showing_youtube">Sélection de YouTube affichée : pas encore assez d\'écoute pour Meilleures recommandations</string>
+    <string name="quick_picks_showing_youtube">Sélection de ReVibe affichée : pas encore assez d\'écoute pour Meilleures recommandations</string>
     <string name="rank_with_listening">Classer selon votre écoute</string>
     <string name="rank_with_listening_description">Ordonne la Sélection Rapide selon ce que vous écoutez jusqu\'au bout, recherchez et aimez.</string>
     <string name="show_reasons">Afficher les raisons</string>
@@ -974,7 +974,7 @@
     <string name="new_songs_only">Nouveaux titres uniquement</string>
     <string name="new_songs_only_description">Chaque carte de la rangée Meilleures recommandations est un titre nouveau pour vous.</string>
     <string name="similar_source">Source des titres similaires</string>
-    <string name="login_reassurance">C\'est la page de connexion de Google elle-même. REVIBE ne voit jamais votre mot de passe et ne garde que la connexion renvoyée par YouTube Music.</string>
+    <string name="login_reassurance">C\'est la page de connexion de Google elle-même. REVIBE ne voit jamais votre mot de passe et ne garde que la connexion renvoyée par ReVibe.</string>
     <string name="login_secure">Connexion sécurisée</string>
     <string name="login_signing_in_as">Connexion en tant que %1$s</string>
     <string name="login_no_account_picked">Aucun compte de ce téléphone</string>
@@ -982,20 +982,20 @@
     <string name="login_pick_account">En choisir un</string>
     <string name="login_another_account">Autre compte</string>
     <string name="login_not_secure">Connexion non sécurisée</string>
-    <string name="login_reassurance_other_page">REVIBE ne voit jamais votre mot de passe et ne garde que la connexion renvoyée par YouTube Music.</string>
+    <string name="login_reassurance_other_page">REVIBE ne voit jamais votre mot de passe et ne garde que la connexion renvoyée par ReVibe.</string>
     <string name="login_no_page_yet">Pas encore de page</string>
     <string name="lastfm_opt_in_title">Des titres similaires via Last.fm aussi ?</string>
-    <string name="lastfm_opt_in_body">Meilleures recommandations peut interroger Last.fm en plus de YouTube pour trouver des titres proches des vôtres, et privilégier celui qui en trouve que vous gardez. Pour cela, elle envoie à Last.fm le nom et l\'artiste de chaque titre écouté, et une fois ceux du mois dernier et ceux que vous avez aimés. Rien d\'autre, et aucun compte. Vous pourrez changer cela plus tard dans Paramètres, sous Recommandations.</string>
+    <string name="lastfm_opt_in_body">Meilleures recommandations peut interroger Last.fm en plus de ReVibe pour trouver des titres proches des vôtres, et privilégier celui qui en trouve que vous gardez. Pour cela, elle envoie à Last.fm le nom et l\'artiste de chaque titre écouté, et une fois ceux du mois dernier et ceux que vous avez aimés. Rien d\'autre, et aucun compte. Vous pourrez changer cela plus tard dans Paramètres, sous Recommandations.</string>
     <string name="lastfm_opt_in_yes">Oui, utiliser les deux</string>
     <string name="lastfm_opt_in_enabled">Titres similaires via Last.fm aussi</string>
     <string name="oobe_lastfm_answered">Vous pouvez changer cela à tout moment dans Paramètres, sous Recommandations.</string>
     <string name="similar_source_both">Les deux, en apprenant laquelle vous préférez</string>
-    <string name="similar_source_youtube">YouTube uniquement</string>
+    <string name="similar_source_youtube">ReVibe uniquement</string>
     <string name="similar_source_lastfm">Last.fm uniquement</string>
     <string name="similar_mix">Répartition des titres similaires</string>
-    <string name="similar_mix_share">Last.fm %1$s, YouTube %2$s</string>
+    <string name="similar_mix_share">Last.fm %1$s, ReVibe %2$s</string>
     <string name="similar_mix_lastfm_line">Last.fm : %1$.1f écoutées pour 100, sur %2$d cartes</string>
-    <string name="similar_mix_youtube_line">YouTube : %1$.1f écoutées pour 100, sur %2$d cartes</string>
+    <string name="similar_mix_youtube_line">ReVibe : %1$.1f écoutées pour 100, sur %2$d cartes</string>
     <plurals name="similar_mix_days">
         <item quantity="one">Sur %1$d jour d\'écoute</item>
         <item quantity="many">Sur %1$d jours d\'écoute, les plus récents comptant le plus</item>
@@ -1015,11 +1015,11 @@
     <string name="exclusion_reason_artist_ban">Jamais cet artiste</string>
     <string name="exclusion_reason_snooze">Moins de cet artiste, pendant un mois</string>
     <string name="exclusion_reason_rest">Mis au repos après avoir été passé</string>
-    <string name="exclusion_reason_gone">N\'est plus sur YouTube</string>
-    <string name="error_youtube_not_answering">YouTube ne répond pas. Le titre a été essayé de plusieurs façons.</string>
-    <string name="error_cached_part_stale">La partie enregistrée de ce titre ne correspond plus à ce que YouTube fournit. Appuyez sur lecture pour le charger à nouveau.</string>
-    <string name="error_connection_turned_away">YouTube refuse cette connexion. Essayez sans VPN ou un autre Wi-Fi.</string>
-    <string name="error_sign_in_wanted">YouTube demande de se connecter sur ce réseau. Essayez sans VPN.</string>
+    <string name="exclusion_reason_gone">N\'est plus sur ReVibe</string>
+    <string name="error_youtube_not_answering">ReVibe ne répond pas. Le titre a été essayé de plusieurs façons.</string>
+    <string name="error_cached_part_stale">La partie enregistrée de ce titre ne correspond plus à ce que ReVibe fournit. Appuyez sur lecture pour le charger à nouveau.</string>
+    <string name="error_connection_turned_away">ReVibe refuse cette connexion. Essayez sans VPN ou un autre Wi-Fi.</string>
+    <string name="error_sign_in_wanted">ReVibe demande de se connecter sur ce réseau. Essayez sans VPN.</string>
     <string name="menu_not_this_song">Pas ce titre</string>
     <string name="menu_less_of_artist">Moins de cet artiste</string>
     <string name="menu_never_artist">Jamais cet artiste (recommandations)</string>
@@ -1049,11 +1049,11 @@
     <string name="recommendations_wins_line">%1$s : %2$d sur %3$d, environ %4$s sur 100</string>
     <string name="recommendations_team_engine">Meilleures recommandations</string>
     <string name="recommendations_team_library">Votre bibliothèque</string>
-    <string name="recommendations_team_youtube">YouTube Music</string>
+    <string name="recommendations_team_youtube">ReVibe</string>
     <string name="rest_songs_i_skip">Mettre au repos les titres passés</string>
     <string name="rest_songs_i_skip_description">Passez tôt un titre favori, et il sort de Meilleures recommandations pendant une semaine.</string>
     <string name="rests_everywhere">Le repos s\'applique à toutes les rangées</string>
-    <string name="rests_everywhere_description">Écarte aussi les titres au repos des rangées YouTube Music et Votre bibliothèque. Nécessite « Épurer les rangées de l\'accueil ».</string>
+    <string name="rests_everywhere_description">Écarte aussi les titres au repos des rangées ReVibe et Votre bibliothèque. Nécessite « Épurer les rangées de l\'accueil ».</string>
     <string name="forget_last_session">Oublier la dernière session</string>
     <string name="forget_last_session_description">Ce que vous avez écouté alors n\'apprend plus rien à Meilleures recommandations.</string>
     <string name="forget_today">Oublier l\'écoute d\'aujourd\'hui</string>
@@ -1364,7 +1364,7 @@
     <string name="tidy_home_rows_info">Un titre n\'apparaît qu\'une fois sur l\'accueil, et ses versions (live, remix, vidéo) comptent pour une. Les rangées peuvent être un peu plus courtes.</string>
     <string name="rank_with_listening_info">Remet la « Sélection Rapide » dans un ordre qui vous ressemble : les titres écoutés souvent, récemment ou aimés passent devant. Rien n\'est ajouté ni retiré.</string>
     <string name="recommendations_engine_title_info">Des titres proches de ce que vous écoutez, vos favoris anciens et récents, d\'autres titres de vos artistes et quelques surprises. Ils s\'affichent quand « Source de la Sélection Rapide » est sur « Meilleures recommandations » ou « Essayer les deux » : tirez l\'accueil vers le bas pour voir un changement.</string>
-    <string name="similar_source_info">Où « Meilleures recommandations » et « Découvrir du nouveau » cherchent des titres proches des vôtres. Avec « Les deux » ou « Last.fm uniquement », le nom et l\'artiste des titres que vous écoutez ou aimez sont envoyés à Last.fm, sans compte. « YouTube uniquement » n\'envoie rien à Last.fm.</string>
+    <string name="similar_source_info">Où « Meilleures recommandations » et « Découvrir du nouveau » cherchent des titres proches des vôtres. Avec « Les deux » ou « Last.fm uniquement », le nom et l\'artiste des titres que vous écoutez ou aimez sont envoyés à Last.fm, sans compte. « ReVibe uniquement » n\'envoie rien à Last.fm.</string>
     <string name="new_songs_only_info">Remplit toute la rangée de titres que vous n\'avez pas encore vraiment écoutés. La rangée peut être courte, et la « Sélection Rapide » prend alors une autre source.</string>
     <string name="show_reasons_info">Chaque carte dit pourquoi elle est là : un titre avec lequel elle va, un artiste que vous écoutez, un j\'aime, ou parce qu\'elle est nouvelle pour vous. Un joker est tiré au hasard pour varier.</string>
     <string name="exclusions_info">Appuyez longuement sur une carte de la « Sélection Rapide » pour « Pas ce titre », « Moins de cet artiste » ou « Jamais cet artiste ». Cela ne touche que les recommandations, jamais la recherche, votre bibliothèque ou vos playlists. Levez-en une ici pour annuler.</string>
@@ -1384,7 +1384,7 @@
     <string name="context_chips_info">La première pastille est votre rangée habituelle. Les autres l\'orientent jusqu\'à ce que vous reveniez : « Découverte » vers des titres nouveaux, « Favoris » vers ceux que vous avez aimés, « Concentration », « Détente » et « Fête » vers ce que vous écoutez dans cette humeur. La dernière pastille marche avec toutes.</string>
     <string name="context_chips">Pastilles de la Sélection Rapide</string>
     <!-- 0.10.8 only: the Quick picks source text without Best recommendations and Try both. -->
-    <string name="quick_picks_source_description_basic">D\'où viennent les titres de la rangée « Sélection Rapide ». « YouTube Music » prend l\'étagère que YouTube construit pour votre compte, et « Votre bibliothèque » des titres liés à ce que vous écoutez. Seule cette rangée change, rien d\'autre sur l\'accueil.</string>
+    <string name="quick_picks_source_description_basic">D\'où viennent les titres de la rangée « Sélection Rapide ». « ReVibe » prend l\'étagère que ReVibe construit pour votre compte, et « Votre bibliothèque » des titres liés à ce que vous écoutez. Seule cette rangée change, rien d\'autre sur l\'accueil.</string>
     <plurals name="adaptive_tail_hidden">
         <item quantity="one">%1$d titre de plus en attente, choisi d\'après ce que vous écoutez ensuite</item>
         <item quantity="many">%1$d titres de plus en attente, choisis d\'après ce que vous écoutez ensuite</item>
@@ -1519,7 +1519,7 @@
     <string name="import_library_step_export_tunemymusic">Choisissez vos playlists, puis exportez-les dans un fichier CSV</string>
     <string name="import_library_step_come_back">Revenez ici et choisissez le fichier</string>
     <string name="import_library_recommendations">L\'import apporte vos playlists. Les recommandations n\'apprennent que de ce que vous écoutez ici : elles ne savent rien de ce que vous aimiez ou passiez dans l\'autre application.</string>
-    <string name="import_library_premium">Avec YouTube Music Premium, le transfert de YouTube, dans Paramètres, Confidentialité et données, peut aussi importer des playlists.</string>
+    <string name="import_library_premium">Avec ReVibe Premium, le transfert de ReVibe, dans Paramètres, Confidentialité et données, peut aussi importer des playlists.</string>
     <string name="import_library_choose">Choisir un fichier</string>
     <string name="import_library_reading">Lecture du fichier</string>
     <string name="import_library_error_unreadable">Impossible d\'ouvrir ce fichier.</string>
@@ -1539,8 +1539,8 @@
     <string name="import_library_start_over_title">Recommencer ?</string>
     <string name="import_library_start_over_body">Tout ce qui a été trouvé et choisi dans ce fichier est abandonné. Les playlists déjà créées restent telles quelles.</string>
     <string name="import_library_stopped">Arrêté. Ce qui a été trouvé jusqu\'ici est gardé, et Continuer reprend là où l\'import s\'est arrêté.</string>
-    <string name="import_library_offline">Impossible de joindre YouTube. Vérifiez la connexion, puis continuez.</string>
-    <string name="import_library_paused">En pause. YouTube refuse cette connexion pour l\'instant. Ce qui a été trouvé jusqu\'ici est gardé : réessayez Continuer plus tard.</string>
+    <string name="import_library_offline">Impossible de joindre ReVibe. Vérifiez la connexion, puis continuez.</string>
+    <string name="import_library_paused">En pause. ReVibe refuse cette connexion pour l\'instant. Ce qui a été trouvé jusqu\'ici est gardé : réessayez Continuer plus tard.</string>
     <string name="import_library_review_title">À vérifier (%1$d)</string>
     <string name="import_library_review_help">Appuyez sur la bonne version, ou sur Passer. Tout ce que vous ne choisissez pas est laissé de côté.</string>
     <string name="import_library_take_first_all">Prendre le premier pour tous</string>
@@ -1617,16 +1617,16 @@
     <string name="why_these_lean">Privilégie : %1$s, %2$d des %3$d cartes affichées</string>
     <string name="adventurousness_description_lean_new">Fixé par la Sélection Rapide, qui privilégie les titres que vous n\'avez jamais écoutés : %1$d cartes sur 20.</string>
     <string name="share_link_kind_title">Liens que vous partagez</string>
-    <string name="share_link_youtube_music">Lien YouTube Music</string>
+    <string name="share_link_youtube_music">Lien ReVibe</string>
     <string name="share_link_page">Une page pour toutes les applis de musique</string>
     <string name="share_link_ask">Demander à chaque fois</string>
     <string name="share_link_choice_title">Quel lien ?</string>
-    <string name="share_link_youtube_music_description">S\'ouvre dans YouTube Music ou dans REVIBE</string>
+    <string name="share_link_youtube_music_description">S\'ouvre dans ReVibe ou dans REVIBE</string>
     <string name="share_link_page_description">La personne choisit son appli : Spotify, Apple Music, Deezer et d\'autres</string>
     <string name="share_link_choice_kept">Votre choix est gardé pour les prochains partages. Vous pouvez le changer à tout moment dans Paramètres, sous %1$s.</string>
     <string name="share_link_not_chosen">Pas encore choisi</string>
     <string name="open_links_title">Ouvrir les liens dans %1$s</string>
-    <string name="open_links_description">Les liens YouTube Music et REVIBE.app s\'ouvrent ici. Désactivé, une autre appli comme REVIBE Preview peut les ouvrir.</string>
+    <string name="open_links_description">Les liens ReVibe et REVIBE.app s\'ouvrent ici. Désactivé, une autre appli comme REVIBE Preview peut les ouvrir.</string>
     <string name="open_links_android_off">Le réglage des liens d\'Android est désactivé pour cette appli : aucun lien ne s\'y ouvre.</string>
     <string name="open_links_android_settings">Réglages des liens d\'Android</string>
     <string name="stats_nothing_played">Rien n\'a été joué sur cette période.</string>
@@ -1643,7 +1643,7 @@
     <string name="deselect_all">Tout désélectionner</string>
     <string name="cancel_selection">Annuler la sélection</string>
     <string name="setup_welcome_body">Ravis de vous voir. Voici ce qui vous attend.</string>
-    <string name="setup_does_youtube_music">Tout YouTube Music</string>
+    <string name="setup_does_youtube_music">Tout ReVibe</string>
     <string name="setup_does_youtube_music_more">Avec ou sans compte, à vous de voir</string>
     <string name="setup_does_files">Vos propres fichiers</string>
     <string name="setup_does_files_more">La musique déjà sur cet appareil</string>
@@ -1654,13 +1654,13 @@
     <string name="setup_does_no_adverts">Aucune publicité</string>
     <string name="setup_does_no_adverts_more">Ni entre les titres, ni ailleurs</string>
     <string name="setup_sign_in_title">Connexion</string>
-    <string name="setup_sign_in_body">Votre compte YouTube Music apporte ici vos playlists, vos titres aimés et vos recommandations. L\'application fonctionne aussi sans compte.</string>
-    <string name="setup_sign_in">Se connecter à YouTube Music</string>
+    <string name="setup_sign_in_body">Votre compte ReVibe apporte ici vos playlists, vos titres aimés et vos recommandations. L\'application fonctionne aussi sans compte.</string>
+    <string name="setup_sign_in">Se connecter à ReVibe</string>
     <string name="setup_signed_in_as">Vous utilisez le compte %1$s.</string>
     <string name="setup_signed_in">Votre compte est connecté.</string>
     <string name="setup_other_account">Utiliser un autre compte</string>
     <string name="account_notice_title">À propos de votre compte</string>
-    <string name="account_notice_body">Il existe un faible risque que YouTube restreigne ou ferme un compte utilisé avec cette application. Pour protéger votre compte principal, utilisez l\'application sans connexion ou avec un second compte.</string>
+    <string name="account_notice_body">Il existe un faible risque que ReVibe restreigne ou ferme un compte utilisé avec cette application. Pour protéger votre compte principal, utilisez l\'application sans connexion ou avec un second compte.</string>
     <string name="account_notice_signed_in">Vous êtes connecté. La déconnexion se trouve dans Paramètres, sous %1$s.</string>
     <string name="setup_import_playlists">Importer depuis une autre appli</string>
     <string name="setup_choices_title">Quelques questions</string>
@@ -1765,14 +1765,14 @@
     <string name="tour_closer_question_body">La visite peut continuer dans les Paramètres et s\'arrêter sur les réglages les plus changés, avec une phrase pour chacun. Passer l\'arrête à tout moment.</string>
     <string name="tour_closer_next_category">Catégorie suivante</string>
     <string name="tour_closer_entry">Visite des réglages</string>
-    <string name="tour_closer_login">Se connecter à votre compte YouTube Music amène ici vos playlists, vos j\'aime et vos recommandations. L\'application marche sans.</string>
+    <string name="tour_closer_login">Se connecter à votre compte ReVibe amène ici vos playlists, vos j\'aime et vos recommandations. L\'application marche sans.</string>
     <string name="tour_closer_lastfm">Pour ceux qui tiennent un profil Last.fm : une fois connecté, les titres que vous terminez ici y sont ajoutés.</string>
-    <string name="tour_closer_ytm_sync">Garde la bibliothèque d\'ici et celle de votre compte YouTube Music identiques sans qu\'on le demande. Déconnecté, il n\'y a rien avec quoi synchroniser.</string>
+    <string name="tour_closer_ytm_sync">Garde la bibliothèque d\'ici et celle de votre compte ReVibe identiques sans qu\'on le demande. Déconnecté, il n\'y a rien avec quoi synchroniser.</string>
     <string name="tour_closer_sync_mode">Choisissez lecture seule si les j\'aime et les playlists faits ici doivent rester ici et ne jamais atteindre votre compte.</string>
     <string name="tour_closer_quick_picks_source">Qui choisit les titres de la Sélection Rapide en haut de l\'Accueil. Cela change cette ligne et rien d\'autre.</string>
-    <string name="tour_closer_content_language">La langue dans laquelle YouTube Music répond : noms des titres et des artistes, et titres des lignes de l\'Accueil.</string>
+    <string name="tour_closer_content_language">La langue dans laquelle ReVibe répond : noms des titres et des artistes, et titres des lignes de l\'Accueil.</string>
     <string name="tour_closer_content_country">Le pays dont on vous montre les classements et les nouveautés. Changez-le si les suggestions sont pour un endroit où vous n\'êtes pas.</string>
-    <string name="tour_closer_local_media">Activé, les fichiers musicaux de ce téléphone sont dans la même bibliothèque que YouTube Music. Désactivé, ils sont masqués, et l\'analyse de cet écran avec eux.</string>
+    <string name="tour_closer_local_media">Activé, les fichiers musicaux de ce téléphone sont dans la même bibliothèque que ReVibe. Désactivé, ils sont masqués, et l\'analyse de cet écran avec eux.</string>
     <string name="tour_closer_scan_paths">Les dossiers où chercher de la musique. Laissez de côté ceux qui contiennent des sonneries ou des mémos vocaux, et ils restent hors de la bibliothèque.</string>
     <string name="tour_closer_scanner_sensitivity">Ce qui doit concorder pour que deux fichiers comptent comme le même titre : le titre seul, ou aussi les artistes et l\'album.</string>
     <string name="tour_closer_dark_theme">Clair, sombre, ou comme le téléphone. Avec Noir profond en plus, le thème sombre est vraiment noir et pas gris foncé.</string>
@@ -1801,7 +1801,7 @@
     <string name="tour_closer_restore">Ramène un fichier de sauvegarde. La bibliothèque et les réglages actuels de l\'application sont remplacés par ce que contient le fichier.</string>
     <string name="tour_closer_auto_backup">Pour qu\'un téléphone perdu ou réinitialisé ne coûte que ce qui a changé depuis la dernière sauvegarde, et pas toute la bibliothèque.</string>
     <string name="tour_closer_pause_history">La Sélection Rapide et les recommandations apprennent de cet historique, elles n\'apprennent donc rien tant qu\'il est en pause.</string>
-    <string name="tour_closer_pause_remote_history">Pour une écoute qui ne doit pas influencer ce que YouTube Music vous suggère ailleurs. Il faut être connecté.</string>
+    <string name="tour_closer_pause_remote_history">Pour une écoute qui ne doit pas influencer ce que ReVibe vous suggère ailleurs. Il faut être connecté.</string>
     <string name="tour_closer_polls">Votre avis sur ce qui sera fait ensuite. Ce qui est envoyé quand vous répondez est expliqué derrière le i.</string>
     <string name="tour_closer_update_check">Désactivé, une nouvelle version ne vous parvient que si vous la cherchez vous-même, avec Vérifier les mises à jour plus bas.</string>
     <string name="tour_closer_background_check">Si l\'application vérifie aussi quand elle est fermée, et à quelle fréquence.</string>
@@ -1810,7 +1810,7 @@
     <string name="tour_closer_adventurousness">Se règle avec le curseur sous cette ligne. Vers la droite, une plus grande part de la ligne va à des artistes que vous n\'avez jamais écoutés.</string>
     <string name="tour_closer_learn_from_listening">Ce qu\'elle apprend, c\'est comment ses suppositions se sont passées : quelles cartes vous avez lues et lesquelles vous avez passées. Désactivé, elle continue de deviner comme maintenant.</string>
     <string name="tour_closer_exclusions">Les titres et artistes que vous avez demandé à la Sélection Rapide d\'écarter. Chacun peut être rétabli d\'ici.</string>
-    <string name="new_import_body">Récupérez vos playlists de Spotify, Apple Music, Deezer et d\'autres. Chaque titre est recherché sur YouTube Music.</string>
+    <string name="new_import_body">Récupérez vos playlists de Spotify, Apple Music, Deezer et d\'autres. Chaque titre est recherché sur ReVibe.</string>
     <string name="new_import_way">L\'import depuis une autre appli est ici. Il récupère vos playlists de Spotify, Apple Music et d\'autres.</string>
     <string name="new_import_here">Choisissez l\'appli où sont vos playlists et suivez ses trois étapes.</string>
     <string name="new_explain_pictures_title">Des images dans les explications</string>
@@ -1850,8 +1850,8 @@
     <string name="new_radios_here">Activé, la suite d\'une radio change selon les titres que vous passez ou aimez.</string>
     <string name="new_share_links_title">Des liens pour toutes les applis de musique</string>
     <string name="new_share_links_body">Partager peut envoyer une page où la personne qui l\'ouvre choisit son appli de musique. Au prochain partage, vous choisissez quel lien envoyer, et les partages suivants gardent ce choix.</string>
-    <string name="new_share_links_way">Ce qu\'envoie Partager se règle ici : le lien YouTube Music, ou une page pour toutes les applis de musique.</string>
-    <string name="new_share_links_here">Ce qu\'envoie Partager pour un titre ou un album : le lien YouTube Music, ou une page où la personne qui l\'ouvre choisit son appli. Tant que vous n\'avez pas choisi, le prochain partage vous le demande.</string>
+    <string name="new_share_links_way">Ce qu\'envoie Partager se règle ici : le lien ReVibe, ou une page pour toutes les applis de musique.</string>
+    <string name="new_share_links_here">Ce qu\'envoie Partager pour un titre ou un album : le lien ReVibe, ou une page où la personne qui l\'ouvre choisit son appli. Tant que vous n\'avez pas choisi, le prochain partage vous le demande.</string>
     <!-- What's new in 0.12.5 (his yes of 27 Oct 2026). -->
     <string name="new_widget_styles_title">Le widget en trois styles</string>
     <string name="new_widget_styles_body">Pochette, Pochette entière ou Étagère, à choisir dans les réglages du widget, pour toutes les tailles. Un cœur aime le titre en cours.</string>
@@ -1934,7 +1934,7 @@
     <string name="ai_filter_off">Désactivé</string>
     <string name="ai_filter_recommendations">Masquer des recommandations</string>
     <string name="ai_filter_everywhere">Bloquer partout</string>
-    <string name="ai_filter_note">S\'appuie sur une liste d\'artistes IA faite à la main : la liste de blocage YouTube de CevvalKoala et quelques artistes IA connus. Elle peut se tromper : appuyez longuement sur un artiste pour le marquer IA ou non.</string>
+    <string name="ai_filter_note">S\'appuie sur une liste d\'artistes IA faite à la main : la liste de blocage ReVibe de CevvalKoala et quelques artistes IA connus. Elle peut se tromper : appuyez longuement sur un artiste pour le marquer IA ou non.</string>
     <string name="ai_filter_explain">« Masquer des recommandations » écarte les titres IA de l\'accueil, des radios et de la lecture automatique. « Bloquer partout » les masque aussi dans la recherche et les passe dans la file. Les titres de votre bibliothèque et vos propres playlists ne sont jamais touchés.</string>
     <string name="ai_filter_mark_ai">Marquer comme IA</string>
     <string name="ai_filter_not_ai">Pas de l\'IA</string>
@@ -1983,7 +1983,7 @@
     </plurals>
     <string name="queue_from_search">« %1$s »</string>
     <!-- The phone's own search and the equalizer, in every build from 0.12. -->
-    <string name="system_search_description">Les titres, artistes, albums et playlists de votre bibliothèque, puis sur YouTube Music.</string>
+    <string name="system_search_description">Les titres, artistes, albums et playlists de votre bibliothèque, puis sur ReVibe.</string>
     <string name="system_search_artist">Artiste</string>
     <string name="system_search_album">Album • %1$s</string>
     <string name="system_search_playlist">Playlist</string>
@@ -2069,14 +2069,14 @@
     <string name="search_settings_none">Aucun paramètre ne correspond à «\u00A0%1$s\u00A0».</string>
     <string name="search_settings_clear">Effacer la recherche</string>
     <!-- Words that also find a setting in that search, never shown. Comma separated. -->
-    <string name="search_words_login">se connecter, compte, Google, YouTube</string>
+    <string name="search_words_login">se connecter, compte, Google, ReVibe</string>
     <string name="search_words_logout">déconnexion, compte</string>
     <string name="search_words_token">jeton, cookie, connexion avancée</string>
     <string name="search_words_lastfm">lastfm, scrobble, scrobbling</string>
-    <string name="search_words_ytm_sync">YouTube Music, playlists, j\'aime, bibliothèque</string>
+    <string name="search_words_ytm_sync">ReVibe, playlists, j\'aime, bibliothèque</string>
     <string name="search_words_sync_now">synchroniser maintenant, actualiser</string>
     <string name="search_words_share_links">partager, lien</string>
-    <string name="search_words_open_links">liens pris en charge, ouvrir par défaut, application par défaut, YouTube</string>
+    <string name="search_words_open_links">liens pris en charge, ouvrir par défaut, application par défaut, ReVibe</string>
     <string name="search_words_explicit">explicite, contrôle parental, enfants, grossièretés</string>
     <string name="search_words_language">langue</string>
     <string name="search_words_country">pays, région</string>
@@ -2142,7 +2142,7 @@
     <string name="auto_more_shuffle_library">Ma bibliothèque en aléatoire</string>
     <string name="auto_more_shuffle_line">Tout ce que vous avez gardé, mélangé</string>
     <string name="auto_search_offline">Pas d\'internet sur le téléphone</string>
-    <string name="auto_search_no_answer">YouTube Music n\'a pas répondu</string>
+    <string name="auto_search_no_answer">ReVibe n\'a pas répondu</string>
     <string name="auto_search_again">Touchez pour chercher à nouveau</string>
     <string name="auto_settings_sound">Son</string>
     <string name="auto_settings_playback">Lecture</string>
@@ -2152,8 +2152,8 @@
     <string name="auto_radios_line">Suit ce que vous passez et aimez</string>
     <!-- Signal path (SignalPathDialog): what changes the sound between YouTube and the ear. -->
     <string name="signal_path">Chemin du son</string>
-    <string name="signal_path_sub">De YouTube à vos oreilles, en ce moment</string>
-    <string name="signal_source_stream">Depuis YouTube</string>
+    <string name="signal_path_sub">De ReVibe à vos oreilles, en ce moment</string>
+    <string name="signal_source_stream">Depuis ReVibe</string>
     <string name="signal_source_local">Depuis ce téléphone</string>
     <string name="signal_format">%1$s, %2$d kb/s</string>
     <string name="signal_text">%1$s</string>
@@ -2251,20 +2251,20 @@
     <string name="saved_twice_file">Fichier</string>
     <string name="saved_twice_single">%1$s (single)</string>
     <string name="saved_twice_none">Rien n\'est en double ici.</string>
-    <string name="region_note_title">YouTube Music en Corée du Sud</string>
-    <string name="region_note_body">YouTube Music n\'a pas d\'offre gratuite en Corée du Sud : là-bas, YouTube ne montre les titres, les albums et les mix qu\'aux abonnés Premium. Les titres de vos playlists se lisent quand même, et la recherche trouve toujours les vidéos. Un compte Premium, ou un VPN ou un proxy hors de Corée, fait revenir le reste.</string>
+    <string name="region_note_title">ReVibe en Corée du Sud</string>
+    <string name="region_note_body">ReVibe n\'a pas d\'offre gratuite en Corée du Sud : là-bas, ReVibe ne montre les titres, les albums et les mix qu\'aux abonnés Premium. Les titres de vos playlists se lisent quand même, et la recherche trouve toujours les vidéos. Un compte Premium, ou un VPN ou un proxy hors de Corée, fait revenir le reste.</string>
     <string name="region_note_proxy">Réglages du proxy</string>
     <string name="proxy_restart_title">Redémarrer pour appliquer le réglage du proxy</string>
     <string name="proxy_restart_description">REVIBE prend le proxy au démarrage. Touchez pour redémarrer maintenant. La musique s\'arrête.</string>
-    <string name="why_stopped_sign_in_title">Votre connexion YouTube a expiré</string>
-    <string name="why_stopped_sign_in_body">YouTube n\'accepte plus la connexion que garde REVIBE, donc la recherche, les radios et les mix ne se chargent pas. Reconnectez-vous pour les retrouver.</string>
+    <string name="why_stopped_sign_in_title">Votre connexion ReVibe a expiré</string>
+    <string name="why_stopped_sign_in_body">ReVibe n\'accepte plus la connexion que garde REVIBE, donc la recherche, les radios et les mix ne se chargent pas. Reconnectez-vous pour les retrouver.</string>
     <string name="why_stopped_sign_in_again">Se reconnecter</string>
-    <string name="why_stopped_unreachable_title">Impossible de joindre YouTube</string>
-    <string name="why_stopped_unreachable_body">Cette connexion n\'arrive pas jusqu\'à YouTube. Si vous utilisez un VPN, vérifiez que son split tunneling inclut REVIBE, ou essayez un autre réseau.</string>
+    <string name="why_stopped_unreachable_title">Impossible de joindre ReVibe</string>
+    <string name="why_stopped_unreachable_body">Cette connexion n\'arrive pas jusqu\'à ReVibe. Si vous utilisez un VPN, vérifiez que son split tunneling inclut REVIBE, ou essayez un autre réseau.</string>
     <string name="radio_from_REVIBE_title">Choisis par REVIBE</string>
-    <string name="radio_from_REVIBE_body">YouTube n\'a pas envoyé de radio</string>
+    <string name="radio_from_REVIBE_body">ReVibe n\'a pas envoyé de radio</string>
     <string name="album_not_loaded_title">Cet album ne s\'est pas chargé</string>
-    <string name="album_not_loaded_body">YouTube ne l\'a pas envoyé, donc seuls les titres qu\'REVIBE avait déjà sont affichés.</string>
+    <string name="album_not_loaded_body">ReVibe ne l\'a pas envoyé, donc seuls les titres qu\'REVIBE avait déjà sont affichés.</string>
     <string name="lyrics_refetch_failed">Paroles non récupérées. Vérifiez la connexion.</string>
     <string name="lyrics_refetch_none">Pas d\'autres paroles trouvées, celles-ci restent donc.</string>
     <string name="play_search_failed">La recherche n\'a pas abouti, rien n\'a été lancé.</string>
@@ -2337,8 +2337,8 @@
     <string name="download_bitrate">Débit</string>
     <string name="download_bitrate_auto">Auto</string>
     <string name="download_bitrate_kbps">%1$d kb/s</string>
-    <string name="download_bitrate_description">Auto suit ce que YouTube a envoyé pour chaque titre. Convertir n\'ajoute aucune qualité que YouTube n\'a pas envoyée.</string>
-    <string name="download_bitrate_aac_kept">Les titres que YouTube a envoyés en AAC restent tels quels.</string>
+    <string name="download_bitrate_description">Auto suit ce que ReVibe a envoyé pour chaque titre. Convertir n\'ajoute aucune qualité que ReVibe n\'a pas envoyée.</string>
+    <string name="download_bitrate_aac_kept">Les titres que ReVibe a envoyés en AAC restent tels quels.</string>
     <string name="convert_notice_title">Conversion en %1$s</string>
     <string name="convert_notice_text">%1$d sur %2$d</string>
     <string name="convert_fallback_title">Certains titres n\'ont pas été convertis</string>
@@ -2397,7 +2397,7 @@
     <string name="backup_part_photos">Photos des playlists</string>
     <string name="backup_part_photos_note">Les couvertures choisies sur votre téléphone</string>
     <string name="backup_part_signins">Vos connexions</string>
-    <string name="backup_part_signins_note">YouTube Music et Last.fm</string>
+    <string name="backup_part_signins_note">ReVibe et Last.fm</string>
     <string name="backup_part_signins_warning">Toute personne qui a ce fichier pourrait utiliser ces comptes.</string>
     <string name="backup_parts_confirm">Sauvegarder</string>
     <string name="animations_title">Animations</string>
@@ -2431,7 +2431,7 @@
     <string name="new_liked_sync_way">Les téléchargements et la place qu\'ils prennent se règlent ici.</string>
     <string name="new_liked_sync_here">Activé, retirer votre j’aime supprime le téléchargement fait pour ce titre. Cela marche quand les titres aimés se téléchargent tout seuls.</string>
     <string name="new_album_goes_on_title">Les albums continuent après leur dernier titre</string>
-    <string name="new_album_goes_on_body">Avec Charger automatiquement plus de titres activé, un album qui se termine continue avec une radio de son dernier titre, comme sur YouTube Music.</string>
+    <string name="new_album_goes_on_body">Avec Charger automatiquement plus de titres activé, un album qui se termine continue avec une radio de son dernier titre, comme sur ReVibe.</string>
     <string name="new_album_goes_on_way">La façon dont la file continue à sa fin se règle ici.</string>
     <string name="new_album_goes_on_here">Activé, un album qui se termine continue avec une radio de son dernier titre.</string>
     <string name="new_recognise_offline_title">La reconnaissance marche hors ligne</string>
@@ -2448,12 +2448,12 @@
     <string name="new_downloads_move_body">Choisir un dossier de téléchargement propose maintenant d\'y déplacer les titres déjà téléchargés, avec une notification pendant le déplacement. Si le dossier ne s\'ouvre pas, l\'application le dit.</string>
     <string name="new_downloads_move_here">Choisissez le dossier ici. Les titres déjà téléchargés peuvent y être déplacés avec lui.</string>
     <string name="new_original_audio_title">Podcasts et vidéos dans leur langue d\'origine</string>
-    <string name="new_original_audio_body">Quand YouTube double un podcast ou une vidéo dans d\'autres langues, REVIBE joue maintenant la langue d\'origine.</string>
+    <string name="new_original_audio_body">Quand ReVibe double un podcast ou une vidéo dans d\'autres langues, REVIBE joue maintenant la langue d\'origine.</string>
     <!-- Nouveautés de 0.12.8 (Walkthrough.kt, V0_12_8). -->
     <string name="new_report_send_title">Envoyer un rapport à REVIBE</string>
     <string name="new_report_send_body">Signaler un problème peut maintenant envoyer le rapport à REVIBE, sans compte GitHub. Ou le partager en fichier pour le poster sur Discord.</string>
     <string name="new_backup_parts_title">Les sauvegardes laissent vos connexions de côté</string>
-    <string name="new_backup_parts_body">Sauvegarder demande maintenant ce que contient le fichier. Vos connexions YouTube Music et Last.fm n\'y vont que si vous les cochez.</string>
+    <string name="new_backup_parts_body">Sauvegarder demande maintenant ce que contient le fichier. Vos connexions ReVibe et Last.fm n\'y vont que si vous les cochez.</string>
     <string name="new_backup_parts_way">Les sauvegardes se font et se restaurent ici.</string>
     <string name="new_backup_parts_here">Touchez Sauvegarder pour choisir ce que contient le fichier. Vos connexions n\'y vont que si vous les cochez.</string>
     <string name="new_lyrics_save_title">Enregistrer les cartes et vidéos de paroles</string>

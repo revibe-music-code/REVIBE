@@ -24,7 +24,7 @@
     <string name="most_played_artists">Meist gespielte Künstler</string>
     <string name="most_played_albums">Meist gespielte Alben</string>
     <string name="search">Suche</string>
-    <string name="search_yt_music">YouTube Music durchsuchen…</string>
+    <string name="search_yt_music">ReVibe durchsuchen…</string>
     <string name="search_library">Bibliothek durchsuchen…</string>
     <string name="filter_library">Bibliothek</string>
     <string name="filter_liked">Mag ich</string>
@@ -257,7 +257,7 @@
     <string name="options">Optionen</string>
     <string name="big">Groß</string>
     <string name="keep_listening">Weiterhören</string>
-    <string name="your_youtube_playlists">Deine Youtube-Playlists</string>
+    <string name="your_youtube_playlists">Deine ReVibe-Playlists</string>
     <string name="library_playlist_empty">Deine Playlists werden hier angezeigt</string>
     <string name="disable_screenshot_desc">Wenn diese Option aktiviert ist, sind Screenshots und die App-Ansicht in „Zuletzt gesehen“ deaktiviert.</string>
     <string name="discord_information">REVIBE verwendet die KizzyRPC-Bibliothek, um den Status deines Discord-Kontos zu setzen. Dazu wird die Discord-Gateway-Verbindung verwendet, was als Verstoß gegen die AGB von Discord angesehen werden kann. Es sind jedoch keine Fälle bekannt, in denen Benutzerkonten aus diesem Grund gesperrt wurden. Die Verwendung erfolgt auf eigene Gefahr.\n\nREVIBE extrahiert nur dein Token, alles andere wird lokal gespeichert.</string>

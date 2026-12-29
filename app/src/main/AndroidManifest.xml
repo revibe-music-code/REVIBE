@@ -464,7 +464,15 @@
         <meta-data
             android:name="com.google.android.gms.car.application"
             android:resource="@xml/automotive_app_desc" />
-    
+
+        <!-- ReVibe Control's FCM messages. Separate from the legacy update and poll notifications. -->
+        <service
+            android:name=".control.RevibeMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
 </application>
 
 

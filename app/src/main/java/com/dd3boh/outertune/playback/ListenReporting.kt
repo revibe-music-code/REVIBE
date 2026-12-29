@@ -247,7 +247,7 @@ object ListenReporting {
         val held = when {
             !loggedIn -> "nobody is signed in"
             historyPaused -> "listen history is paused"
-            remoteHistoryPaused -> "sharing listen history with YouTube Music is paused"
+            remoteHistoryPaused -> "sharing listen history with ReVibe is paused"
             throttled -> "YouTube is refusing this network for now"
             else -> null
         }

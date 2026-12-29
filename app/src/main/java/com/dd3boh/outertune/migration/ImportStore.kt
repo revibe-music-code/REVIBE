@@ -271,6 +271,13 @@ class ImportStore(private val dir: File, private val block: Int = BLOCK) {
                 // not be hurried is no reason to keep nothing: the file is whole either way.
                 runCatching { out.fd.sync() }
             }
+            // On Android (and every POSIX file system) rename replaces the old file in one step.
+            // Windows refuses to rename over an existing file, which is what the JVM unit tests
+            // run on: remove the old target there first, keeping the whole-file write and the
+            // sync above. Production installs keep the atomic rename.
+            if (System.getProperty("os.name").startsWith("Windows") && target.exists() && !target.delete()) {
+                throw IOException("Could not remove the old $name")
+            }
             if (!beside.renameTo(target)) throw IOException("Could not put $name in place")
         } catch (e: Exception) {
             beside.delete()

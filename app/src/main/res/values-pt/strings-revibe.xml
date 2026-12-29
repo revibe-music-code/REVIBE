@@ -4,4 +4,63 @@
     <string name="revibe_intertune_credits_body">O REVIBE é um projeto derivado e modificado a partir do InterTune. Agradecemos a ItzSkyeYT, autor e mantenedor do InterTune; a Zion Huang (InnerTune); a Michael Zh e Davide Garberi (OuterTune); e aos demais autores e colaboradores creditados no código-fonte. Os avisos de copyright, a licença GPL-3.0-only e os créditos de terceiros permanecem no código-fonte e na documentação.</string>
     <string name="revibe_source_code">Projeto InterTune</string>
     <string name="revibe_gpl_license">Licença GPL-3.0</string>
+
+    <!-- Home identity -->
+    <string name="revibe_tagline">MUSIC, RECONNECTED</string>
+    <string name="revibe_home_line">Sua música, do seu jeito.</string>
+    <string name="revibe_greeting_morning">Bom dia.</string>
+    <string name="revibe_greeting_afternoon">Boa tarde.</string>
+    <string name="revibe_greeting_evening">Boa noite.</string>
+    <string name="revibe_greeting_night">Ainda acordado?</string>
+    <string name="revibe_edition_badge">EDIÇÃO REVIBE</string>
+    <string name="revibe_season_badge">EDIÇÃO DE NATAL</string>
+
+    <!-- ReVibe Charts -->
+    <string name="revibe_charts">ReVibe Charts</string>
+    <string name="revibe_charts_scope_local">Seu ReVibe</string>
+    <string name="revibe_charts_scope_national">TOP Nacional</string>
+    <string name="revibe_charts_scope_global">TOP Global</string>
+    <string name="revibe_charts_range_today">Hoje</string>
+    <string name="revibe_charts_range_week">7 dias</string>
+    <string name="revibe_charts_range_month">30 dias</string>
+    <string name="revibe_charts_empty">Nenhuma reprodução válida neste período. O ranking aparece quando você ouvir músicas.</string>
+    <string name="revibe_charts_aggregated_empty">Este ranking reúne reproduções de todos os aparelhos ReVibe. Este build não possui um serviço de agregação anônima entre usuários, então não há números para mostrar. Nenhum dado externo ou inventado é exibido aqui.</string>
+    <string name="revibe_charts_see_local">Ver meu ranking local</string>
+    <string name="revibe_charts_new">NOVO</string>
+    <string name="revibe_charts_plays">%1$d reproduções</string>
+    <string name="revibe_charts_up">+%1$d</string>
+    <string name="revibe_charts_down">−%1$d</string>
+    <string name="revibe_charts_local_note"> ranking usa apenas reproduções contabilizadas neste aparelho.</string>
+
+    <!-- Identity and performance settings -->
+    <string name="revibe_appearance_personalization">Aparência e personalização</string>
+    <string name="revibe_identity">Identidade do ReVibe</string>
+    <string name="revibe_accent_title">Cor principal</string>
+    <string name="revibe_accent_summary">A cor escolhida é aplicada em botões, ícones, indicadores e controles sem reiniciar.</string>
+    <string name="revibe_accent_orange">Laranja ReVibe</string>
+    <string name="revibe_accent_blue">Azul</string>
+    <string name="revibe_accent_green">Verde</string>
+    <string name="revibe_accent_red">Vermelho</string>
+    <string name="revibe_accent_pink">Rosa</string>
+    <string name="revibe_accent_cyan">Ciano</string>
+    <string name="revibe_accent_yellow">Amarelo</string>
+    <string name="revibe_accent_mono">Monocromático</string>
+    <string name="revibe_logo_title">Logotipo</string>
+    <string name="revibe_logo_summary">Escolha uma das versões oficiais da marca ReVibe.</string>
+    <string name="revibe_logo_wordmark">Original</string>
+    <string name="revibe_logo_minimal">Minimalista</string>
+    <string name="revibe_logo_monochrome">Monocromática</string>
+    <string name="revibe_logo_holiday">Natal</string>
+    <string name="revibe_app_name_title">Nome do aplicativo</string>
+    <string name="revibe_app_name_summary">Nome usado dentro do ReVibe. O nome do ícone na tela inicial é definido pelo sistema e não pode mudar em tempo de execução; pacote, identificador e assinatura não são alterados.</string>
+    <string name="revibe_christmas_title">Edição de Natal</string>
+    <string name="revibe_christmas_summary">Detalhes sazonais discretos na identidade e na tela inicial.</string>
+    <string name="revibe_christmas_off">Desativada</string>
+    <string name="revibe_christmas_on">Ativada</string>
+    <string name="revibe_christmas_auto">Automática (de 1º/12 a 6/1)</string>
+    <string name="revibe_performance_group">Desempenho</string>
+    <string name="revibe_performance_title">Modo de desempenho</string>
+    <string name="revibe_performance_summary">Reduz cache de imagens, neve, animações decorativas e extração de cores em aparelhos limitados.</string>
+    <string name="revibe_performance_balanced">Equilibrado</string>
+    <string name="revibe_performance_saver">Economia</string>
 </resources>

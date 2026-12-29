@@ -137,6 +137,9 @@ docs/fdroid/rfp-request.md
 docs/fdroid/rfp-reply.md
 docs/fdroid/recipe-notes.md
 
+# Local release staging (signed APKs, signature notes with absolute paths). Never published.
+ReVibe-Release/
+
 # Personal library backups pulled from the device for local testing.
 # These contain the user's listening data and must never reach the public fork.
 .local-backups/

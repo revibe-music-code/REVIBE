@@ -100,6 +100,7 @@ import com.dd3boh.outertune.ui.component.PlayingIndicator
 import com.dd3boh.outertune.ui.component.PlayingIndicatorBox
 import com.dd3boh.outertune.ui.utils.SameTextSize
 import com.dd3boh.outertune.ui.utils.canWrap
+import com.dd3boh.outertune.ui.utils.resize
 import com.dd3boh.outertune.ui.utils.shrinkToFit
 import com.dd3boh.outertune.utils.LocalArtworkPath
 import com.dd3boh.outertune.utils.albumSongsToPlay
@@ -119,6 +120,9 @@ import java.time.LocalDateTime
 import kotlinx.coroutines.flow.flowOf
 
 const val ActiveBoxAlpha = 0.6f
+
+/** Used when a remote thumbnail has no named size: small enough for a row, large enough for a grid. */
+private const val LIST_ART_FALLBACK_PX = 256
 
 // Basic list item
 @Composable
@@ -616,6 +620,7 @@ fun YouTubeCardItem(
 ) {
     val configuration = LocalConfiguration.current
     val screenWidthDp = configuration.screenWidthDp
+    val requestedArt = with(LocalDensity.current) { ListThumbnailSize.roundToPx() }
 
     Row(
         verticalAlignment = Alignment.CenterVertically,
@@ -638,7 +643,7 @@ fun YouTubeCardItem(
                 val thumbnailRatio = 1f
 
                 AsyncImage(
-                    model = item.thumbnail,
+                    model = item.thumbnail?.resize(requestedArt, requestedArt),
                     contentDescription = null,
                     modifier = Modifier
                         .fillMaxSize()
@@ -706,10 +711,16 @@ fun ItemThumbnail(
     val content: @Composable (artSize: Int) -> Unit = { artSize ->
         AsyncImage(
             imageLoader = context.imageLoader,
+            // A 48dp row used to ask the CDN for the URL's original 120–544px artwork. Every row in
+            // every list paid that download/decode cost and evicted the player's cover from Coil's
+            // cache. Asking for the size actually drawn keeps the same image and the same cache keys.
             model = if (thumbnailUrl?.startsWith("/storage") == true) {
                 LocalArtworkPath(thumbnailUrl, artSize, artSize)
             } else {
-                thumbnailUrl
+                thumbnailUrl?.resize(
+                    if (artSize > 0) artSize else LIST_ART_FALLBACK_PX,
+                    if (artSize > 0) artSize else LIST_ART_FALLBACK_PX,
+                )
             },
 //            placeholder = rememberVectorPainter(placeholderIcon),
             contentDescription = null,

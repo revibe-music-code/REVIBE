@@ -1542,7 +1542,7 @@ class LocalMediaScanner(val context: Context, scannerImpl: ScannerImpl) {
                 if (SCANNER_DEBUG)
                     Log.v(TAG, "Remote song: ${foundSong.firstOrNull()?.title} [${foundSong.firstOrNull()?.id}]")
             }.onFailure {
-                throw Exception("Failed to search on YouTube Music: ${it.message}")
+                throw Exception("Failed to search the ReVibe catalog: ${it.message}")
             }
 
             return ytmResult
@@ -1562,7 +1562,7 @@ class LocalMediaScanner(val context: Context, scannerImpl: ScannerImpl) {
                 val foundArtist = result.items.filter { it is ArtistItem }.firstOrNull {
                     // TODO: might want to implement smarter matching
                     it.title.equals(query, true)
-                } as ArtistItem? ?: throw Exception("Failed to search: Artist not found on YouTube Music")
+                } as ArtistItem? ?: throw Exception("Failed to search: Artist not found in the ReVibe catalog")
                 ytmResult = ArtistEntity(
                     foundArtist.id,
                     foundArtist.title,
@@ -1573,7 +1573,7 @@ class LocalMediaScanner(val context: Context, scannerImpl: ScannerImpl) {
                 if (SCANNER_DEBUG)
                     Log.v(TAG, "Found remote artist:  ${foundArtist.title} [${foundArtist.id}]")
             }.onFailure {
-                throw Exception("Failed to search on YouTube Music")
+                throw Exception("Failed to search the ReVibe catalog")
             }
 
             return ytmResult

@@ -1,4 +1,15 @@
 @file:Suppress("UnstableApiUsage")
+
+// The Google Services Gradle plugin 4.6.0 is published on Google's Maven repository, not on the
+// Gradle Plugin Portal. Plugin resolution uses this block, not dependencyResolutionManagement below.
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
 

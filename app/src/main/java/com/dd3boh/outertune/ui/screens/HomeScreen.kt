@@ -88,6 +88,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.text.style.TextAlign
@@ -166,6 +167,7 @@ import com.dd3boh.outertune.ui.menu.YouTubeArtistMenu
 import com.dd3boh.outertune.ui.menu.YouTubePlaylistMenu
 import com.dd3boh.outertune.ui.menu.YouTubeSongMenu
 import com.dd3boh.outertune.ui.utils.SnapLayoutInfoProvider
+import com.dd3boh.outertune.ui.utils.resize
 import com.dd3boh.outertune.utils.rememberEnumPreference
 import com.dd3boh.outertune.utils.rememberPreference
 import com.dd3boh.outertune.viewmodels.HomeViewModel
@@ -214,6 +216,22 @@ internal fun quickPicksLabelKind(
     else -> QuickPicksLabelKind.NONE
 }
 
+/**
+ * Playback state is read by the item that actually draws the indicator. Collecting it at the top of
+ * HomeScreen used to recompose every shelf and every grid on each song change or play/pause, just as
+ * the player was loading its cover and blur.
+ */
+@Composable
+private fun HomePlayingState(
+    match: (MediaMetadata?) -> Boolean,
+    content: @Composable (isActive: Boolean, isPlaying: Boolean) -> Unit,
+) {
+    val playerConnection = LocalPlayerConnection.current ?: return
+    val isPlaying by playerConnection.isPlaying.collectAsState()
+    val mediaMetadata by playerConnection.mediaMetadata.collectAsState()
+    content(match(mediaMetadata), isPlaying)
+}
+
 @SuppressLint("UnusedBoxWithConstraintsScope")
 @OptIn(ExperimentalFoundationApi::class, ExperimentalMaterial3Api::class)
 @Composable
@@ -239,8 +257,10 @@ fun HomeScreen(
     val playerConnection = LocalPlayerConnection.current ?: return
     val haptic = LocalHapticFeedback.current
 
-    val isPlaying by playerConnection.isPlaying.collectAsState()
-    val mediaMetadata by playerConnection.mediaMetadata.collectAsState()
+    // Read at tap time only; playback state itself is collected inside each visible item below.
+    val currentSongId: () -> String? = remember(playerConnection) {
+        { playerConnection.mediaMetadata.value?.id }
+    }
 
     val quickPicks by viewModel.quickPicks.collectAsState()
 
@@ -267,6 +287,7 @@ fun HomeScreen(
     val keepListening by viewModel.keepListening.collectAsState()
     val similarRecommendations by viewModel.similarRecommendations.collectAsState()
     val accountPlaylists by viewModel.accountPlaylists.collectAsState()
+    val chartPreview by viewModel.chartPreview.collectAsState()
     val homePage by viewModel.homePage.collectAsState()
     val explorePage by viewModel.explorePage.collectAsState()
 
@@ -296,12 +317,15 @@ fun HomeScreen(
     val scope = rememberCoroutineScope()
     val lazylistState = rememberLazyListState()
 
+    // The continuation changes after every page. Capturing it in a LaunchedEffect(Unit) sent the
+    // first page's value forever, so reaching the bottom later reloaded the same page.
+    val latestContinuation by rememberUpdatedState(homePage?.continuation)
     LaunchedEffect(Unit) {
         snapshotFlow { lazylistState.layoutInfo.visibleItemsInfo.lastOrNull()?.index }
             .collect { lastVisibleIndex ->
                 val len = lazylistState.layoutInfo.totalItemsCount
                 if (lastVisibleIndex != null && lastVisibleIndex >= len - 3) {
-                    viewModel.loadMoreYouTubeItems(homePage?.continuation)
+                    viewModel.loadMoreYouTubeItems(latestContinuation)
                 }
             }
     }
@@ -316,50 +340,53 @@ fun HomeScreen(
 
     val localGridItem: @Composable (LocalItem, String) -> Unit = { it, source ->
         when (it) {
-            is Song -> SongGridItem(
-                song = it,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .combinedClickable(
-                        onClick = {
-                            if (it.id == mediaMetadata?.id) {
-                                playerConnection.togglePlayPause()
-                            } else {
-                                val song = it.toMediaMetadata()
-                                if (song.isLocal) {
-                                    playerConnection.playQueue(
-                                        ListQueue(
-                                            title = source,
-                                            items = listOf(song)
-                                        ),
-                                        origin = PlayOrigin.HOME_ROW,
-                                    )
+            is Song -> HomePlayingState(match = { metadata -> it.id == metadata?.id }) { active, playing ->
+                SongGridItem(
+                    song = it,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .combinedClickable(
+                            onClick = {
+                                if (it.id == currentSongId()) {
+                                    playerConnection.togglePlayPause()
                                 } else {
-                                    playerConnection.playQueue(YouTubeQueue.radio(song), isRadio = true)
+                                    val song = it.toMediaMetadata()
+                                    if (song.isLocal) {
+                                        playerConnection.playQueue(
+                                            ListQueue(
+                                                title = source,
+                                                items = listOf(song)
+                                            ),
+                                            origin = PlayOrigin.HOME_ROW,
+                                        )
+                                    } else {
+                                        playerConnection.playQueue(YouTubeQueue.radio(song), isRadio = true)
+                                    }
                                 }
-                            }
-                        },
-                        onLongClick = {
-                            haptic.performHapticFeedback(
-                                HapticFeedbackType.LongPress,
-                            )
-                            menuState.show {
-                                SongMenu(
-                                    originalSong = it,
-                                    navController = navController,
-                                    onDismiss = menuState::dismiss,
+                            },
+                            onLongClick = {
+                                haptic.performHapticFeedback(
+                                    HapticFeedbackType.LongPress,
                                 )
-                            }
-                        },
-                    ),
-                isActive = it.id == mediaMetadata?.id,
-                isPlaying = isPlaying,
-            )
+                                menuState.show {
+                                    SongMenu(
+                                        originalSong = it,
+                                        navController = navController,
+                                        onDismiss = menuState::dismiss,
+                                    )
+                                }
+                            },
+                        ),
+                    isActive = active,
+                    isPlaying = playing,
+                )
+            }
 
-            is Album -> AlbumGridItem(
+            is Album -> HomePlayingState(match = { metadata -> it.id == metadata?.album?.id }) { active, playing ->
+                AlbumGridItem(
                 album = it,
-                isActive = it.id == mediaMetadata?.album?.id,
-                isPlaying = isPlaying,
+                isActive = active,
+                isPlaying = playing,
                 coroutineScope = scope,
                 modifier = Modifier
                     .fillMaxWidth()
@@ -378,7 +405,8 @@ fun HomeScreen(
                             }
                         }
                     )
-            )
+                )
+            }
 
             is Artist -> ArtistGridItem(
                 artist = it,
@@ -408,10 +436,13 @@ fun HomeScreen(
     }
 
     val ytGridItem: @Composable (YTItem) -> Unit = { item ->
+        HomePlayingState(
+            match = { metadata -> item.id == metadata?.album?.id || item.id == metadata?.id },
+        ) { active, playing ->
         YouTubeGridItem(
             item = item,
-            isActive = item.id in listOf(mediaMetadata?.album?.id, mediaMetadata?.id),
-            isPlaying = isPlaying,
+            isActive = active,
+            isPlaying = playing,
             coroutineScope = scope,
             thumbnailRatio = 1f,
             modifier = Modifier
@@ -464,6 +495,7 @@ fun HomeScreen(
                     }
                 )
         )
+        }
     }
 
     // Back to the first column whichever list fills the row, or a refresh of the YouTube row
@@ -681,6 +713,36 @@ fun HomeScreen(
                 }
             }
 
+            // ReVibe's own identity sits above the engine rows: five real, counted plays and a
+            // single tap through to the whole chart. Empty until there are plays to rank.
+            item(key = "charts_title", contentType = HOME_TITLE) {
+                NavigationTitle(
+                    title = stringResource(com.dd3boh.outertune.R.string.revibe_charts),
+                    label = stringResource(com.dd3boh.outertune.R.string.revibe_charts_scope_local),
+                    onClick = { navController.navigate("charts") },
+                    modifier = Modifier.animateItem(),
+                )
+            }
+
+            if (chartPreview.isNotEmpty()) {
+                item(key = "charts_row", contentType = HOME_SONG_GRID) {
+                    LazyHorizontalGrid(
+                        rows = GridCells.Fixed(1),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(104.dp)
+                            .animateItem(),
+                        horizontalArrangement = Arrangement.spacedBy(10.dp),
+                    ) {
+                        items(chartPreview, key = { it.song.id }) { entry ->
+                            Box(Modifier.width(116.dp)) {
+                                localGridItem(entry.song, stringResource(com.dd3boh.outertune.R.string.revibe_charts))
+                            }
+                        }
+                    }
+                }
+            }
+
             item(key = "chips", contentType = "chips") {
                 ChipsRow(
                     chips = homePage?.chips?.mapNotNull { it to it.title } ?: emptyList(),
@@ -876,15 +938,16 @@ fun HomeScreen(
                                     items = ytPicks,
                                     key = { _, it -> it.id }
                                 ) { slot, song ->
+                                    HomePlayingState(match = { metadata -> song.id == metadata?.id }) { active, playing ->
                                     YouTubeListItem(
                                         item = song,
-                                        isActive = song.id == mediaMetadata?.id,
-                                        isPlaying = isPlaying,
+                                        isActive = active,
+                                        isPlaying = playing,
                                         modifier = Modifier
                                             .width(horizontalLazyGridItemWidth)
                                             .combinedClickable(
                                                 onClick = {
-                                                    if (song.id == mediaMetadata?.id) {
+                                                    if (song.id == currentSongId()) {
                                                         playerConnection.togglePlayPause()
                                                     } else {
                                                         val tappedAt = System.currentTimeMillis()
@@ -911,18 +974,20 @@ fun HomeScreen(
                                                 }
                                             )
                                     )
+                                    }
                                 }
                             } else {
                                 itemsIndexed(
                                     items = localPicks,
                                     key = { _, it -> it.id }
                                 ) { slot, originalSong ->
+                                    HomePlayingState(match = { metadata -> originalSong.id == metadata?.id }) { active, playing ->
                                     SongListItem(
                                         song = originalSong,
                                         navController = navController,
 
-                                        isActive = originalSong.id == mediaMetadata?.id,
-                                        isPlaying = isPlaying,
+                                        isActive = active,
+                                        isPlaying = playing,
                                         inSelectMode = null,
                                         isSelected = false,
                                         onSelectedChange = {},
@@ -947,6 +1012,7 @@ fun HomeScreen(
                                 }
                             }
                         }
+                    }
                     }
             
                 } else {
@@ -999,12 +1065,13 @@ fun HomeScreen(
                             items = discover,
                             key = { _, song -> song.id }
                         ) { slot, originalSong ->
+                            HomePlayingState(match = { metadata -> originalSong.id == metadata?.id }) { active, playing ->
                             SongListItem(
                                 song = originalSong,
                                 navController = navController,
 
-                                isActive = originalSong.id == mediaMetadata?.id,
-                                isPlaying = isPlaying,
+                                isActive = active,
+                                isPlaying = playing,
                                 inSelectMode = null,
                                 isSelected = false,
                                 onSelectedChange = {},
@@ -1027,6 +1094,7 @@ fun HomeScreen(
                                 },
                                 modifier = Modifier.width(horizontalLazyGridItemWidth)
                             )
+                            }
                         }
                     }
                 }
@@ -1060,12 +1128,13 @@ fun HomeScreen(
                             items = forgottenFavorites,
                             key = { _, song -> song.id }
                         ) { index, originalSong ->
+                            HomePlayingState(match = { metadata -> originalSong.id == metadata?.id }) { active, playing ->
                             SongListItem(
                                 song = originalSong,
                                 navController = navController,
 
-                                isActive = originalSong.id == mediaMetadata?.id,
-                                isPlaying = isPlaying,
+                                isActive = active,
+                                isPlaying = playing,
                                 inSelectMode = null,
                                 isSelected = false,
                                 onSelectedChange = {},
@@ -1085,6 +1154,7 @@ fun HomeScreen(
                                 },
                                 modifier = Modifier.width(horizontalLazyGridItemWidth)
                             )
+                            }
                         }
                     }
                 }
@@ -1158,7 +1228,7 @@ fun HomeScreen(
                                         ThumbnailCornerRadius
                                     )
                                 AsyncImage(
-                                    model = thumbnailUrl,
+                                    model = thumbnailUrl.resize(listThumbnailSize, listThumbnailSize),
                                     contentDescription = null,
                                     modifier = Modifier
                                         .size(ListThumbnailSize)
@@ -1205,7 +1275,7 @@ fun HomeScreen(
                                         ThumbnailCornerRadius
                                     )
                                 AsyncImage(
-                                    model = thumbnailUrl,
+                                    model = thumbnailUrl.resize(listThumbnailSize, listThumbnailSize),
                                     contentDescription = null,
                                     modifier = Modifier
                                         .size(ListThumbnailSize)

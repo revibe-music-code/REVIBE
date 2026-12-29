@@ -10,6 +10,9 @@
 package com.dd3boh.outertune
 
 import com.dd3boh.outertune.utils.BuiltInKeys
+import com.dd3boh.outertune.control.ControlNavigation
+import com.dd3boh.outertune.control.ControlNotifier
+import com.dd3boh.outertune.control.ControlSyncWorker
 import com.dd3boh.outertune.recognition.RecognitionShortcut
 import com.dd3boh.outertune.ui.navigation.appDestinations
 import com.dd3boh.outertune.ui.screens.LocalRevibeWelcome
@@ -87,6 +90,7 @@ import androidx.compose.material3.SnackbarHostState
 import androidx.datastore.preferences.core.edit
 import com.dd3boh.outertune.constants.Unreleased
 import com.dd3boh.outertune.constants.RevibeWelcomeSeenKey
+import com.dd3boh.outertune.constants.LegalAcceptedVersionKey
 import com.dd3boh.outertune.constants.UpdateCheckEnabledKey
 import com.dd3boh.outertune.constants.UsageCountEnabledKey
 import com.dd3boh.outertune.utils.FailureLog
@@ -132,6 +136,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
@@ -175,6 +180,15 @@ import com.dd3boh.outertune.constants.DEFAULT_ENABLED_TABS
 import com.dd3boh.outertune.constants.DarkMode
 import com.dd3boh.outertune.constants.DarkModeKey
 import com.dd3boh.outertune.constants.DefaultOpenTabKey
+import com.dd3boh.outertune.constants.ChristmasMode
+import com.dd3boh.outertune.constants.ChristmasModeKey
+import com.dd3boh.outertune.constants.PerformanceMode
+import com.dd3boh.outertune.constants.PerformanceModeKey
+import com.dd3boh.outertune.constants.RevibeAccent
+import com.dd3boh.outertune.constants.RevibeAccentKey
+import com.dd3boh.outertune.constants.RevibeAppNameKey
+import com.dd3boh.outertune.constants.RevibeLogoKey
+import com.dd3boh.outertune.constants.RevibeLogoStyle
 import com.dd3boh.outertune.constants.DynamicThemeKey
 import com.dd3boh.outertune.constants.EnabledTabsKey
 import com.dd3boh.outertune.constants.HighContrastKey
@@ -240,6 +254,8 @@ import com.dd3boh.outertune.constants.SimilarSourceKey
 import com.dd3boh.outertune.engine.SimilarSources
 import com.dd3boh.outertune.utils.lastFmQuestionAskable
 import com.dd3boh.outertune.ui.screens.AccountNoticeDialog
+import com.dd3boh.outertune.ui.screens.LEGAL_VERSION
+import com.dd3boh.outertune.ui.screens.LegalGateScreen
 import com.dd3boh.outertune.ui.screens.OptInCatchUp
 import com.dd3boh.outertune.ui.screens.accountNoticeOwed
 import com.dd3boh.outertune.ui.screens.isAccountCookie
@@ -247,10 +263,11 @@ import com.dd3boh.outertune.ui.screens.catchUpOwed
 import com.dd3boh.outertune.ui.screens.Screens
 import com.dd3boh.outertune.ui.screens.search.SearchBarContainer
 import com.dd3boh.outertune.ui.theme.ColorSaver
-import com.dd3boh.outertune.ui.theme.DefaultThemeColor
 import com.dd3boh.outertune.ui.theme.OuterTuneTheme
+import com.dd3boh.outertune.ui.theme.RevibeBrand
 import com.dd3boh.outertune.ui.theme.RevibeTokens
-import com.dd3boh.outertune.ui.theme.RevibeWaveMark
+import com.dd3boh.outertune.ui.theme.ramp
+import com.dd3boh.outertune.ui.component.RevibeMark
 import com.dd3boh.outertune.ui.theme.extractThemeSource
 import com.dd3boh.outertune.ui.utils.appBarScrollBehavior
 import com.dd3boh.outertune.ui.utils.blockFocusWhen
@@ -477,6 +494,87 @@ private fun playFromWidget(
     }
 }
 
+/**
+ * The dynamic colour is kept here, below the activity's content lambda. When the state lived in
+ * `setContent`, every track change recomposed the entire tree — navigation, player, dock and all
+ * the shelves — just to hand a new Color to the theme. The lambda passed as [content] does not read
+ * this state, so Compose can skip it while only the theme and its own children update.
+ */
+@Composable
+private fun DynamicRevibeTheme(
+    context: android.content.Context,
+    playerConnection: PlayerConnection?,
+    enableDynamicTheme: Boolean,
+    isSystemInDarkTheme: Boolean,
+    revibeAccent: RevibeAccent,
+    performanceMode: PerformanceMode,
+    useDarkTheme: Boolean,
+    pureBlack: Boolean,
+    highContrastCompat: Boolean,
+    content: @Composable () -> Unit,
+) {
+    var themeColor by rememberSaveable(stateSaver = ColorSaver) {
+        mutableStateOf(revibeAccent.ramp().accent)
+    }
+
+    LaunchedEffect(
+        playerConnection, enableDynamicTheme, isSystemInDarkTheme,
+        revibeAccent, performanceMode,
+    ) {
+        val playerConnection = playerConnection
+        val brandColor = revibeAccent.ramp().accent
+        // Palette extraction is one of the most expensive things that happens on a track
+        // change. In Performance mode it simply does not run, and the chosen REVIBE accent
+        // stays the source of the scheme.
+        if (!enableDynamicTheme || playerConnection == null ||
+            performanceMode == PerformanceMode.SAVER
+        ) {
+            themeColor = brandColor
+            return@LaunchedEffect
+        }
+        playerConnection.service.currentMediaMetadata.collectLatest { song ->
+            // Done inside collectLatest rather than launched from it. Launching made the
+            // lambda return the moment the job was handed off, so collectLatest had
+            // nothing left to cancel when the next song arrived: every skip added another
+            // image load and palette extraction racing the others to write themeColor,
+            // and the winner was whichever finished last, not whichever song was playing.
+            // Skipping quickly could therefore settle the theme on a song two back.
+            themeColor = withContext(coilCoroutine) {
+                var ret = brandColor
+                // A 100px thumbnail, the same one Player.kt asks for when it extracts the
+                // gradient. Local files were already capped at 100px here, but a remote
+                // song passed its bare thumbnailUrl with no size, so Coil fetched and
+                // software-decoded the cover at whatever size that url named, often 544px
+                // and over a megabyte of heap, on every track change, screen off included,
+                // only to boil it down to one colour. Palette scales its input down to
+                // roughly 112px square before it looks at it anyway, so the colour comes
+                // out near enough the same. It is also the url the player's gradient and
+                // blur backgrounds ask for, so they share one cached copy of it.
+                val model = song?.getThumbnailModel(100, 100)
+                if (model != null) {
+                    val result = context.applicationContext.imageLoader.execute(
+                        ImageRequest.Builder(context.applicationContext)
+                            .data(model)
+                            .allowHardware(false)
+                            .build()
+                    )
+                    ret = result.image?.toBitmap()?.extractThemeSource() ?: brandColor
+                }
+                ret
+            }
+        }
+    }
+
+    OuterTuneTheme(
+        context = context,
+        darkTheme = useDarkTheme,
+        pureBlack = pureBlack,
+        highContrastCompat = highContrastCompat,
+        themeColor = themeColor,
+        content = content,
+    )
+}
+
 @AndroidEntryPoint
 class MainActivity : ComponentActivity() {
     val MAIN_TAG = "MainOtActivity"
@@ -549,10 +647,18 @@ class MainActivity : ComponentActivity() {
         pollChecker.requestOpen()
     }
 
+    private fun handleOpenControl(intent: Intent?) {
+        if (intent?.getBooleanExtra(ControlNotifier.EXTRA_OPEN_CONTROL, false) != true) return
+        Log.i(MAIN_TAG, "Opening ReVibe Control from its notification")
+        intent.removeExtra(ControlNotifier.EXTRA_OPEN_CONTROL)
+        ControlNavigation.requestOpen()
+    }
+
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         setIntent(intent)
         handleOpenPoll(intent)
+        handleOpenControl(intent)
         // Every later widget tap comes through here, sometimes before the first composition (a
         // tap on a task whose process died), so it is held until the player is connected.
         // onNewIntent never replays an old intent, so nothing is gated here.
@@ -808,6 +914,27 @@ class MainActivity : ComponentActivity() {
                 BatteryUse.darkTheme(if (darkTheme == DarkMode.AUTO) isSystemInDarkTheme else darkTheme == DarkMode.ON, batteryMode)
             }
             val pureBlack = BatteryUse.pureBlack(chosenPureBlack, batteryMode)
+
+            // REVIBE 2.0 identity. These are mirrors of local preferences: applying them to the
+            // brand state here means every screen reading RevibeTokens or RevibeBrand repaints on
+            // the same frame as the setting, with no restart and no activity recreation.
+            val revibeAccent by rememberEnumPreference(RevibeAccentKey, defaultValue = RevibeAccent.ORANGE)
+            val revibeLogo by rememberEnumPreference(RevibeLogoKey, defaultValue = RevibeLogoStyle.WORDMARK)
+            val revibeAppName by rememberPreference(RevibeAppNameKey, defaultValue = "REVIBE")
+            val christmasMode by rememberEnumPreference(ChristmasModeKey, defaultValue = ChristmasMode.AUTO)
+            val performanceMode by rememberEnumPreference(
+                PerformanceModeKey, defaultValue = PerformanceMode.BALANCED
+            )
+            // The performance mode also holds the Christmas layer back: no snow, no tree, no extra
+            // recompositions on a device that asked for the lightest possible interface.
+            SideEffect {
+                RevibeBrand.applyAccent(revibeAccent)
+                RevibeBrand.applyLogo(revibeLogo)
+                RevibeBrand.applyAppName(revibeAppName)
+                RevibeBrand.applyChristmasMode(christmasMode)
+                RevibeBrand.applyPerformanceMode(performanceMode == PerformanceMode.SAVER)
+            }
+
             // Saver holds the window to a slower frame rate (ScreenRate), undone at once when the mode changes.
             val lowFrameRate = BatteryUse.lowFrameRate(batteryMode)
             LaunchedEffect(lowFrameRate) { ScreenRate.apply(this@MainActivity, lowFrameRate) }
@@ -899,6 +1026,12 @@ class MainActivity : ComponentActivity() {
                 // check (BackgroundCheckWorker.schedule says why).
                 BackgroundCheckWorker.schedule(this@MainActivity)
 
+                // ReVibe Control's own six-hour sync: device token, inbox and official releases.
+                // KEEP, so opening the app does not make it run again.
+                ControlSyncWorker.schedule(this@MainActivity)
+
+                // The notification permission is asked only from the ReVibe Control switch, when the
+                // person actually opts in. Opening the app must never prompt for it.
                 // And the same again for the once-a-day count: off unless asked for, silent when
                 // it fails, and a no-op on every open after the first one each day.
                 coroutineScope.launch { activeCount.ping() }
@@ -916,6 +1049,7 @@ class MainActivity : ComponentActivity() {
                 // removeExtra only changed the old process's copy.
                 if (freshLaunch(savedInstanceState != null, intent?.flags ?: 0)) {
                     handleOpenPoll(intent)
+                    handleOpenControl(intent)
                 }
 
                 // Receives the outcome of an in-app install. Registered here rather than in the
@@ -944,66 +1078,32 @@ class MainActivity : ComponentActivity() {
             LaunchedEffect(useDarkTheme) {
                 setSystemBarAppearance(useDarkTheme)
             }
-            var themeColor by rememberSaveable(stateSaver = ColorSaver) {
-                mutableStateOf(DefaultThemeColor)
-            }
-
-            // One observer for the activity, not one per recomposition of this scope. This scope
-            // recomposes on every song change (it reads themeColor, and dynamic theme is on by
-            // default), and a new registration replays onAvailable for the network that is
-            // already there, which calls Throttle.onNetworkChanged() and clears whatever back-off
-            // is in effect. onDestroy unregisters it.
+            // One observer for the activity. It used to be recreated whenever the whole content
+            // recomposed on a song change: a new registration replays onAvailable for the network
+            // that is already there, which clears Throttle's back-off. The dynamic theme now lives
+            // in its own composable, so this scope stays still; onDestroy unregisters it.
             connectivityObserver = remember { NetworkConnectivityObserver(this@MainActivity) }
             val isNetworkConnected by connectivityObserver.networkStatus.collectAsState(true)
 
-            LaunchedEffect(playerConnection, enableDynamicTheme, isSystemInDarkTheme) {
-                val playerConnection = playerConnection
-                if (!enableDynamicTheme || playerConnection == null) {
-                    themeColor = DefaultThemeColor
-                    return@LaunchedEffect
-                }
-                playerConnection.service.currentMediaMetadata.collectLatest { song ->
-                    // Done inside collectLatest rather than launched from it. Launching made the
-                    // lambda return the moment the job was handed off, so collectLatest had
-                    // nothing left to cancel when the next song arrived: every skip added another
-                    // image load and palette extraction racing the others to write themeColor,
-                    // and the winner was whichever finished last, not whichever song was playing.
-                    // Skipping quickly could therefore settle the theme on a song two back.
-                    themeColor = withContext(coilCoroutine) {
-                        var ret = DefaultThemeColor
-                        // A 100px thumbnail, the same one Player.kt asks for when it extracts the
-                        // gradient. Local files were already capped at 100px here, but a remote
-                        // song passed its bare thumbnailUrl with no size, so Coil fetched and
-                        // software-decoded the cover at whatever size that url named, often 544px
-                        // and over a megabyte of heap, on every track change, screen off included,
-                        // only to boil it down to one colour. Palette scales its input down to
-                        // roughly 112px square before it looks at it anyway, so the colour comes
-                        // out near enough the same. It is also the url the player's gradient and
-                        // blur backgrounds ask for, so they share one cached copy of it.
-                        val model = song?.getThumbnailModel(100, 100)
-                        if (model != null) {
-                            val result = applicationContext.imageLoader.execute(
-                                ImageRequest.Builder(applicationContext)
-                                    .data(model)
-                                    .allowHardware(false)
-                                    .build()
-                            )
 
-                            ret = result.image?.toBitmap()?.extractThemeSource() ?: DefaultThemeColor
-                        }
-                        ret
-                    }
-                }
-            }
-
-
-            OuterTuneTheme(
+            // The legal documents are the first gate of the app: login, setup, tour and playback
+            // are all behind them. A version bump shows them again after an update.
+            val (legalVersion, setLegalVersion) = rememberPreference(LegalAcceptedVersionKey, defaultValue = 0)
+            DynamicRevibeTheme(
                 context = this@MainActivity,
-                darkTheme = useDarkTheme,
+                playerConnection = playerConnection,
+                enableDynamicTheme = enableDynamicTheme,
+                isSystemInDarkTheme = isSystemInDarkTheme,
+                revibeAccent = revibeAccent,
+                performanceMode = performanceMode,
+                useDarkTheme = useDarkTheme,
                 pureBlack = pureBlack,
                 highContrastCompat = highContrastCompat,
-                themeColor = themeColor
             ) {
+                if (legalVersion < LEGAL_VERSION) {
+                    LegalGateScreen(onAccept = { setLegalVersion(LEGAL_VERSION) })
+                    return@DynamicRevibeTheme
+                }
                 Log.v(MAIN_TAG, "RC-2.1")
 
                 /**
@@ -1242,6 +1342,13 @@ class MainActivity : ComponentActivity() {
 
                 val navController = rememberNavController()
                 val navBackStackEntry by navController.currentBackStackEntryAsState()
+                LaunchedEffect(Unit) {
+                    ControlNavigation.openRequests.collect {
+                        if (navController.currentDestination?.route != ControlNavigation.ROUTE) {
+                            navController.navigate(ControlNavigation.ROUTE)
+                        }
+                    }
+                }
                 // The screens opened, for Report a problem's trail: by the route's pattern, never what fills it in.
                 DisposableEffect(navController) {
                     val listener = NavController.OnDestinationChangedListener { _, destination, _ -> ReportTrail.thisRun.screen(destination.route) }
@@ -2275,7 +2382,7 @@ class MainActivity : ComponentActivity() {
                                                 .border(1.dp, RevibeTokens.Accent.copy(alpha = 0.28f), RoundedCornerShape(14.dp)),
                                             contentAlignment = Alignment.Center
                                         ) {
-                                            RevibeWaveMark(Modifier.size(24.dp))
+                                            RevibeMark(size = 24.dp)
                                         }
                                     },
                                     // The offset goes before verticalScroll so the scroll container

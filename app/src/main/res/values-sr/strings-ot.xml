@@ -19,7 +19,7 @@
     <string name="more_settings">Više podešavanja</string>
     <string name="delete_lyric_confirm">Da li zaista želite da obrišete sačuvane tekstove pesama za \"%s\"?</string>
     <string name="tap_show_more">Dodirni za više informacija</string>
-    <string name="err_invalid_ytm_song">Puštanje pesme nije uspelo. Može se puštati samo sadržaj dostupan na YouTube Music-u</string>
+    <string name="err_invalid_ytm_song">Puštanje pesme nije uspelo. Može se puštati samo sadržaj dostupan na ReVibe-u</string>
     <string name="err_play_next_on_error">Došlo je do greške. Sledeće se reprodukuje</string>
     <string name="err_stop_on_error">Došlo je do greške. Reprodukcija zaustavljena</string>
     <string name="err_stop_on_too_many_errors">Previše grešaka. Reprodukcija zaustavljena</string>
@@ -29,11 +29,11 @@
     <string name="sort_by_like_date">Datum sviđanja</string>
     <string name="sort_by_play_count">Broj reprodukcija</string>
     <string name="create_sync_playlist">Sinhronizuj plejlistu</string>
-    <string name="create_sync_playlist_description">Napomena: Ovo omogućava sinhronizaciju sa YouTube Music. Ovo se NE može kasnije promeniti. Ne možete dodavati lokalne pesme u sinhronizovane plejliste.</string>
+    <string name="create_sync_playlist_description">Napomena: Ovo omogućava sinhronizaciju sa ReVibe. Ovo se NE može kasnije promeniti. Ne možete dodavati lokalne pesme u sinhronizovane plejliste.</string>
     <string name="play_count">Broj reprodukcija</string>
     <string name="playlist_add_local_to_synced_note">Napomena: Dodavanje lokalnih pesama na sinhronizovane/udaljene liste pesama nije podržano. Bilo koja druga kombinacija važi</string>
     <string name="playlist_missing_note">Nedostaju plejliste? Kliknite ovde za sinhronizaciju čitanja-pisanja režima u podešavanjima</string>
-    <string name="sync_progress_active">Sinhronizacija sa YouTube nalogom…</string>
+    <string name="sync_progress_active">Sinhronizacija sa ReVibe nalogom…</string>
     <string name="sync_progress_success">Sinhronizacija završena</string>
     <string name="settings_debug">Otklanjanje grešaka</string>
     <string name="grp_account_sync">Nalog i sinhronizacija</string>
@@ -89,7 +89,7 @@
     <string name="sync_mode">Režim sinhronizacije</string>
     <string name="sync_mode_ro">Samo za čitanje (pregled udaljenog sadržaja)</string>
     <string name="sync_mode_rw">Čitanje i pisanje (takođe dozvoljava izmene udaljenog sadržaja)</string>
-    <string name="ytm_sync">Automatska sinhronizacija sa vašim YouTube Music nalogom</string>
+    <string name="ytm_sync">Automatska sinhronizacija sa vašim ReVibe nalogom</string>
     <string name="wifi_only">Samo Wi-Fi</string>
     <string name="audio_offload">Omogući rasterećenje</string>
     <string name="audio_offload_description">Za reprodukciju koristite putanju za rasterećenje zvuka. Onemogućavanje ove opcije može povećati potrošnju energije, ali može biti korisno ako imate problema sa reprodukcijom zvuka ili naknadnom obradom</string>
@@ -136,8 +136,8 @@
     <string name="scanner_progress_processing">Obrada…</string>
     <string name="scanner_progress_syncing">Sinhronizovanje…</string>
     <string name="scanner_scan_fail">Skener nije uspeo</string>
-    <string name="scanner_ytm_link_fail">Povezivanje izvođača na YouTube-u nije uspelo</string>
-    <string name="scanner_ytm_link_start">Pokretanje povezivanja YouTube izvođača…</string>
+    <string name="scanner_ytm_link_fail">Povezivanje izvođača na ReVibe-u nije uspelo</string>
+    <string name="scanner_ytm_link_start">Pokretanje povezivanja ReVibe izvođača…</string>
     <string name="scanner_ytm_link_success">Povezivanje izvođača je završeno</string>
     <plurals name="scanner_n_song_processed">
         <item quantity="one">%d pesma je obrađena</item>
@@ -152,7 +152,7 @@
     <string name="scanner_strict_file_name_title">Stroga imena datoteka</string>
     <string name="scanner_strict_file_name_description">Kada je omogućeno, imena datoteka NEĆE biti ignorisana. Npr. Pesma.ogg će biti drugačija pesma od Pesma.flac. Podešavanje osetljivosti skenera će se i dalje primenjivati</string>
     <string name="scanner_sensitivity_title">Podesi osetljivost skenera</string>
-    <string name="scanner_sensitivity_L0">Uzmi prvi rezultat obezbeđen sa YouTube kada je pretraga na YouTube-u uključena, u suprotnom se podudara sa naslovom</string>
+    <string name="scanner_sensitivity_L0">Uzmi prvi rezultat obezbeđen sa ReVibe kada je pretraga na ReVibe-u uključena, u suprotnom se podudara sa naslovom</string>
     <string name="scanner_sensitivity_L1">Podudaranje naslova</string>
     <string name="scanner_sensitivity_L2">Podudaranje naslova i izvođača</string>
     <string name="scanner_sensitivity_L3">Podudaranje naslova, izvođača i albuma</string>
@@ -160,7 +160,7 @@
     <string name="scanner_type_taglib">Koristi integrisani ekstraktor metapodataka TagLib</string>
     <string name="scanner_type_ffmpeg_ext">Koristi FFmpeg ekstraktor metapodataka. Potrebna je instalacija eksternog paketa</string>
     <string name="scanner_variant_rescan">Ponovo skeniraj celu biblioteku i ponovo učitaj metapodatke svih pesama</string>
-    <string name="scanner_online_artist_linking">Pokušaj da povežeš lokalne izvođače sa onima na YouTube</string>
+    <string name="scanner_online_artist_linking">Pokušaj da povežeš lokalne izvođače sa onima na ReVibe</string>
     <string name="clear_image_cache_confirm">Da li ste sigurni da želite da obrišete keš memoriju slika? Sve postojeće sličice albuma biće uklonjene.</string>
     <string name="clear_song_cache_confirm">Da li ste sigurni da želite da obrišete keš memoriju pesama?</string>
     <string name="dl_calculate_size">Dodirni za izračunavanje veličine preuzimanja</string>
@@ -180,7 +180,7 @@
     <string name="dl_size_used_extra">Dodatni uvoz: %s iskorišćeno</string>
     <string name="dl_storage_tooltip">Interna preuzimanja se čuvaju u privatnoj memoriji aplikacije i nisu dostupna bez root pristupa.\n\nEksterna preuzimanja se čuvaju u eksternoj memoriji vašeg uređaja (npr. /sdcard ili micro SD kartice) i može im se pristupiti ili ih direktno uređivati pomoću pregledača datoteka. Za fasciklu „Eksterna preuzimanja“ preporučujemo da izaberete praznu fasciklu posebno za preuzimanja pesama, jer REVIBE može da izmeni ili obriše datoteke u toj fascikli.\n\nFascikle „Dodatni uvoz“ su samo za čitanje i koriste se za učitavanje dodatnih pesama. REVIBE nikada neće menjati ili brisati datoteke u ovim fasciklama. Možete izabrati ove fascikle u naprednom odeljku.\n\nKada obrišete preuzimanja, brišu se samo interne pesme. Eksterna preuzimanja i pesme „Dodatni uvoz“ moraju se ručno ukloniti, bilo preko menija pesme ili ručno preko pregledača datoteka.\n\nPonovno skeniranje fascikli za preuzimanje: Preuzimanja pesama u fasciklama „Eksterna preuzimanja“ i „Dodatni uvoz“ se NE ažuriraju automatski. Ako ručno dodajete, uklanjate ili menjate datoteke pomoću pregledača datoteka, možda ćete morati ponovo da skenirate fascikle za preuzimanje da biste ažurirali bazu podataka aplikacije. Ova opcija je dostupna u naprednom odeljku.</string>
     <string name="restart_to_apply_changes">Potrebno je ponovno pokretanje aplikacije da bi promene stupile na snagu</string>
-    <string name="pause_remote_listen_history">Pauziraj deljenje istorije slušanja sa YouTube Music</string>
+    <string name="pause_remote_listen_history">Pauziraj deljenje istorije slušanja sa ReVibe</string>
     <string name="err_restore_incompatible_database">Nije moguće vratiti nekompatibilnu bazu podataka</string>
     <string name="import_innertune_tooltip">Vraćanje rezervnih kopija InnerTune-a je podržano, mada postoji mogućnost anomalija zbog tehničkih ograničenja</string>
     <string name="dev_settings_title">Omogući podešavanja za programere</string>
@@ -188,7 +188,7 @@
     <string name="swipe_to_skip_title">Prevuci vodoravno za promenu pesme</string>
     <string name="swipe_to_skip_description">Omogući vodoravno prevlačenje u plejeru za promenu pesama</string>
     <string name="oobe_welcome_message">Pomoćnik za podešavanje</string>
-    <string name="oobe_ytm_integration">YouTube Music integracija</string>
+    <string name="oobe_ytm_integration">ReVibe integracija</string>
     <string name="oobe_ytm_integration_description">Pristupi omiljenim pesmama neprimetno</string>
     <string name="oobe_ad_free_exp">Doživljaj bez reklama</string>
     <string name="oobe_ad_free_exp_description">Uživaj u muzici bez prekidanja</string>
@@ -199,7 +199,7 @@
     <string name="oobe_use_backup">Imam rezervnu kopiju</string>
     <string name="oobe_interface_subtitle">Prilagodi izgled aplikacije REVIBE i koji sadržaj da prikazuje.</string>
     <string name="oobe_ytm_logon_title">Nalog</string>
-    <string name="oobe_ytm_logon_subtitle">Prijavite se na svoj YouTube Music nalog da biste sinhronizovali i pristupili sadržaju privatnog naloga. Ovo je opciono.</string>
+    <string name="oobe_ytm_logon_subtitle">Prijavite se na svoj ReVibe nalog da biste sinhronizovali i pristupili sadržaju privatnog naloga. Ovo je opciono.</string>
     <string name="oobe_local_media_title">Lokalni mediji</string>
     <string name="oobe_local_media_subtitle">Izaberi fascikle koje sadrže muziku. Skeniraćemo ih da bismo pronašli pesme za uvoz.</string>
     <string name="oobe_downloads_title">Preuzimanja pesama</string>
@@ -212,7 +212,7 @@
     <string name="m3u_import_failed">Nije pronađena nijedna pesma. Nevažeća M3U datoteka ili nisu pronađene odgovarajuće pesme</string>
     <string name="m3u_import_playlist">Uvezi plejlistu (m3u)</string>
     <string name="m3u_import_playlist_failed">Uvoz nije uspeo</string>
-    <string name="m3u_ytm_lookup">Pretraži na YouTube Music-u pesme koje nisu pronađene u bazi podataka aplikacije</string>
+    <string name="m3u_ytm_lookup">Pretraži na ReVibe-u pesme koje nisu pronađene u bazi podataka aplikacije</string>
     <string name="action_back">Nazad</string>
     <string name="action_next">Sledeće</string>
     <string name="action_skip">Preskoči</string>
@@ -225,13 +225,13 @@
     <string name="download_on_wifi_only_title">Preuzimaj samo preko Wi-Fi</string>
     <string name="download_waiting_for_wifi">Na čekanju. Preuzeće se kada Wi-Fi bude dostupan</string>
     <string name="err_copy_details">Kopiraj detalje greške</string>
-    <string name="err_youtube_busy">YouTube je privremeno prestao da šalje muziku na ovu internet vezu. Nije do tvog telefona, tvog naloga ni ove pesme, i prolazi samo od sebe. Druga mreža, na primer mobilni podaci, često radi. U suprotnom sačekaj malo pa pokušaj ponovo.</string>
+    <string name="err_youtube_busy">ReVibe je privremeno prestao da šalje muziku na ovu internet vezu. Nije do tvog telefona, tvog naloga ni ove pesme, i prolazi samo od sebe. Druga mreža, na primer mobilni podaci, često radi. U suprotnom sačekaj malo pa pokušaj ponovo.</string>
     <string name="grouped_player_controls">Grupiši dugmad plejera</string>
     <string name="grouped_player_controls_description">Stavlja mešanje, preskakanje, puštanje i ponavljanje zajedno u jednu staklenu traku. Isključi da dugmad stoje odvojeno preko omota. Zahteva uključeno Tečno staklo.</string>
     <string name="grp_updates">Ažuriranja</string>
     <string name="liked_autodownload_backfill_description">Preuzima svaku pesmu koja ti se sviđa a koju još nemaš. Uz opciju samo Wi-Fi, pesme koje označiš na mobilnim podacima se preskaču umesto da čekaju, pa ovo iskoristi kada se vratiš na Wi-Fi. Pesme koje si ručno obrisao vratiće se.</string>
     <string name="liked_autodownload_backfill_title">Preuzmi sada sve pesme koje ti se sviđaju</string>
-    <string name="liked_autodownload_blocked">Pauzirano. YouTube je privremeno prestao da šalje muziku na ovu vezu, pa preuzimanja čekaju umesto da propadnu. Nastaviće sama od sebe.</string>
+    <string name="liked_autodownload_blocked">Pauzirano. ReVibe je privremeno prestao da šalje muziku na ovu vezu, pa preuzimanja čekaju umesto da propadnu. Nastaviće sama od sebe.</string>
     <string name="liked_autodownload_finished">Preuzeto je %1$d pesama koje ti se sviđaju.</string>
     <string name="liked_autodownload_needs_wifi">Nisi na Wi-Fi mreži. Poveži se na Wi-Fi pa pokušaj ponovo.</string>
     <string name="liked_autodownload_nothing_to_do">Pesme koje ti se sviđaju su već preuzete.</string>
@@ -239,9 +239,9 @@
     <string name="liked_autodownload_stopped">Zaustavljeno. Preuzeto %1$d, ostatak je otkazan.</string>
     <string name="loudness_repair">Popravi glasninu pesama</string>
     <string name="loudness_repair_available">Pronalazi ispravnu glasninu za pesme kojima nedostaje, da nijedna ne bukne glasnije od ostalih. Još %1$d pesama to čeka. Dodirni za početak.</string>
-    <string name="loudness_repair_blocked">Zaustavljeno posle nekoliko grešaka zaredom, što obično znači da YouTube traži predah. Popravljeno %1$d. Pokušaj ponovo za malo.</string>
+    <string name="loudness_repair_blocked">Zaustavljeno posle nekoliko grešaka zaredom, što obično znači da ReVibe traži predah. Popravljeno %1$d. Pokušaj ponovo za malo.</string>
     <string name="loudness_repair_done">Gotovo. Popravljeno %1$d pesama, sada se puštaju istom glasninom kao i ostale.</string>
-    <string name="loudness_repair_done_partial">Popravljeno %1$d pesama. Njih %2$d nema podatke o glasnini na YouTube-u pa su ostavljene kakve jesu.</string>
+    <string name="loudness_repair_done_partial">Popravljeno %1$d pesama. Njih %2$d nema podatke o glasnini na ReVibe-u pa su ostavljene kakve jesu.</string>
     <string name="loudness_repair_none">Pronalazi ispravnu glasninu za pesme kojima nedostaje, da nijedna ne bukne glasnije od ostalih. Sve tvoje pesme je već imaju.</string>
     <string name="loudness_repair_offline">Potrebna je internet veza da bi se pronašla glasnina pesama.</string>
     <string name="loudness_repair_running">Provera pesme %1$d od %2$d, do sada popravljeno %3$d. Dodirni za zaustavljanje.</string>
@@ -269,9 +269,9 @@
     <string name="update_installed_version">Instalirana verzija</string>
     <string name="update_skip">Preskoči ovu verziju</string>
     <string name="quick_picks_source">Извор брзих избора</string>
-    <string name="quick_picks_source_youtube">YouTube Music</string>
+    <string name="quick_picks_source_youtube">ReVibe</string>
     <string name="quick_picks_source_library">Ваша библиотека</string>
-    <string name="quick_picks_source_description">Одакле долазе песме у реду Брзи избори. YouTube Music их бира за ваш налог. Ваша библиотека уместо тога гради ред од песама повезаних са оним што сте већ слушали. Ово мења само тај ред; остатак почетног екрана је исти у оба случаја.</string>
+    <string name="quick_picks_source_description">Одакле долазе песме у реду Брзи избори. ReVibe их бира за ваш налог. Ваша библиотека уместо тога гради ред од песама повезаних са оним што сте већ слушали. Ово мења само тај ред; остатак почетног екрана је исти у оба случаја.</string>
     <string name="oobe_update_auto_description">Преузима је у позадини да буде спремна кад је пожелите. Android ће и даље тражити потврду.</string>
     <string name="oobe_polls_answered">Ово можете променити било када у Подешавањима, под Питања.</string>
     <string name="poll_title">Питање од REVIBE</string>
@@ -320,7 +320,7 @@
     <string name="grp_storage_and_downloads">Складиште и преузимања</string>
     <string name="grp_listen_history">Историја слушања</string>
     <string name="grp_search_history">Историја претраге</string>
-    <string name="settings_account_sync_description">Пријавите се на YouTube Music и изаберите шта се синхронизује.</string>
+    <string name="settings_account_sync_description">Пријавите се на ReVibe и изаберите шта се синхронизује.</string>
     <string name="settings_library_description">Одакле долазе препоруке, језик и регион, и шта се појављује у вашој библиотеци.</string>
     <string name="settings_local_description">Музички фајлови на овом уређају и како их апликација проналази.</string>
     <string name="settings_look_and_feel_description">Тема и боје, картице при дну, и потези превлачењем.</string>
@@ -335,14 +335,14 @@
     <string name="song_cache_max_size">Највећа величина кеша песама</string>
     <string name="image_cache_max_size">Највећа величина кеша омота</string>
     <string name="max_queues_description">Колико редова апликација чува истовремено. Најстарији се одбацује када пређете овај број.</string>
-    <string name="enable_proxy_description">Пропусти захтеве и стримове YouTube Music-а прво кроз други сервер. Слике, текстови песама и остале услуге које апликација користи и даље се повезују директно. Оставите искључено осим ако знате да вам треба.</string>
+    <string name="enable_proxy_description">Пропусти захтеве и стримове ReVibe-а прво кроз други сервер. Слике, текстови песама и остале услуге које апликација користи и даље се повезују директно. Оставите искључено осим ако знате да вам треба.</string>
     <string name="show_liked_and_downloaded_playlist_description">Прикажи Омиљене песме и Преузете песме као листе у вашој библиотеци.</string>
     <string name="pause_listen_history_description">Престани да додајеш песме у вашу историју. Ништа што је већ у њој се не уклања.</string>
-    <string name="pause_remote_listen_history_description">Престани да јављаш YouTube Music-у шта пуштате. Историја унутар ове апликације наставља у сваком случају.</string>
+    <string name="pause_remote_listen_history_description">Престани да јављаш ReVibe-у шта пуштате. Историја унутар ове апликације наставља у сваком случају.</string>
     <string name="clear_listen_history_description">Обриши све што је апликација забележила о томе шта сте пуштали.</string>
     <string name="pause_search_history_description">Престани да чуваш оно што тражите.</string>
     <string name="clear_search_history_description">Обриши сваку претрагу коју је апликација сачувала.</string>
-    <string name="sync_params_description">Само читање значи да апликација никада ништа не мења на вашем YouTube Music налогу. Решавање сукоба одлучује шта се дешава када се листа разликује овде и тамо.</string>
+    <string name="sync_params_description">Само читање значи да апликација никада ништа не мења на вашем ReVibe налогу. Решавање сукоба одлучује шта се дешава када се листа разликује овде и тамо.</string>
     <string name="enable_lrclib_description">Тражи текстове на LRCLIB-у, слободној бази текстова коју гради заједница.</string>
     <string name="enable_kugou_description">Тражи текстове на KuGou-у. Збирка је велика, и најјача за кинеску музику.</string>
     <string name="audio_normalization_description">Изједначава јачину звука између песама, да нека не буде изненада много гласнија од претходне.</string>
@@ -351,5 +351,5 @@
     <string name="enable_dynamic_theme_description">Преузми боје апликације са ваше позадине.</string>
     <string name="pure_black_description">Користи праву црну уместо тамносиве. На OLED екрану ово штеди и мало батерије.</string>
     <string name="min_playback_duration_short">Колико песме мора да се пусти да би се рачунало као слушање.</string>
-    <string name="throttle_banner_title">YouTube је привремено зауставио ову везу</string>
+    <string name="throttle_banner_title">ReVibe је привремено зауставио ову везу</string>
 </resources>

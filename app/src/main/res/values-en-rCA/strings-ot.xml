@@ -7,13 +7,13 @@
     <string name="download_on_wifi_only_title">Download on Wi-Fi only</string>
     <string name="download_waiting_for_wifi">Queued. Will download when Wi-Fi is available</string>
     <string name="err_copy_details">Copy error details</string>
-    <string name="err_youtube_busy">YouTube has temporarily stopped serving music to this internet connection. It is not your phone, your account or this song, and it clears by itself. Another network, such as mobile data, often works. Otherwise leave it a little while and try again.</string>
+    <string name="err_youtube_busy">ReVibe has temporarily stopped serving music to this internet connection. It is not your phone, your account or this song, and it clears by itself. Another network, such as mobile data, often works. Otherwise leave it a little while and try again.</string>
     <string name="grouped_player_controls">Group the player buttons</string>
     <string name="grouped_player_controls_description">Puts the playback buttons together in one glass bar. Needs Liquid glass.</string>
     <string name="quick_picks_source">Quick picks source</string>
-    <string name="quick_picks_source_youtube">YouTube Music</string>
+    <string name="quick_picks_source_youtube">ReVibe</string>
     <string name="quick_picks_source_library">Your library</string>
-    <string name="quick_picks_source_description">Where \"Quick picks\" gets its songs. \"YouTube Music\" uses YouTube\'s picks for you, \"Your library\" songs related to what you play, \"Best recommendations\" learns from how you listen, and \"Try both\" mixes it with another source.</string>
+    <string name="quick_picks_source_description">Where \"Quick picks\" gets its songs. \"ReVibe\" uses ReVibe\'s picks for you, \"Your library\" songs related to what you play, \"Best recommendations\" learns from how you listen, and \"Try both\" mixes it with another source.</string>
     <string name="oobe_update_auto_description">Download it in the background so it\'s ready. Android still asks you first.</string>
     <string name="oobe_polls_answered">You can change this any time in Settings, under Questions and news.</string>
     <string name="poll_title">A question from REVIBE</string>
@@ -41,7 +41,7 @@
     <string name="grp_updates">Updates</string>
     <string name="liked_autodownload_backfill_description">Downloads every liked song you don\'t have yet, like the ones you liked on mobile data. Songs you deleted by hand come back too.</string>
     <string name="liked_autodownload_backfill_title">Download all liked songs now</string>
-    <string name="liked_autodownload_blocked">Paused. YouTube has temporarily stopped serving music to this connection, so downloads are waiting rather than failing. They carry on by themselves.</string>
+    <string name="liked_autodownload_blocked">Paused. ReVibe has temporarily stopped serving music to this connection, so downloads are waiting rather than failing. They carry on by themselves.</string>
     <string name="liked_autodownload_finished">Downloaded %1$d liked songs.</string>
     <string name="liked_autodownload_needs_wifi">You are not on Wi-Fi. Connect to Wi-Fi and try again.</string>
     <string name="liked_autodownload_nothing_to_do">Your liked songs are already downloaded.</string>
@@ -49,9 +49,9 @@
     <string name="liked_autodownload_stopped">Stopped. %1$d downloaded, the rest were cancelled.</string>
     <string name="loudness_repair">Fix song volumes</string>
     <string name="loudness_repair_available">Finds the right volume for songs missing it, so none blares out louder. %1$d songs still need it. Tap to start.</string>
-    <string name="loudness_repair_blocked">Stopped after several failures in a row, which usually means YouTube wants a break. Fixed %1$d. Try again in a little while.</string>
+    <string name="loudness_repair_blocked">Stopped after several failures in a row, which usually means ReVibe wants a break. Fixed %1$d. Try again in a little while.</string>
     <string name="loudness_repair_done">Done. Fixed %1$d songs, they now play at the same volume as everything else.</string>
-    <string name="loudness_repair_done_partial">Fixed %1$d songs. %2$d have no volume information on YouTube and were left alone.</string>
+    <string name="loudness_repair_done_partial">Fixed %1$d songs. %2$d have no volume information on ReVibe and were left alone.</string>
     <string name="loudness_repair_none">All your songs already have the right volume.</string>
     <string name="loudness_repair_offline">Needs an internet connection to look up song volumes.</string>
     <string name="loudness_repair_running">Checking song %1$d of %2$d, fixed %3$d so far. Tap to stop.</string>
@@ -89,7 +89,7 @@
     <string name="grp_search_history">Search history</string>
 
     <!-- Settings index: one line per entry, so nobody has to open a screen to find out what is on it -->
-    <string name="settings_account_sync_description">Sign in to YouTube Music, and choose what gets synced.</string>
+    <string name="settings_account_sync_description">Sign in to ReVibe, and choose what gets synced.</string>
     <string name="settings_library_description">Where recommendations come from, language and region, and what appears in your library.</string>
     <string name="settings_local_description">Music files kept on this device, and how the app finds them.</string>
     <string name="settings_look_and_feel_description">Theme and colours, the tabs along the bottom, and swipe gestures.</string>
@@ -107,16 +107,16 @@
     <string name="song_cache_max_size">Maximum song cache size</string>
     <string name="image_cache_max_size">Maximum artwork cache size</string>
     <string name="max_queues_description">How many queues to keep. The oldest goes when you pass this.</string>
-    <string name="enable_proxy_description">Send YouTube Music requests and streams through another server first. Pictures, lyrics and the other services the app uses still connect directly. Leave this off unless you know you need it.</string>
+    <string name="enable_proxy_description">Send ReVibe requests and streams through another server first. Pictures, lyrics and the other services the app uses still connect directly. Leave this off unless you know you need it.</string>
     <string name="show_liked_and_downloaded_playlist_description">Show Liked songs and Downloaded songs as playlists in your library.</string>
 
     <!-- Descriptions for rows whose titles alone did not say what they do -->
     <string name="pause_listen_history_description">Stop adding songs to your history. Nothing already in it is removed.</string>
-    <string name="pause_remote_listen_history_description">Stop telling YouTube Music what you play. Your history in the app carries on.</string>
+    <string name="pause_remote_listen_history_description">Stop telling ReVibe what you play. Your history in the app carries on.</string>
     <string name="clear_listen_history_description">Delete everything the app has recorded about what you have played.</string>
     <string name="pause_search_history_description">Stop saving what you search for.</string>
     <string name="clear_search_history_description">Delete every search the app has saved.</string>
-    <string name="sync_params_description">\"Read write\" lets the app change your YouTube Music likes, library and playlists. \"Overwrite\" removes from this phone anything that isn\'t in your account.</string>
+    <string name="sync_params_description">\"Read write\" lets the app change your ReVibe likes, library and playlists. \"Overwrite\" removes from this phone anything that isn\'t in your account.</string>
     <string name="enable_lrclib_description">Look for lyrics on LRCLIB, a free community lyrics database.</string>
     <string name="enable_kugou_description">Look for lyrics on KuGou. Its collection is large, and strongest for Chinese music.</string>
     <string name="audio_normalization_description">Evens out the volume so no song is suddenly much louder.</string>
@@ -125,7 +125,7 @@
     <string name="enable_dynamic_theme_description">Take the app\'s colours from your wallpaper.</string>
     <string name="pure_black_description">True black instead of dark grey. On OLED screens it saves a little battery.</string>
     <string name="min_playback_duration_short">How much of a song has to play to count as a play. History still lists everything you hear.</string>
-    <string name="throttle_banner_title">YouTube has paused this connection</string>
+    <string name="throttle_banner_title">ReVibe has paused this connection</string>
     <plurals name="throttle_banner_body">
         <item quantity="one">Recommendations, downloads and sync are on hold for about a minute. Songs you tap still try to play.</item>
         <item quantity="other">Recommendations, downloads and sync are on hold for about %1$d minutes. Songs you tap still try to play.</item>
@@ -155,12 +155,12 @@
     <string name="playlist_empty_hint">Search above to add your first song.</string>
     <string name="playlist_empty_no_results">Nothing found for that.</string>
     <string name="playlist_empty_done">Done</string>
-    <string name="youtube_picks">YouTube Music picks</string>
+    <string name="youtube_picks">ReVibe picks</string>
     <string name="recognition_listening">Listening</string>
     <string name="recognition_identifying">Working out what that is</string>
     <string name="recognition_found">Here is what it heard</string>
     <string name="recognition_pick_version">Pick the version to add. Searching by name can turn up live takes and covers.</string>
-    <string name="recognition_not_on_youtube">Nothing on YouTube matched that name.</string>
+    <string name="recognition_not_on_youtube">Nothing on ReVibe matched that name.</string>
     <string name="recognition_no_match">Shazam did not recognise that.</string>
     <string name="recognition_heard_nothing">The microphone heard nothing. Try holding the phone closer to the speaker.</string>
     <string name="recognition_failed">That did not work. Check your connection and try again.</string>
@@ -245,10 +245,10 @@
     <string name="recommendations_summary_too_early_choice">Too early to tell which way it is going since you changed what Quick picks leans toward.</string>
     <string name="context_chips_info">The first chip is your usual row. The others steer it until you switch back: \"Discover\" to new songs, \"Favourites\" to ones you liked, \"Focus\", \"Chill\" and \"Party\" to what you play in that mood. The last chip works with any of them.</string>
     <string name="share_link_kind_title">Links you share</string>
-    <string name="share_link_youtube_music">YouTube Music link</string>
+    <string name="share_link_youtube_music">ReVibe link</string>
     <string name="share_link_page">A page for any music app</string>
     <string name="share_link_ask">Ask each time</string>
     <string name="share_link_choice_title">Which link?</string>
-    <string name="share_link_youtube_music_description">Opens in YouTube Music or in REVIBE</string>
+    <string name="share_link_youtube_music_description">Opens in ReVibe or in REVIBE</string>
     <string name="share_link_page_description">They pick their own app: Spotify, Apple Music, Deezer and others</string>
 </resources>

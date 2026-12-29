@@ -28,4 +28,108 @@
     <string name="revibe_animations_reduce_description">Reduzir significativamente os movimentos, mantendo apenas os feedbacks essenciais.</string>
     <string name="revibe_animations_replay_title">Rever boas-vindas</string>
     <string name="revibe_animations_replay_description">Mostrar novamente a apresentação de primeira abertura.</string>
+
+    <!-- Home identity -->
+    <string name="revibe_tagline">MUSIC, RECONNECTED</string>
+    <string name="revibe_home_line">Sua música, do seu jeito.</string>
+    <string name="revibe_greeting_morning">Bom dia.</string>
+    <string name="revibe_greeting_afternoon">Boa tarde.</string>
+    <string name="revibe_greeting_evening">Boa noite.</string>
+    <string name="revibe_greeting_night">Ainda acordado?</string>
+    <string name="revibe_edition_badge">EDIÇÃO REVIBE</string>
+    <string name="revibe_season_badge">EDIÇÃO DE NATAL</string>
+
+    <!-- ReVibe Charts -->
+    <string name="revibe_charts">ReVibe Charts</string>
+    <string name="revibe_charts_scope_local">Seu ReVibe</string>
+    <string name="revibe_charts_scope_national">TOP Nacional</string>
+    <string name="revibe_charts_scope_global">TOP Global</string>
+    <string name="revibe_charts_range_today">Hoje</string>
+    <string name="revibe_charts_range_week">7 dias</string>
+    <string name="revibe_charts_range_month">30 dias</string>
+    <string name="revibe_charts_empty">Nenhuma reprodução válida neste período. O ranking aparece quando você ouvir músicas.</string>
+    <string name="revibe_charts_aggregated_empty">Este ranking reúne reproduções de todos os aparelhos ReVibe. Este build não possui um serviço de agregação anônima entre usuários, então não há números para mostrar. Nenhum dado externo ou inventado é exibido aqui.</string>
+    <string name="revibe_charts_see_local">Ver meu ranking local</string>
+    <string name="revibe_charts_new">NOVO</string>
+    <string name="revibe_charts_plays">%1$d reproduções</string>
+    <string name="revibe_charts_up">+%1$d</string>
+    <string name="revibe_charts_down">−%1$d</string>
+    <string name="revibe_charts_local_note"> ranking usa apenas reproduções contabilizadas neste aparelho.</string>
+
+    <!-- Identity and performance settings -->
+    <string name="revibe_appearance_personalization">Aparência e personalização</string>
+    <string name="revibe_identity">Identidade do ReVibe</string>
+    <string name="revibe_accent_title">Cor principal</string>
+    <string name="revibe_accent_summary">A cor escolhida é aplicada em botões, ícones, indicadores e controles sem reiniciar.</string>
+    <string name="revibe_accent_orange">Laranja ReVibe</string>
+    <string name="revibe_accent_blue">Azul</string>
+    <string name="revibe_accent_green">Verde</string>
+    <string name="revibe_accent_red">Vermelho</string>
+    <string name="revibe_accent_pink">Rosa</string>
+    <string name="revibe_accent_cyan">Ciano</string>
+    <string name="revibe_accent_yellow">Amarelo</string>
+    <string name="revibe_accent_mono">Monocromático</string>
+    <string name="revibe_logo_title">Logotipo</string>
+    <string name="revibe_logo_summary">Escolha uma das versões oficiais da marca ReVibe.</string>
+    <string name="revibe_logo_wordmark">Original</string>
+    <string name="revibe_logo_minimal">Minimalista</string>
+    <string name="revibe_logo_monochrome">Monocromática</string>
+    <string name="revibe_logo_holiday">Natal</string>
+    <string name="revibe_app_name_title">Nome do aplicativo</string>
+    <string name="revibe_app_name_summary">Nome usado dentro do ReVibe. O nome do ícone na tela inicial é definido pelo sistema e não pode mudar em tempo de execução; pacote, identificador e assinatura não são alterados.</string>
+    <string name="revibe_christmas_title">Edição de Natal</string>
+    <string name="revibe_christmas_summary">Detalhes sazonais discretos na identidade e na tela inicial.</string>
+    <string name="revibe_christmas_off">Desativada</string>
+    <string name="revibe_christmas_on">Ativada</string>
+    <string name="revibe_christmas_auto">Automática (de 1º/12 a 6/1)</string>
+    <string name="revibe_performance_group">Desempenho</string>
+    <string name="revibe_performance_title">Modo de desempenho</string>
+    <string name="revibe_performance_summary">Reduz cache de imagens, neve, animações decorativas e extração de cores em aparelhos limitados.</string>
+    <string name="revibe_performance_balanced">Equilibrado</string>
+    <string name="revibe_performance_saver">Economia</string>
+
+    <!-- ReVibe Control: official notifications and releases -->
+    <string name="revibe_control_channel">ReVibe Control</string>
+    <string name="revibe_control_title">ReVibe Control</string>
+    <string name="revibe_control_enable">Notificações do ReVibe Control</string>
+    <string name="revibe_control_refresh">Atualizar agora</string>
+    <string name="revibe_control_notifications_title">Central de notificações</string>
+    <string name="revibe_control_empty_notifications">Nenhuma notificação publicada.</string>
+    <string name="revibe_control_updates_title">Atualizações oficiais</string>
+    <string name="revibe_control_empty_releases">Nenhuma versão publicada.</string>
+    <string name="revibe_control_latest">Versão mais recente</string>
+    <string name="revibe_control_mandatory">Obrigatória</string>
+    <string name="revibe_control_download">Baixar e verificar</string>
+    <string name="revibe_control_verifying">Verificando…</string>
+    <string name="revibe_control_install">Instalar</string>
+    <string name="revibe_control_digest_missing">Sem SHA-256 publicado: instalação bloqueada.</string>
+    <string name="revibe_control_digest_mismatch">SHA-256 não confere: instalação bloqueada.</string>
+    <string name="revibe_control_signature_mismatch">Assinatura diferente da instalada: instalação bloqueada.</string>
+    <string name="revibe_control_package_mismatch">Pacote diferente: instalação bloqueada.</string>
+    <string name="revibe_control_downgrade">Versão mais antiga que a instalada: instalação bloqueada.</string>
+    <string name="revibe_control_download_failed">Não foi possível baixar o APK.</string>
+    <string name="revibe_control_error">Não foi possível consultar o ReVibe Control: %1$s</string>
+    <string name="revibe_control_notes">Notas da versão</string>
+    <string name="revibe_control_search_words">revibe control, notificações, atualizações, versão</string>
+
+    <!-- Legal acceptance: shown before login, setup and playback -->
+    <string name="legal_title">Termos de Uso e Privacidade</string>
+    <string name="legal_terms_tab">Termos de Uso</string>
+    <string name="legal_privacy_tab">Política de Privacidade</string>
+    <string name="legal_accept">Li e aceito os Termos de Uso e a Política de Privacidade do ReVibe Music.</string>
+    <string name="legal_continue">Continuar</string>
+    <string name="legal_decline">Não concordo</string>
+    <string name="legal_decline_title">Acesso não liberado</string>
+    <string name="legal_decline_body">Você não concordou com os Termos de Uso e a Política de Privacidade. Para usar o ReVibe Music, aceite os dois documentos. Se não deseja utilizar o aplicativo, apague o ReVibe do seu dispositivo.</string>
+    <string name="legal_back">Voltar aos documentos</string>
+
+    <!-- Account deletion -->
+    <string name="revibe_delete_account">Apagar conta</string>
+    <string name="revibe_delete_account_body">Isto é permanente: a conta, os dados de login, o histórico de notificações e o token de notificações salvos neste aparelho serão removidos. Deseja continuar?</string>
+    <string name="revibe_delete_account_confirm">Apagar minha conta</string>
+    <string name="revibe_delete_account_cancel">Cancelar</string>
+    <string name="revibe_delete_account_done">Conta e dados locais apagados.</string>
+    <string name="revibe_delete_account_failed">Não foi possível apagar todos os dados. Tente novamente.</string>
+    <string name="revibe_delete_account_search_words">apagar conta, excluir conta, privacidade, dados</string>
+    <string name="revibe_catalog_original">Catálogo original ReVibe</string>
 </resources>

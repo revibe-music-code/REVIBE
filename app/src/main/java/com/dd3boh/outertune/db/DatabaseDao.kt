@@ -52,6 +52,24 @@ interface DatabaseDao : SongsDao, AlbumsDao, ArtistsDao, PlaylistsDao, QueueDao,
     @Query(RecommendationSql.QUICK_PICKS)
     fun quickPicks(now: Long = System.currentTimeMillis()): Flow<List<Song>>
 
+    /**
+     * ReVibe Charts: counted plays per song inside a window, most played first.
+     *
+     * Reads only, and LIMIT-bounded, so the chart cannot turn into a scan of the whole event log
+     * for every reader. The two calls (this window and the one before) are what movement and new
+     * entries are computed from.
+     */
+    @Query(ChartSql.PLAYS_IN_WINDOW)
+    fun chartPlays(from: Long, to: Long, limit: Int): Flow<List<ChartPlay>>
+
+    @Query(ChartSql.PLAYS_BEFORE_WINDOW)
+    fun chartPlaysInRange(from: Long, to: Long): Flow<List<ChartPlay>>
+
+    /** The songs named by a chart, with their artists and album, in one transaction. */
+    @Transaction
+    @Query("SELECT * FROM song WHERE id IN (:songIds)")
+    fun chartSongs(songIds: List<String>): Flow<List<Song>>
+
     @Query("SELECT * FROM format WHERE id = :id")
     fun format(id: String?): Flow<FormatEntity?>
 
