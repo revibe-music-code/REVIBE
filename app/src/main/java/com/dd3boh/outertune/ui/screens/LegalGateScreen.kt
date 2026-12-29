@@ -45,8 +45,12 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.dd3boh.outertune.R
 
-/** Bump when either legal document changes so everyone has to accept the new version. */
-const val LEGAL_VERSION = 1
+/**
+ * Bump when either legal document changes so everyone has to accept the new version.
+ * 2 (2.0): HYO presented as the developer, red-brand reissue, and the acceptance is now
+ * recorded with an epoch-ms timestamp (LegalAcceptedAtKey) besides the version.
+ */
+const val LEGAL_VERSION = 2
 
 /** The shared legal text is Markdown; the gate shows it as plain, readable Android text. */
 private fun String.asLegalText(): String = lineSequence().joinToString("\n") { line ->

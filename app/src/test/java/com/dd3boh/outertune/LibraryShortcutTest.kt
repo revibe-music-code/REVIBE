@@ -22,10 +22,12 @@ import org.junit.Test
 class LibraryShortcutTest {
 
     @Test
-    fun `with the default bar, Songs has its tab and the others open Library on their filter`() {
-        // Home, Songs, Folders and Library.
+    fun `with the 2_0 default bar, shortcuts open Library on their filter`() {
+        // Home, Search, Library (2.0 default "HEM"): no Songs/Albums/Playlists tabs of their
+        // own, so every library shortcut lands on Library with its filter preselected.
         val bar = Screens.getScreens(DEFAULT_ENABLED_TABS)
-        assertEquals(LibraryShortcut(Screens.Songs, null), libraryShortcut(MainActivity.ACTION_SONGS, bar))
+        assertEquals(listOf(Screens.Home, Screens.Search, Screens.Library), bar)
+        assertEquals(LibraryShortcut(Screens.Library, LibraryFilter.SONGS), libraryShortcut(MainActivity.ACTION_SONGS, bar))
         assertEquals(LibraryShortcut(Screens.Library, LibraryFilter.ALBUMS), libraryShortcut(MainActivity.ACTION_ALBUMS, bar))
         assertEquals(LibraryShortcut(Screens.Library, LibraryFilter.PLAYLISTS), libraryShortcut(MainActivity.ACTION_PLAYLISTS, bar))
     }

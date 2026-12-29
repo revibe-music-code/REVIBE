@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Documentação — ReVibe Music</title>
+<meta name="description" content="Instalação, guia de uso, requisitos e solução de problemas do ReVibe Music 2.0.">
+<link rel="icon" href="assets/revibe-mark.svg">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="nav">
+    <a class="brand" href="index.html"><img src="assets/revibe-mark.svg" alt="ReVibe">REVIBE <span class="ver">2.0</span></a>
+    <nav class="links">
+      <a href="index.html">Início</a>
+      <a href="index.html#recursos">Recursos</a>
+      <a href="downloads.html">Downloads</a>
+      <a class="active" href="documentacao.html">Documentação</a>
+      <a href="https://github.com/revibe-music-code/REVIBE">Código-fonte</a>
+      <a href="sobre.html">Sobre</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <h1>Documentação</h1>
+
+  <section>
+    <h2>Requisitos mínimos</h2>
+    <ul>
+      <li>Android 7.0 (API 24) ou superior;</li>
+      <li>cerca de 80 MB livres para o APK, mais o espaço das músicas baixadas e do cache;</li>
+      <li>internet para streaming, letras online e login (opcional); músicas locais funcionam offline.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Guia de instalação</h2>
+    <ol>
+      <li>Baixe o APK na página de <a href="downloads.html">Downloads</a> e confira o SHA-256.</li>
+      <li>Abra o arquivo e permita a instalação para esta fonte, se o Android pedir (o sistema sempre mostra a confirmação dele).</li>
+      <li>Na primeira abertura: assista (ou pule) à introdução, escolha idioma e tema, leia e aceite os Termos de Uso e a Política de Privacidade.</li>
+      <li>Entre com sua conta de música (opcional) ou apenas ative a biblioteca local nas permissões pedidas.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Guia de utilização</h2>
+    <details><summary>Onde ficam minhas músicas do aparelho?</summary><p>Em <strong>Biblioteca</strong> (aba inferior) e na aba Músicas/Pastas quando você ativa a biblioteca local. A varredura inicial acontece na configuração; dá para reescanear nas configurações de biblioteca local.</p></details>
+    <details><summary>Como funcionam as letras?</summary><p>O ReVibe busca a letra sincronizada em provedores ordenáveis (Better Lyrics, legendas do YouTube, LRCLIB, KuGou e YouTube Music) e toca o karaokê palavra por palavra. Dá para ajustar o atraso por música e reordenar ou desativar provedores em Configurações → Letras. Arquivos <code>.lrc</code> ao lado do áudio local também são lidos.</p></details>
+    <details><summary>Como baixo para ouvir offline?</summary><p>No menu de uma música/playlist, escolha baixar. Os downloads ficam na playlist “Baixados”. A qualidade segue a configuração de áudio em Configurações → Player e áudio.</p></details>
+    <details><summary>O que acontece com meu histórico?</summary><p>Plays, pulos e curtidas ficam no aparelho e alimentam as recomendações locais. Nada disso sai do dispositivo, exceto o que você mesmo enviar (compartilhar, backup, Last.fm se ativar).</p></details>
+    <details><summary>Como faço backup?</summary><p>Configurações → Backup e restauração: exporta biblioteca, configurações e fotos para um arquivo seu. Há backup automático agendado, se você ativar.</p></details>
+  </section>
+
+  <section>
+    <h2>Solução de problemas</h2>
+    <details><summary>Erro 403 ao tocar uma música</summary><p>É uma recusa transitória do serviço de origem (limite/bot-check). Troque de rede (Wi-Fi ↔ dados), aguarde alguns minutos ou reinicie o app. O ReVibe já rotaciona clientes e trata o problema internamente (ver <code>docs/403.md</code> no repositório).</p></details>
+    <details><summary>Não consigo entrar na conta</summary><p>Limpe o cookie nas configurações da conta e entre de novo; confira a conexão; desative VPN/proxy. Entrar é opcional — a biblioteca local funciona sem conta.</p></details>
+    <details><summary>As letras não aparecem</summary><p>Confira se há internet na primeira busca e se o provedor não está desativado. Para músicas locais, coloque um <code>.lrc</code> com o mesmo nome do arquivo de áudio.</p></details>
+    <details><summary>O consumo de bateria está alto</summary><p>Ative o modo Performance → Saver em Configurações, reduza animações e desligue o retomar automático ao abrir, se não usar.</p></details>
+  </section>
+
+  <section>
+    <h2>Atualizações</h2>
+    <p>O app verifica novas versões somente se você optar por isso (pergunta feita na configuração). Atualizações oficiais vêm apenas dos <a href="https://github.com/revibe-music-code/REVIBE/releases">Releases no GitHub</a>, assinadas com a mesma chave dos builds anteriores — nunca instale um “ReVibe” de outra fonte.</p>
+  </section>
+</main>
+<footer class="site">
+  <div class="inner">
+    <span>© 2026 HYO · ReVibe Music</span>
+    <a href="juridico.html">Termos e Privacidade</a>
+    <a href="downloads.html">Downloads</a>
+  </div>
+</footer>
+</body>
+</html>

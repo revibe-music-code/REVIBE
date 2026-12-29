@@ -96,6 +96,7 @@ import androidx.compose.foundation.layout.only
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
+import kotlin.math.roundToInt
 import androidx.compose.foundation.layout.systemBars
 import androidx.compose.foundation.layout.systemBarsIgnoringVisibility
 import androidx.compose.foundation.layout.width
@@ -122,6 +123,8 @@ import androidx.compose.material.icons.rounded.SkipPrevious
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBarDefaults
+import androidx.compose.material.icons.rounded.VolumeDown
+import androidx.compose.material.icons.rounded.VolumeUp
 import androidx.compose.material3.Slider
 import androidx.compose.material3.SliderDefaults
 import androidx.compose.material3.Text
@@ -133,6 +136,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -1533,6 +1537,52 @@ fun BottomSheetPlayer(
                         color = onBackgroundColor,
                         below = controlSizes.gapAboveTransport,
                     )
+
+                    // 2.0: on-screen volume (STREAM_MUSIC). Until now the player screen only
+                    // had the hardware keys (and the cast slider); this drives the same stream.
+                    val audioManager = remember(context) {
+                        context.getSystemService(android.content.Context.AUDIO_SERVICE) as android.media.AudioManager
+                    }
+                    var volumeLevel by remember {
+                        val max = audioManager.getStreamMaxVolume(android.media.AudioManager.STREAM_MUSIC).coerceAtLeast(1)
+                        mutableFloatStateOf(
+                            audioManager.getStreamVolume(android.media.AudioManager.STREAM_MUSIC).toFloat() / max
+                        )
+                    }
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = hPadding),
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.VolumeDown,
+                            contentDescription = stringResource(R.string.revibe_volume),
+                            tint = onBackgroundColor,
+                            modifier = Modifier.size(20.dp),
+                        )
+                        Slider(
+                            value = volumeLevel,
+                            onValueChange = { value ->
+                                volumeLevel = value
+                                val max = audioManager.getStreamMaxVolume(android.media.AudioManager.STREAM_MUSIC).coerceAtLeast(1)
+                                audioManager.setStreamVolume(
+                                    android.media.AudioManager.STREAM_MUSIC,
+                                    (value * max).roundToInt().coerceIn(0, max),
+                                    0,
+                                )
+                            },
+                            modifier = Modifier
+                                .weight(1f)
+                                .padding(horizontal = 8.dp),
+                        )
+                        Icon(
+                            imageVector = Icons.Rounded.VolumeUp,
+                            contentDescription = null,
+                            tint = onBackgroundColor,
+                            modifier = Modifier.size(20.dp),
+                        )
+                    }
 
                     Row(
                         verticalAlignment = Alignment.CenterVertically,

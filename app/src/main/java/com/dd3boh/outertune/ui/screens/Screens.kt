@@ -18,6 +18,7 @@ import androidx.compose.material.icons.rounded.Home
 import androidx.compose.material.icons.rounded.LibraryMusic
 import androidx.compose.material.icons.rounded.MusicNote
 import androidx.compose.material.icons.rounded.Person
+import androidx.compose.material.icons.rounded.Search
 import androidx.compose.runtime.Immutable
 import androidx.compose.ui.graphics.vector.ImageVector
 import com.dd3boh.outertune.R
@@ -35,6 +36,9 @@ sealed class Screens(
     data object Albums : Screens(R.string.albums, Icons.Rounded.Album, "albums")
     data object Playlists : Screens(R.string.playlists, Icons.AutoMirrored.Rounded.QueueMusic, "playlists")
     data object Library : Screens(R.string.library, Icons.Rounded.LibraryMusic, "library")
+
+    /** 2.0: Search joins the bar (default "HEM"). The route already exists in the nav graph. */
+    data object Search : Screens(R.string.search, Icons.Rounded.Search, "search")
 
     enum class LibraryFilter {
         ALL, ALBUMS, ARTISTS, PLAYLISTS, SONGS, FOLDERS, CACHED
@@ -54,10 +58,11 @@ sealed class Screens(
          * L: Playlists
          * M: Library
          *
+         * E: Search (2.0 — now a bar tab)
+         *
          * Not/won't implement
-         * P: Player
+         * P: Player (the persistent mini-player is the way in, not a tab)
          * Q: Queue
-         * E: Search
          */
         val screenPairs = listOf(
             Home to 'H',
@@ -66,7 +71,8 @@ sealed class Screens(
             Artists to 'A',
             Albums to 'B',
             Playlists to 'L',
-            Library to 'M'
+            Library to 'M',
+            Search to 'E'
         )
 
         fun getAllScreens() = screenPairs.map { it.first }

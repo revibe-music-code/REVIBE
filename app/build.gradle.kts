@@ -51,8 +51,8 @@ android {
         applicationId = "app.revibe.music"
         minSdk = 24
         targetSdk = 36
-        versionCode = 104
-        versionName = "0.12.12"
+        versionCode = 200
+        versionName = "2.0.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         // Obfuscated, not encrypted, and the difference matters. Anything the app can read, so

@@ -70,6 +70,14 @@ val RevibeWelcomeSeenKey = booleanPreferencesKey("revibeWelcomeSeen")
  * sees the terms and the privacy policy again, before login, setup or playback.
  */
 val LegalAcceptedVersionKey = intPreferencesKey("revibeLegalAcceptedVersion")
+/** When (epoch ms) the current legal version was accepted. 0 = never recorded (pre-2.0 installs). */
+val LegalAcceptedAtKey = longPreferencesKey("revibeLegalAcceptedAtMs")
+/** The official intro video has been shown. Replay from About asks again via [IntroReplayRequestKey]. */
+val RevibeIntroSeenKey = booleanPreferencesKey("revibeIntroSeen")
+/** Epoch ms of the last "watch the intro again" request from About; 0 = no pending replay. */
+val IntroReplayRequestKey = longPreferencesKey("revibeIntroReplayRequestMs")
+/** App language chosen on first-run (BCP-47 tag: pt-BR, en, es). Empty = follow the system. */
+val AppLocaleKey = stringPreferencesKey("revibeAppLocale")
 val ShowLikedAndDownloadedPlaylist = booleanPreferencesKey("showLikedAndDownloadedPlaylist")
 /** What Home, search, artist pages and radio leave out (ContentFilter). Both off by default. */
 val HideExplicitKey = booleanPreferencesKey("hideExplicit")

@@ -291,6 +291,16 @@ fun HomeScreen(
     val homePage by viewModel.homePage.collectAsState()
     val explorePage by viewModel.explorePage.collectAsState()
 
+    // 2.0: podcast episodes the source actually returned in the home feed, detected by
+    // MUSIC_VIDEO_TYPE_PODCAST_EPISODE (SongItem.isPodcastEpisode). No episodes, no shelf:
+    // nothing is presented as a podcast that the source did not label as one.
+    val podcastEpisodes = remember(homePage) {
+        homePage?.sections.orEmpty()
+            .flatMap { it.items }
+            .filterIsInstance<SongItem>()
+            .filter { it.isPodcastEpisode }
+    }
+
     val selectedChip by viewModel.selectedChip.collectAsState()
 
     val allLocalItems by viewModel.allLocalItems.collectAsState()
@@ -1358,6 +1368,46 @@ fun HomeScreen(
                                     .padding(6.dp)
                                     .width(180.dp)
                             )
+                        }
+                    }
+                }
+            }
+
+            // 2.0: new-release albums. HomeViewModel already fetched and filtered them
+            // (explorePage.newReleaseAlbums); they simply were never rendered.
+            explorePage?.newReleaseAlbums?.takeIf { it.isNotEmpty() }?.let { albums ->
+                item(key = "new_releases_title", contentType = HOME_TITLE) {
+                    NavigationTitle(
+                        title = stringResource(R.string.new_release_albums),
+                        modifier = Modifier.animateItem()
+                    )
+                }
+                item(key = "new_releases_row", contentType = "new_releases") {
+                    LazyRow(
+                        contentPadding = PaddingValues(6.dp),
+                        modifier = Modifier.animateItem()
+                    ) {
+                        items(albums, key = { it.id }) { album ->
+                            ytGridItem(album)
+                        }
+                    }
+                }
+            }
+
+            if (podcastEpisodes.isNotEmpty()) {
+                item(key = "podcasts_title", contentType = HOME_TITLE) {
+                    NavigationTitle(
+                        title = stringResource(R.string.revibe_home_podcasts),
+                        modifier = Modifier.animateItem()
+                    )
+                }
+                item(key = "podcasts_row", contentType = "podcasts") {
+                    LazyRow(
+                        contentPadding = PaddingValues(6.dp),
+                        modifier = Modifier.animateItem()
+                    ) {
+                        items(podcastEpisodes, key = { it.id }) { episode ->
+                            ytGridItem(episode)
                         }
                     }
                 }

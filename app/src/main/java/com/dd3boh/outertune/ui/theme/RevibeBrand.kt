@@ -39,9 +39,9 @@ data class RevibeRamp(
  * Nothing here is persisted on its own.
  */
 object RevibeBrand {
-    var accent: RevibeAccent by mutableStateOf(RevibeAccent.ORANGE)
+    var accent: RevibeAccent by mutableStateOf(RevibeAccent.RED)
         private set
-    var ramp: RevibeRamp by mutableStateOf(RevibeAccent.ORANGE.ramp())
+    var ramp: RevibeRamp by mutableStateOf(RevibeAccent.RED.ramp())
         private set
     var logo: RevibeLogoStyle by mutableStateOf(RevibeLogoStyle.WORDMARK)
         private set
@@ -122,10 +122,10 @@ fun RevibeAccent.ramp(): RevibeRamp = when (this) {
         ink = Color(0xFF04180C),
     )
     RevibeAccent.RED -> RevibeRamp(
-        accent = Color(0xFFFF6B6B),
-        bright = Color(0xFFFFA3A3),
-        deep = Color(0xFFC33A3A),
-        ink = Color(0xFF200707),
+        accent = Color(0xFFFF2E2E),
+        bright = Color(0xFFFF8A80),
+        deep = Color(0xFFB71C1C),
+        ink = Color(0xFF1A0505),
     )
     RevibeAccent.PINK -> RevibeRamp(
         accent = Color(0xFFFF7AB8),

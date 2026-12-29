@@ -2,9 +2,16 @@
 
 **Feel the music again.**
 
+> **ReVibe Music 2.0 — um produto da HYO.** Versão `2.0.0` (versionCode 200), branch
+> `revibe/2.0`: vermelho como cor padrão, vídeo oficial de introdução na primeira abertura,
+> escolha de idioma/tema no setup, aceite legal com versão + data/hora, barra padrão
+> Início · Pesquisar · Biblioteca, site oficial em `website/` (GitHub Pages) e APK release
+> assinado com a chave oficial. Arquitetura, o que entrou e o que ainda falta estão em
+> [docs/REVIBE-2.0.md](docs/REVIBE-2.0.md).
+
 [![License: GPL-3.0-only](https://img.shields.io/badge/License-GPL--3.0--only-blue.svg)](https://github.com/revibe-music-code/REVIBE/blob/main/LICENSE)
 
-REVIBE é um aplicativo Android **independente e derivado**, reconstruído sobre a base Kotlin/Jetpack Compose do [InterTune](https://github.com/ItzSkyeYT/InterTune), que por sua vez deriva de [InnerTune](https://github.com/z-huang/InnerTune) e [OuterTune](https://github.com/OuterTune/OuterTune). A proposta é oferecer uma experiência de biblioteca musical local e online com identidade própria — tema escuro preto/grafite, violeta/lilás, superfícies *Liquid Glass*, animações centralizadas e uma apresentação de primeira abertura — preservando a arquitetura e os recursos do trabalho original.
+REVIBE é um aplicativo Android **independente e derivado**, reconstruído sobre a base Kotlin/Jetpack Compose do [InterTune](https://github.com/ItzSkyeYT/InterTune), que por sua vez deriva de [InnerTune](https://github.com/z-huang/InnerTune) e [OuterTune](https://github.com/OuterTune/OuterTune). A proposta é oferecer uma experiência de biblioteca musical local e online com identidade própria — vermelho como cor de destaque sobre preto/grafite (tema escuro) e branco/cinza (tema claro), superfícies *Liquid Glass*, animações centralizadas e uma apresentação de primeira abertura — preservando a arquitetura e os recursos do trabalho original.
 
 REVIBE não é InterTune, InnerTune nem OuterTune, não é afiliado a eles e não é distribuído ou suportado por seus mantenedores. Os nomes e marcas originais pertencem aos respectivos titulares e são citados apenas como atribuição.
 

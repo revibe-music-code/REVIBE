@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="revibe_intro_skip">Saltar la introducción</string>
+    <string name="revibe_intro_replay">Ver el video de introducción</string>
+    <string name="revibe_developer_hyo">Desarrollado por HYO</string>
+    <string name="revibe_legal_accepted_info">Términos aceptados el %1$s · versión %2$d</string>
+    <string name="revibe_setup_language_theme_title">Idioma y tema</string>
+    <string name="revibe_setup_language_theme_body">Elige el idioma y la apariencia. Puedes cambiarlo luego en Ajustes.</string>
+    <string name="revibe_setup_language">Idioma</string>
+    <string name="revibe_setup_theme">Apariencia</string>
+    <string name="revibe_theme_dark">Oscuro</string>
+    <string name="revibe_theme_light">Claro</string>
+    <string name="revibe_theme_system">Sistema</string>
+    <string name="revibe_home_podcasts">Podcasts para ti</string>
+    <string name="revibe_volume">Volumen</string>
+    <string name="new_revibe20_intro_title">Video de introducción oficial</string>
+    <string name="new_revibe20_intro_body">En la primera apertura, ReVibe aparece en video por unos segundos. Puedes verlo de nuevo en Acerca de → Ver el video de introducción.</string>
+    <string name="new_revibe20_bar_title">Inicio, Buscar y Biblioteca</string>
+    <string name="new_revibe20_bar_body">La barra predeterminada de la 2.0 es Inicio, Buscar y Biblioteca. El reproductor sigue a un toque en la mini-barra justo debajo.</string>
+    <string name="new_revibe20_setup_title">Idioma y tema desde el principio</string>
+    <string name="new_revibe20_setup_body">Elige el idioma (portugués, inglés o español) y la apariencia oscura, clara o del sistema ya en la configuración inicial.</string>
+</resources>

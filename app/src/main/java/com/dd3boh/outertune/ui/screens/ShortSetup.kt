@@ -140,6 +140,9 @@ import com.dd3boh.outertune.LocalPollChecker
 import com.dd3boh.outertune.LocalUpdateChecker
 import com.dd3boh.outertune.R
 import com.dd3boh.outertune.constants.AccountNameKey
+import com.dd3boh.outertune.constants.AppLocaleKey
+import com.dd3boh.outertune.constants.DarkMode
+import com.dd3boh.outertune.constants.DarkModeKey
 import com.dd3boh.outertune.constants.InnerTubeCookieKey
 import com.dd3boh.outertune.constants.OOBE_VERSION
 import com.dd3boh.outertune.constants.OobeStatusKey
@@ -151,6 +154,8 @@ import com.dd3boh.outertune.utils.InstallSource
 import com.dd3boh.outertune.utils.dataStore
 import com.dd3boh.outertune.utils.installSource
 import com.dd3boh.outertune.utils.lastFmQuestionAskable
+import com.dd3boh.outertune.utils.RevibeLocale
+import com.dd3boh.outertune.utils.rememberEnumPreference
 import com.dd3boh.outertune.utils.rememberPreference
 import com.dd3boh.outertune.viewmodels.BackupRestoreViewModel
 import com.zionhuang.innertube.utils.parseCookieString
@@ -162,9 +167,13 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
 
 // The pages, numbered as OobeStatusKey stores them while setup is open.
+// 2.0 inserts PAGE_APPEARANCE (language + theme) after the welcome page: both are asked
+// before anything else needs an answer, and the language choice recreates the activity
+// onto this same page (the stored page survives the recreation).
 private const val PAGE_WELCOME = 0
-private const val PAGE_SIGN_IN = 1
-private const val PAGE_CHOICES = 2
+private const val PAGE_APPEARANCE = 1
+private const val PAGE_SIGN_IN = 2
+private const val PAGE_CHOICES = 3
 
 // How long a page has been up before its buttons do anything. See where it is read.
 private const val SETTLE_MS = 600L
@@ -424,6 +433,91 @@ fun ShortSetup(
                                     )
                                 }
                             },
+                        )
+
+                        PAGE_APPEARANCE -> SetupPage(
+                            beside = beside,
+                            scroll = scroll,
+                            centred = true,
+                            content = {
+                                // 2.0: language and theme are asked before sign-in, while there
+                                // is nothing else on screen. Language writes both the backup
+                                // preference (AppLocaleKey) and the synchronous mirror
+                                // RevibeLocale reads in attachBaseContext, then recreates the
+                                // activity onto this page with the new locale in force.
+                                val (appLocalePref, setAppLocalePref) = rememberPreference(AppLocaleKey, defaultValue = "")
+                                val (darkMode, setDarkMode) = rememberEnumPreference(DarkModeKey, defaultValue = DarkMode.ON)
+                                val currentTag = RevibeLocale.storedTag(context) ?: RevibeLocale.defaultTagFor()
+                                SetupHeading(
+                                    title = stringResource(R.string.revibe_setup_language_theme_title),
+                                    body = stringResource(R.string.revibe_setup_language_theme_body),
+                                )
+                                Spacer(Modifier.height(if (beside) 12.dp else 24.dp))
+                                Text(
+                                    stringResource(R.string.revibe_setup_language),
+                                    style = MaterialTheme.typography.titleMedium,
+                                )
+                                Spacer(Modifier.height(8.dp))
+                                listOf(
+                                    "pt-BR" to "Português (Brasil)",
+                                    "en" to "English",
+                                    "es" to "Español",
+                                ).forEach { (tag, label) ->
+                                    val selected = currentTag == tag
+                                    Row(
+                                        verticalAlignment = Alignment.CenterVertically,
+                                        modifier = Modifier
+                                            .fillMaxWidth()
+                                            .clip(RoundedCornerShape(16.dp))
+                                            .background(
+                                                if (selected) MaterialTheme.colorScheme.primaryContainer
+                                                else MaterialTheme.colorScheme.surface
+                                            )
+                                            .clickable {
+                                                if (live && !selected) {
+                                                    RevibeLocale.save(context, tag)
+                                                    setAppLocalePref(tag)
+                                                    (context as? android.app.Activity)?.recreate()
+                                                }
+                                            }
+                                            .padding(16.dp),
+                                    ) {
+                                        Text(label, modifier = Modifier.weight(1f))
+                                        if (selected) Icon(Icons.Rounded.Check, null)
+                                    }
+                                    Spacer(Modifier.height(8.dp))
+                                }
+                                Spacer(Modifier.height(16.dp))
+                                Text(
+                                    stringResource(R.string.revibe_setup_theme),
+                                    style = MaterialTheme.typography.titleMedium,
+                                )
+                                Spacer(Modifier.height(8.dp))
+                                listOf(
+                                    DarkMode.ON to stringResource(R.string.revibe_theme_dark),
+                                    DarkMode.OFF to stringResource(R.string.revibe_theme_light),
+                                    DarkMode.AUTO to stringResource(R.string.revibe_theme_system),
+                                ).forEach { (mode, label) ->
+                                    val selected = darkMode == mode
+                                    Row(
+                                        verticalAlignment = Alignment.CenterVertically,
+                                        modifier = Modifier
+                                            .fillMaxWidth()
+                                            .clip(RoundedCornerShape(16.dp))
+                                            .background(
+                                                if (selected) MaterialTheme.colorScheme.primaryContainer
+                                                else MaterialTheme.colorScheme.surface
+                                            )
+                                            .clickable { if (live) setDarkMode(mode) }
+                                            .padding(16.dp),
+                                    ) {
+                                        Text(label, modifier = Modifier.weight(1f))
+                                        if (selected) Icon(Icons.Rounded.Check, null)
+                                    }
+                                    Spacer(Modifier.height(8.dp))
+                                }
+                            },
+                            buttons = {},
                         )
 
                         PAGE_SIGN_IN -> SetupPage(

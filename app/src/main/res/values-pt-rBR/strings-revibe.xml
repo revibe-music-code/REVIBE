@@ -14,6 +14,25 @@
     <string name="legal_decline_title">Acesso não liberado</string>
     <string name="legal_decline_body">Você não concordou com os Termos de Uso e a Política de Privacidade. Para usar o ReVibe Music, aceite os dois documentos. Se não deseja utilizar o aplicativo, apague o ReVibe do seu dispositivo.</string>
     <string name="legal_back">Voltar aos documentos</string>
+    <string name="revibe_intro_skip">Pular introdução</string>
+    <string name="revibe_intro_replay">Assistir vídeo de introdução</string>
+    <string name="revibe_developer_hyo">Desenvolvido pela HYO</string>
+    <string name="revibe_legal_accepted_info">Termos aceitos em %1$s · versão %2$d</string>
+    <string name="revibe_setup_language_theme_title">Idioma e tema</string>
+    <string name="revibe_setup_language_theme_body">Escolha o idioma e a aparência. Dá para mudar depois em Configurações.</string>
+    <string name="revibe_setup_language">Idioma</string>
+    <string name="revibe_setup_theme">Aparência</string>
+    <string name="revibe_theme_dark">Escuro</string>
+    <string name="revibe_theme_light">Claro</string>
+    <string name="revibe_theme_system">Sistema</string>
+    <string name="revibe_home_podcasts">Podcasts para você</string>
+    <string name="revibe_volume">Volume</string>
+    <string name="new_revibe20_intro_title">Vídeo de introdução oficial</string>
+    <string name="new_revibe20_intro_body">Na primeira abertura, o ReVibe aparece em vídeo por alguns segundos. Dá para rever em Sobre → Assistir vídeo de introdução.</string>
+    <string name="new_revibe20_bar_title">Início, Pesquisar e Biblioteca</string>
+    <string name="new_revibe20_bar_body">A barra padrão da 2.0 é Início, Pesquisar e Biblioteca. O player continua a um toque na mini-barra logo abaixo dela.</string>
+    <string name="new_revibe20_setup_title">Idioma e tema logo no começo</string>
+    <string name="new_revibe20_setup_body">Escolha o idioma (Português, Inglês ou Espanhol) e a aparência escura, clara ou do sistema já na configuração inicial.</string>
 
     <string name="revibe_delete_account">Apagar conta</string>
     <string name="revibe_delete_account_body">Isto é permanente: a conta, os dados de login, o histórico de notificações e o token de notificações salvos neste aparelho serão removidos. Deseja continuar?</string>

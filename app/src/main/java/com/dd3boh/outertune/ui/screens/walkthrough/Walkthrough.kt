@@ -29,6 +29,8 @@ import androidx.compose.material.icons.rounded.Recommend
 import androidx.compose.material.icons.rounded.Lyrics
 import androidx.compose.material.icons.rounded.Share
 import androidx.compose.material.icons.rounded.Battery5Bar
+import androidx.compose.material.icons.rounded.Palette
+import androidx.compose.material.icons.rounded.PlayCircle
 import androidx.compose.material.icons.rounded.Search
 import androidx.compose.material.icons.rounded.PushPin
 import androidx.compose.material.icons.rounded.SurroundSound
@@ -359,6 +361,36 @@ val RECOGNITION_ICON get() = Icons.Rounded.GraphicEq
 
 /** Newest first: what somebody sees at the top is what they have never seen before. */
 val NEW_THINGS = listOf(
+    // 2.0.0's own (HYO): the official intro video, the Home/Search/Library bar and the
+    // setup page that now asks for language and theme. All three live outside Settings
+    // stops, so their cards say where they are instead of walking there.
+    NewThing(
+        id = "revibe20_intro",
+        release = "2.0.0",
+        sinceVersionCode = 200,
+        title = R.string.new_revibe20_intro_title,
+        body = R.string.new_revibe20_intro_body,
+        icon = Icons.Rounded.PlayCircle,
+        action = NewThingAction.NONE,
+    ),
+    NewThing(
+        id = "revibe20_bar",
+        release = "2.0.0",
+        sinceVersionCode = 200,
+        title = R.string.new_revibe20_bar_title,
+        body = R.string.new_revibe20_bar_body,
+        icon = Icons.Rounded.Search,
+        action = NewThingAction.NONE,
+    ),
+    NewThing(
+        id = "revibe20_setup",
+        release = "2.0.0",
+        sinceVersionCode = 200,
+        title = R.string.new_revibe20_setup_title,
+        body = R.string.new_revibe20_setup_body,
+        icon = Icons.Rounded.Palette,
+        action = NewThingAction.NONE,
+    ),
     // 0.12.8's own. Sending a report is shown where Report a problem is, in About, and the
     // backup's choice where backups are made. The lyrics' Save lives outside Settings, so its
     // card says where it is.

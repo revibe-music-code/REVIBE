@@ -294,7 +294,9 @@ enum class LyricsPosition {
     LEFT, CENTER, RIGHT
 }
 
-const val DEFAULT_ENABLED_TABS = "HSFM"
+// 2.0 default bar: Início (Home), Pesquisar (Search), Biblioteca (Library).
+// The player is not a tab: it stays reachable from the persistent mini-player.
+const val DEFAULT_ENABLED_TABS = "HEM"
 const val DEFAULT_ENABLED_FILTERS = "ARP"
 
 /*

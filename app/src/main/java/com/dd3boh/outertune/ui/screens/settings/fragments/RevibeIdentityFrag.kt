@@ -51,7 +51,7 @@ import com.dd3boh.outertune.utils.rememberPreference
  */
 @Composable
 fun RevibeIdentityFrag() {
-    val (accent, onAccentChange) = rememberEnumPreference(RevibeAccentKey, RevibeAccent.ORANGE)
+    val (accent, onAccentChange) = rememberEnumPreference(RevibeAccentKey, RevibeAccent.RED)
     val (logo, onLogoChange) = rememberEnumPreference(RevibeLogoKey, RevibeLogoStyle.WORDMARK)
     val (appName, onAppNameChange) = rememberPreference(RevibeAppNameKey, defaultValue = "REVIBE")
     val (christmas, onChristmasChange) = rememberEnumPreference(ChristmasModeKey, ChristmasMode.AUTO)

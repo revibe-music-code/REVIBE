@@ -40,6 +40,7 @@ import androidx.compose.material.icons.rounded.Email
 import androidx.compose.material.icons.rounded.Explore
 import androidx.compose.material.icons.rounded.Forum
 import androidx.compose.material.icons.rounded.Groups
+import androidx.compose.material.icons.rounded.PlayCircle
 import androidx.compose.material.icons.rounded.WavingHand
 import androidx.compose.material.icons.rounded.SettingsSuggest
 import androidx.compose.material.icons.rounded.Translate
@@ -76,6 +77,9 @@ import com.dd3boh.outertune.constants.Links
 import com.dd3boh.outertune.constants.ENABLE_FFMETADATAEX
 import com.dd3boh.outertune.constants.LYRIC_FETCH_TIMEOUT
 import com.dd3boh.outertune.constants.MAX_LM_SCANNER_JOBS
+import com.dd3boh.outertune.constants.IntroReplayRequestKey
+import com.dd3boh.outertune.constants.LegalAcceptedAtKey
+import com.dd3boh.outertune.constants.LegalAcceptedVersionKey
 import com.dd3boh.outertune.constants.OOBE_VERSION
 import com.dd3boh.outertune.constants.SNACKBAR_VERY_SHORT
 import com.dd3boh.outertune.ui.component.ColumnWithContentPadding
@@ -86,6 +90,9 @@ import com.dd3boh.outertune.ui.component.PreferenceEntry
 import com.dd3boh.outertune.ui.component.SettingsClickToReveal
 import com.dd3boh.outertune.ui.component.button.IconLabelButton
 import com.dd3boh.outertune.utils.installedFrom
+import com.dd3boh.outertune.utils.rememberPreference
+import java.text.DateFormat
+import java.util.Date
 import com.dd3boh.outertune.utils.scanners.FFmpegScanner
 import io.github.anilbeesetti.nextlib.media3ext.ffdecoder.FfmpegLibrary
 import androidx.compose.runtime.getValue
@@ -112,6 +119,11 @@ fun AboutScreen(
     scrollBehavior: TopAppBarScrollBehavior,
 ) {
     val context = LocalContext.current
+    // 2.0: when the current legal version was accepted, and the intro-video replay request
+    // MainActivity consumes (timestamp != 0 asks for the video, then clears it).
+    val (legalAcceptedVersion) = rememberPreference(LegalAcceptedVersionKey, defaultValue = 0)
+    val (legalAcceptedAt) = rememberPreference(LegalAcceptedAtKey, defaultValue = 0L)
+    val (_, setIntroReplayRequest) = rememberPreference(IntroReplayRequestKey, defaultValue = 0L)
     val clipboardManager = LocalClipboard.current
     val uriHandler = LocalUriHandler.current
     var reportingProblem by rememberSaveable { mutableStateOf(false) }
@@ -230,6 +242,27 @@ fun AboutScreen(
             }
         }
 
+        Text(
+            text = stringResource(R.string.revibe_developer_hyo),
+            style = RevibeTypography.labelMedium,
+            color = RevibeTokens.AccentBright,
+            letterSpacing = 1.2.sp,
+            modifier = Modifier.padding(top = 6.dp),
+        )
+
+        if (legalAcceptedAt > 0L) {
+            val whenText = remember(legalAcceptedAt) {
+                DateFormat.getDateTimeInstance(DateFormat.MEDIUM, DateFormat.SHORT)
+                    .format(Date(legalAcceptedAt))
+            }
+            Text(
+                text = stringResource(R.string.revibe_legal_accepted_info, whenText, legalAcceptedVersion),
+                style = RevibeTypography.labelMedium,
+                color = RevibeTokens.TextSecondary,
+                modifier = Modifier.padding(top = 4.dp),
+            )
+        }
+
         Spacer(Modifier.height(4.dp))
 
         if (BuiltInKeys.official) Row(
@@ -275,6 +308,14 @@ fun AboutScreen(
                     icon = { Icon(Icons.Rounded.Description, null) },
                     onClick = {
                         navController.toSettings("settings/about/oss_licenses")
+                    }
+                )
+                PreferenceEntry(
+                    modifier = Modifier.settingRow(R.string.revibe_intro_replay),
+                    title = { Text(stringResource(R.string.revibe_intro_replay)) },
+                    icon = { Icon(Icons.Rounded.PlayCircle, null) },
+                    onClick = {
+                        setIntroReplayRequest(System.currentTimeMillis())
                     }
                 )
             }

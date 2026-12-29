@@ -17,6 +17,7 @@ import com.dd3boh.outertune.recognition.RecognitionShortcut
 import com.dd3boh.outertune.ui.navigation.appDestinations
 import com.dd3boh.outertune.ui.screens.LocalRevibeWelcome
 import com.dd3boh.outertune.ui.screens.RevibeWelcomeScreen
+import com.dd3boh.outertune.ui.screens.IntroVideoScreen
 import com.dd3boh.outertune.ui.screens.rememberRevibeWelcomeController
 import com.dd3boh.outertune.ui.theme.LocalRevibeMotion
 import android.annotation.SuppressLint
@@ -91,6 +92,10 @@ import androidx.datastore.preferences.core.edit
 import com.dd3boh.outertune.constants.Unreleased
 import com.dd3boh.outertune.constants.RevibeWelcomeSeenKey
 import com.dd3boh.outertune.constants.LegalAcceptedVersionKey
+import com.dd3boh.outertune.constants.LegalAcceptedAtKey
+import com.dd3boh.outertune.constants.RevibeIntroSeenKey
+import com.dd3boh.outertune.constants.IntroReplayRequestKey
+import com.dd3boh.outertune.utils.RevibeLocale
 import com.dd3boh.outertune.constants.UpdateCheckEnabledKey
 import com.dd3boh.outertune.constants.UsageCountEnabledKey
 import com.dd3boh.outertune.utils.FailureLog
@@ -579,6 +584,12 @@ private fun DynamicRevibeTheme(
 class MainActivity : ComponentActivity() {
     val MAIN_TAG = "MainOtActivity"
 
+    // 2.0 first-run language (RevibeLocale): the one synchronous spot where a per-app locale
+    // can still be applied before any screen reads its resources.
+    override fun attachBaseContext(newBase: android.content.Context) {
+        super.attachBaseContext(RevibeLocale.wrap(newBase))
+    }
+
     @Inject
     lateinit var database: MusicDatabase
 
@@ -918,7 +929,7 @@ class MainActivity : ComponentActivity() {
             // REVIBE 2.0 identity. These are mirrors of local preferences: applying them to the
             // brand state here means every screen reading RevibeTokens or RevibeBrand repaints on
             // the same frame as the setting, with no restart and no activity recreation.
-            val revibeAccent by rememberEnumPreference(RevibeAccentKey, defaultValue = RevibeAccent.ORANGE)
+            val revibeAccent by rememberEnumPreference(RevibeAccentKey, defaultValue = RevibeAccent.RED)
             val revibeLogo by rememberEnumPreference(RevibeLogoKey, defaultValue = RevibeLogoStyle.WORDMARK)
             val revibeAppName by rememberPreference(RevibeAppNameKey, defaultValue = "REVIBE")
             val christmasMode by rememberEnumPreference(ChristmasModeKey, defaultValue = ChristmasMode.AUTO)
@@ -973,6 +984,18 @@ class MainActivity : ComponentActivity() {
             val showRevibeWelcome by revibeWelcome.state
             LaunchedEffect(Unit) {
                 if (!revibeWelcomeSeen) revibeWelcome.show()
+            }
+
+            // 2.0 official intro video: first run only, before the welcome presentation,
+            // and again whenever About asks for a replay (IntroReplayRequestKey timestamp).
+            val (revibeIntroSeen, setRevibeIntroSeen) = rememberPreference(RevibeIntroSeenKey, defaultValue = false)
+            val (introReplayRequest, setIntroReplayRequest) = rememberPreference(IntroReplayRequestKey, defaultValue = 0L)
+            var showIntroVideo by remember { mutableStateOf(false) }
+            LaunchedEffect(Unit) {
+                if (!revibeIntroSeen && !revibeWelcomeSeen) showIntroVideo = true
+            }
+            LaunchedEffect(introReplayRequest) {
+                if (introReplayRequest > 0L) showIntroVideo = true
             }
 
             val (slimNavPreference) = rememberPreference(SlimNavBarKey, defaultValue = false)
@@ -1089,6 +1112,7 @@ class MainActivity : ComponentActivity() {
             // The legal documents are the first gate of the app: login, setup, tour and playback
             // are all behind them. A version bump shows them again after an update.
             val (legalVersion, setLegalVersion) = rememberPreference(LegalAcceptedVersionKey, defaultValue = 0)
+            val (_, setLegalAcceptedAt) = rememberPreference(LegalAcceptedAtKey, defaultValue = 0L)
             DynamicRevibeTheme(
                 context = this@MainActivity,
                 playerConnection = playerConnection,
@@ -1101,7 +1125,10 @@ class MainActivity : ComponentActivity() {
                 highContrastCompat = highContrastCompat,
             ) {
                 if (legalVersion < LEGAL_VERSION) {
-                    LegalGateScreen(onAccept = { setLegalVersion(LEGAL_VERSION) })
+                    LegalGateScreen(onAccept = {
+                        setLegalVersion(LEGAL_VERSION)
+                        setLegalAcceptedAt(System.currentTimeMillis())
+                    })
                     return@DynamicRevibeTheme
                 }
                 Log.v(MAIN_TAG, "RC-2.1")
@@ -2662,6 +2689,21 @@ class MainActivity : ComponentActivity() {
                                     modifier = Modifier
                                         .fillMaxSize()
                                         .zIndex(10f),
+                                )
+                            }
+
+                            // Above the welcome presentation: the first thing a new install sees
+                            // is the official intro video, once. Replay from About lands here too.
+                            if (showIntroVideo) {
+                                IntroVideoScreen(
+                                    onFinished = {
+                                        setRevibeIntroSeen(true)
+                                        if (introReplayRequest > 0L) setIntroReplayRequest(0L)
+                                        showIntroVideo = false
+                                    },
+                                    modifier = Modifier
+                                        .fillMaxSize()
+                                        .zIndex(20f),
                                 )
                             }
 

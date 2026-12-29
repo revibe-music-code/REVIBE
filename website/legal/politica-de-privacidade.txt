@@ -1,0 +1,251 @@
+# POLÍTICA DE PRIVACIDADE
+## ReVibe Music
+
+**Última atualização: 19 de novembro de 2026**
+
+A privacidade dos usuários é importante para o ReVibe Music. Esta Política de Privacidade explica quais informações podem ser tratadas pelo aplicativo e pelo ReVibe Control, por que são utilizadas, com quem podem ser compartilhadas e quais são os direitos dos usuários.
+
+O tratamento de dados pessoais deverá observar a legislação aplicável, especialmente a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 — LGPD).
+
+## 1. Quem somos
+
+O ReVibe Music é um aplicativo Android que oferece funcionalidades relacionadas à reprodução musical e integrações com serviços externos, com catálogo original do ReVibe.
+
+O ReVibe Control é a plataforma administrativa responsável pelo gerenciamento de releases, notificações e integrações técnicas do aplicativo.
+
+**Controlador dos dados:**
+- Responsável legal: [PREENCHER NOME OU RAZÃO SOCIAL]
+- E-mail para privacidade e suporte: suporte.revibe@gmail.com
+- País de operação: Brasil.
+
+A identificação completa do controlador deverá ser disponibilizada nesta seção antes da publicação definitiva.
+
+## 2. Cadastro e utilização
+
+O ReVibe Music não exige a criação de uma conta própria para sua utilização básica.
+
+O usuário pode utilizar as funcionalidades disponíveis sem realizar cadastro próprio no ReVibe.
+
+Algumas integrações podem exigir autenticação em serviços externos, como Google. Essas autenticações pertencem aos respectivos serviços e não representam a criação de uma conta própria do ReVibe.
+
+O ReVibe não solicita nem deve coletar a senha da conta Google do usuário.
+
+As informações fornecidas diretamente aos serviços externos são tratadas conforme as respectivas políticas de privacidade.
+
+## 3. Dados tratados pelo ReVibe Music
+
+O aplicativo utiliza determinados dados técnicos necessários ao funcionamento de suas funcionalidades.
+
+### 3.1. Token de notificações FCM
+
+O aplicativo utiliza um token de dispositivo fornecido pelo Firebase Cloud Messaging (FCM).
+
+Esse token permite identificar o destino técnico das notificações push.
+
+**Finalidade:**
+- Possibilitar o envio de notificações ao dispositivo.
+- Associar o dispositivo ao serviço de notificações.
+- Permitir a comunicação entre o aplicativo e o ReVibe Control.
+
+### 3.2. Versão instalada do aplicativo
+
+O aplicativo transmite a informação `app_version`, que identifica a versão instalada.
+
+**Finalidade:**
+- Identificar a versão em execução.
+- Auxiliar no gerenciamento de releases.
+- Verificar a disponibilidade de atualizações.
+- Apoiar a compatibilidade entre o aplicativo e os serviços de controle.
+
+### 3.3. Integrações externas
+
+A utilização de serviços externos pode envolver dados tratados diretamente por seus respectivos fornecedores.
+
+O ReVibe não solicita a senha Google do usuário e não pretende substituir os mecanismos de autenticação dos serviços integrados.
+
+## 4. Dados tratados pelo ReVibe Control
+
+O ReVibe Control gerencia informações técnicas relacionadas aos dispositivos registrados e às versões distribuídas.
+
+Entre os dados identificados estão:
+
+- Token FCM dos dispositivos registrados.
+- Versão do aplicativo associada aos dispositivos.
+- Número das versões cadastradas.
+- VersionCode.
+- Nome dos arquivos APK.
+- Tamanho dos arquivos.
+- Hash SHA-256 dos arquivos.
+- Status dos releases, como rascunho ou publicado.
+- Informações de disponibilidade.
+- Datas de publicação.
+- Dados necessários à autenticação e autorização dos administradores.
+
+### 4.1. Finalidades
+
+Essas informações são utilizadas para:
+
+- Administrar as versões do aplicativo.
+- Gerenciar notificações push.
+- Identificar versões instaladas.
+- Verificar a integridade dos arquivos distribuídos.
+- Controlar a disponibilidade de atualizações.
+- Restringir operações administrativas a usuários autorizados.
+
+As informações técnicas dos APKs não representam, por si só, informações pessoais dos usuários. Entretanto, dados associados a dispositivos podem ser considerados dados pessoais quando permitem identificar ou individualizar uma pessoa.
+
+## 5. Notificações e preferências
+
+O ReVibe Music utiliza Firebase Cloud Messaging para viabilizar notificações push.
+
+Quando o usuário desativa as notificações nas configurações do aplicativo, os alertas deixam de ser exibidos conforme o funcionamento atual.
+
+O registro técnico do dispositivo pode ser removido pelo próprio aplicativo por meio da opção **Apagar conta**, nas configurações do ReVibe Control.
+
+O usuário também pode precisar administrar as permissões de notificação diretamente nas configurações do Android.
+
+## 6. Atualizações do aplicativo
+
+O ReVibe Music pode disponibilizar atualizações por meio do ReVibe Control e de plataformas externas de distribuição.
+
+O sistema de atualização pode consultar informações técnicas de releases, incluindo versão, VersionCode e dados de integridade do arquivo.
+
+Quando uma atualização envolve a instalação de um APK, o procedimento respeita as permissões e confirmações exigidas pelo Android.
+
+O ReVibe não realiza instalações silenciosas sem a autorização exigida pelo sistema operacional.
+
+## 7. Serviços de terceiros
+
+O funcionamento do ReVibe pode envolver os seguintes fornecedores e plataformas:
+
+**Firebase:** utilizado para funcionalidades de notificações push e serviços técnicos relacionados.
+
+**Google:** utilizado em integrações e mecanismos de autenticação.
+
+**Base44:** plataforma utilizada na hospedagem e operação do ReVibe Control.
+
+**Uptodown:** plataforma externa de distribuição do aplicativo.
+
+O catálogo musical apresentado é original do ReVibe.
+
+Esses fornecedores podem tratar informações conforme suas próprias políticas, configurações e condições de utilização.
+
+Cada fornecedor possui suas próprias responsabilidades em relação aos dados tratados diretamente por seus serviços.
+
+O ReVibe não controla integralmente as práticas de privacidade de plataformas externas.
+
+## 8. Compartilhamento de informações
+
+Os dados técnicos podem ser transmitidos aos fornecedores necessários para o funcionamento das integrações descritas nesta política.
+
+O ReVibe não declara compartilhar dados pessoais para publicidade comportamental ou comercialização de cadastros.
+
+Não são autorizados usos incompatíveis com as finalidades informadas nesta política.
+
+Qualquer compartilhamento adicional deverá possuir finalidade legítima e fundamento jurídico adequado.
+
+## 9. Armazenamento e retenção
+
+O período de armazenamento depende da finalidade de cada informação e das necessidades técnicas e legais aplicáveis.
+
+Atualmente, não existe um prazo de retenção definido para os tokens FCM armazenados no ReVibe Control.
+
+Isso significa que os registros podem permanecer armazenados sem um prazo previamente estabelecido.
+
+O ReVibe reconhece a necessidade de estabelecer critérios de revisão, atualização e exclusão de registros que deixem de ser necessários.
+
+Os dados administrativos e técnicos poderão ser mantidos durante o período necessário ao funcionamento, à segurança e à administração da plataforma, respeitadas as obrigações legais aplicáveis.
+
+## 10. Exclusão de dados
+
+O aplicativo oferece a opção **Apagar conta**, que remove localmente a preferência de notificações, o histórico em cache e o registro técnico do dispositivo mantido pelo ReVibe Control, quando a comunicação com o serviço estiver disponível.
+
+Para apresentar uma solicitação relacionada aos dados pessoais, o usuário poderá entrar em contato pelo endereço:
+
+**suporte.revibe@gmail.com**
+
+As solicitações serão analisadas conforme os direitos previstos na LGPD, as possibilidades técnicas e as hipóteses legais de conservação de informações.
+
+A ausência de uma ferramenta de autoatendimento não elimina os direitos legais do titular.
+
+## 11. Direitos dos titulares
+
+Nos termos da LGPD, o usuário poderá solicitar, conforme aplicável:
+
+- Confirmação da existência de tratamento.
+- Acesso aos dados pessoais.
+- Correção de informações incompletas, inexatas ou desatualizadas.
+- Anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com a legislação.
+- Informações sobre compartilhamento de dados.
+- Informações sobre a possibilidade de não fornecer consentimento e suas consequências.
+- Revogação do consentimento, quando essa for a base legal utilizada.
+- Eliminação dos dados tratados com consentimento, observadas as exceções legais.
+
+As solicitações poderão ser encaminhadas para suporte.revibe@gmail.com.
+
+Para proteger o titular, poderá ser necessário confirmar sua identidade de maneira proporcional e segura.
+
+## 12. Crianças e adolescentes
+
+O ReVibe Music é destinado a usuários de todas as idades.
+
+O tratamento de dados pessoais de crianças e adolescentes deverá observar seu melhor interesse e as disposições da legislação brasileira.
+
+Quando aplicável, serão adotadas as medidas necessárias para atender às exigências legais relativas ao tratamento de dados de crianças, inclusive as regras de consentimento e participação dos responsáveis legais.
+
+As informações sobre privacidade deverão ser apresentadas de forma clara, acessível e adequada à compreensão dos usuários e de seus responsáveis.
+
+O fornecimento de dados pessoais além daqueles estritamente necessários não deverá ser exigido para o acesso às funcionalidades básicas.
+
+## 13. Segurança das informações
+
+O ReVibe adota medidas técnicas e administrativas compatíveis com a finalidade de proteger as informações tratadas.
+
+Entre os mecanismos de proteção relacionados à distribuição de versões estão:
+
+- Verificação de integridade por hash SHA-256.
+- Verificação de informações dos arquivos distribuídos.
+- Controle de acesso administrativo.
+- Autenticação e autorização para operações administrativas.
+
+Esses mecanismos não representam uma garantia absoluta contra incidentes, vulnerabilidades ou acessos não autorizados.
+
+O ReVibe deverá avaliar e aprimorar continuamente suas medidas de segurança.
+
+## 14. Limites de acesso do ReVibe Control
+
+O ReVibe Control é uma plataforma de gerenciamento administrativo.
+
+Ele não foi projetado para permitir acesso remoto à tela, aos arquivos pessoais, às mensagens, à câmera ou ao microfone dos dispositivos dos usuários.
+
+O gerenciamento de releases e notificações não significa acesso irrestrito ao conteúdo pessoal armazenado no dispositivo.
+
+## 15. Transferência internacional de dados
+
+Alguns fornecedores externos podem utilizar infraestrutura localizada fora do Brasil.
+
+A eventual transferência internacional de dados deverá observar os requisitos previstos na LGPD e nas regulamentações aplicáveis.
+
+Os locais de armazenamento e os mecanismos específicos de transferência deverão ser confirmados conforme a configuração efetiva dos fornecedores utilizados.
+
+## 16. Alterações desta política
+
+Esta Política de Privacidade poderá ser atualizada para refletir mudanças no aplicativo, nas integrações, nos serviços utilizados ou nas exigências legais.
+
+Quando ocorrerem alterações relevantes, o ReVibe poderá disponibilizar informações sobre a atualização pelos seus canais oficiais ou pelo próprio aplicativo.
+
+A data da última atualização estará indicada no início deste documento.
+
+## 17. Contato
+
+Para dúvidas, solicitações, reclamações ou assuntos relacionados à privacidade e proteção de dados:
+
+**E-mail: suporte.revibe@gmail.com**
+
+## 18. Legislação aplicável
+
+Esta política é elaborada considerando a legislação brasileira de proteção de dados pessoais, especialmente a Lei nº 13.709/2018 (LGPD), sem prejuízo das demais normas aplicáveis.
+
+---
+
+**ReVibe Music — Privacidade e transparência.**

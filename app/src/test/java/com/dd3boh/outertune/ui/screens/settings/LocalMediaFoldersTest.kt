@@ -16,7 +16,8 @@ import java.io.File
 class LocalMediaFoldersTest {
     @Test
     fun `the Folders tab comes back where it was, the others in their order`() {
-        assertEquals(DEFAULT_ENABLED_TABS, withFoldersTab(DEFAULT_ENABLED_TABS.filterNot { it == 'F' }))
+        // 2.0 default bar (HEM) has no Folders tab; turning local media on puts F before Library.
+        assertEquals("HEFM", withFoldersTab(DEFAULT_ENABLED_TABS))
         assertEquals("SHFM", withFoldersTab("SHM"))
         assertEquals("HSF", withFoldersTab("HS"))
         // Already there: left alone.

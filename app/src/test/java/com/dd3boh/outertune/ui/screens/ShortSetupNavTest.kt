@@ -28,9 +28,11 @@ class ShortSetupNavTest {
 
     @Test
     fun `the line is empty on the first page and full on the last, as the wizard's is`() {
+        // 2.0 has four pages (welcome, language+theme, sign-in, choices): thirds.
         assertEquals(0f, setupProgress(0), 0f)
-        assertEquals(0.5f, setupProgress(1), 0f)
-        assertEquals(1f, setupProgress(2), 0f)
+        assertEquals(1f / 3f, setupProgress(1), 0.0001f)
+        assertEquals(2f / 3f, setupProgress(2), 0.0001f)
+        assertEquals(1f, setupProgress(3), 0f)
     }
 
     @Test

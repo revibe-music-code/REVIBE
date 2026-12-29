@@ -33,7 +33,7 @@ import com.google.material.color.scheme.SchemeTonalSpot
 import com.google.material.color.score.Score
 
 // REVIBE's signature accent: the orange the brand is recognised by.
-val DefaultThemeColor = Color(0xFFFF8A3D)
+val DefaultThemeColor = Color(0xFFFF2E2E)
 
 @Composable
 fun OuterTuneTheme(
